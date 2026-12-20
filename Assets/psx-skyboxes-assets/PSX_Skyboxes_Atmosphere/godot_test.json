@@ -1,0 +1,1529 @@
+{
+  "count": 190,
+  "cubemaps_6_layers": 190,
+  "godot": "4.7.2-stable (official)",
+  "ok": 190,
+  "per_sky": [
+    {
+      "id": "dusk_deco_skyline",
+      "light_dir_to_light": [
+        0.641,
+        0.07,
+        -0.764
+      ]
+    },
+    {
+      "id": "dusk_pine_venus",
+      "light_dir_to_light": [
+        -0.938,
+        0.052,
+        -0.342
+      ]
+    },
+    {
+      "id": "dawn_mist_ridges",
+      "light_dir_to_light": [
+        -0.863,
+        0.087,
+        -0.498
+      ]
+    },
+    {
+      "id": "dusk_pylon_march",
+      "light_dir_to_light": [
+        0.999,
+        0.035,
+        0.0
+      ]
+    },
+    {
+      "id": "dawn_guyed_mast",
+      "light_dir_to_light": [
+        0.087,
+        0.035,
+        0.996
+      ]
+    },
+    {
+      "id": "sunset_lighthouse_sea",
+      "light_dir_to_light": [
+        -0.341,
+        0.087,
+        -0.936
+      ]
+    },
+    {
+      "id": "dusk_godrays_hills",
+      "light_dir_to_light": [
+        0.0,
+        0.156,
+        -0.988
+      ]
+    },
+    {
+      "id": "dawn_mackerel_sea",
+      "light_dir_to_light": [
+        0.865,
+        0.052,
+        0.499
+      ]
+    },
+    {
+      "id": "dusk_desert_buttes",
+      "light_dir_to_light": [
+        -0.936,
+        0.087,
+        0.341
+      ]
+    },
+    {
+      "id": "dusk_refinery_smog",
+      "light_dir_to_light": [
+        -0.258,
+        0.07,
+        -0.964
+      ]
+    },
+    {
+      "id": "bluehour_city_crescent",
+      "light_dir_to_light": [
+        0.682,
+        0.616,
+        -0.394
+      ]
+    },
+    {
+      "id": "dawn_turbine_fields",
+      "light_dir_to_light": [
+        -0.341,
+        0.07,
+        0.937
+      ]
+    },
+    {
+      "id": "dusk_ferris_fair",
+      "light_dir_to_light": [
+        -0.979,
+        0.105,
+        0.173
+      ]
+    },
+    {
+      "id": "sunset_palm_cumulus",
+      "light_dir_to_light": [
+        0.497,
+        0.105,
+        -0.861
+      ]
+    },
+    {
+      "id": "dusk_suspension_bridge",
+      "light_dir_to_light": [
+        -0.707,
+        0.035,
+        0.707
+      ]
+    },
+    {
+      "id": "overcast_flat_stratus",
+      "light_dir_to_light": [
+        0.25,
+        0.866,
+        -0.433
+      ]
+    },
+    {
+      "id": "overcast_rain_curtains",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "overcast_sunbeam_break",
+      "light_dir_to_light": [
+        0.776,
+        0.616,
+        -0.137
+      ]
+    },
+    {
+      "id": "overcast_mammatus_aftermath",
+      "light_dir_to_light": [
+        -0.766,
+        0.643,
+        0.0
+      ]
+    },
+    {
+      "id": "overcast_ashfall_volcano",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "overcast_winter_deadwood",
+      "light_dir_to_light": [
+        -0.803,
+        0.375,
+        -0.464
+      ]
+    },
+    {
+      "id": "overcast_cooling_towers",
+      "light_dir_to_light": [
+        0.0,
+        0.766,
+        -0.643
+      ]
+    },
+    {
+      "id": "overcast_harbour_cranes",
+      "light_dir_to_light": [
+        0.557,
+        0.766,
+        -0.321
+      ]
+    },
+    {
+      "id": "overcast_gothic_gloom",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "overcast_suburb_poles",
+      "light_dir_to_light": [
+        -0.22,
+        0.766,
+        -0.604
+      ]
+    },
+    {
+      "id": "overcast_whiteout_gasholder",
+      "light_dir_to_light": [
+        0.557,
+        0.5,
+        -0.663
+      ]
+    },
+    {
+      "id": "storm_sea_forkbolt",
+      "light_dir_to_light": [
+        0.754,
+        0.643,
+        0.133
+      ]
+    },
+    {
+      "id": "storm_supercell_anvil",
+      "light_dir_to_light": [
+        -0.766,
+        0.643,
+        0.0
+      ]
+    },
+    {
+      "id": "storm_tornado_plain",
+      "light_dir_to_light": [
+        -0.612,
+        0.707,
+        -0.354
+      ]
+    },
+    {
+      "id": "storm_night_sheet_city",
+      "light_dir_to_light": [
+        0.296,
+        0.5,
+        -0.814
+      ]
+    },
+    {
+      "id": "storm_pine_triple_bolt",
+      "light_dir_to_light": [
+        0.123,
+        0.707,
+        -0.696
+      ]
+    },
+    {
+      "id": "storm_haboob_wall",
+      "light_dir_to_light": [
+        0.663,
+        0.643,
+        0.383
+      ]
+    },
+    {
+      "id": "storm_hurricane_eye",
+      "light_dir_to_light": [
+        0.0,
+        0.996,
+        -0.087
+      ]
+    },
+    {
+      "id": "storm_rain_hills_far_bolt",
+      "light_dir_to_light": [
+        -0.133,
+        0.643,
+        -0.754
+      ]
+    },
+    {
+      "id": "storm_pylon_strike",
+      "light_dir_to_light": [
+        -0.212,
+        0.574,
+        -0.791
+      ]
+    },
+    {
+      "id": "storm_lighthouse_night",
+      "light_dir_to_light": [
+        0.853,
+        0.5,
+        0.15
+      ]
+    },
+    {
+      "id": "storm_dry_dusk_mesa",
+      "light_dir_to_light": [
+        -0.498,
+        0.087,
+        0.863
+      ]
+    },
+    {
+      "id": "storm_mast_strike",
+      "light_dir_to_light": [
+        0.262,
+        0.643,
+        -0.72
+      ]
+    },
+    {
+      "id": "fog_pine_valley",
+      "light_dir_to_light": [
+        0.287,
+        0.819,
+        -0.497
+      ]
+    },
+    {
+      "id": "fog_harbour_morning",
+      "light_dir_to_light": [
+        -0.903,
+        0.276,
+        -0.329
+      ]
+    },
+    {
+      "id": "fog_graveyard_moon",
+      "light_dir_to_light": [
+        0.663,
+        0.5,
+        -0.557
+      ]
+    },
+    {
+      "id": "fog_gaslamp_smog",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "fog_refinery_flare",
+      "light_dir_to_light": [
+        0.979,
+        0.105,
+        -0.173
+      ]
+    },
+    {
+      "id": "fog_swamp_fireflies",
+      "light_dir_to_light": [
+        -0.527,
+        0.574,
+        -0.628
+      ]
+    },
+    {
+      "id": "fog_alpine_layers",
+      "light_dir_to_light": [
+        0.956,
+        0.242,
+        0.168
+      ]
+    },
+    {
+      "id": "fog_sodium_motorway",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "fog_whiteout_sun",
+      "light_dir_to_light": [
+        0.159,
+        0.407,
+        -0.9
+      ]
+    },
+    {
+      "id": "night_milkyway_pines",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "night_full_moon_clouds",
+      "light_dir_to_light": [
+        -0.394,
+        0.616,
+        -0.682
+      ]
+    },
+    {
+      "id": "night_crescent_sea",
+      "light_dir_to_light": [
+        -0.748,
+        0.407,
+        -0.524
+      ]
+    },
+    {
+      "id": "night_meteor_shower",
+      "light_dir_to_light": [
+        0.0,
+        0.94,
+        -0.342
+      ]
+    },
+    {
+      "id": "night_observatory",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "night_desert_dunes",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "night_lighthouse_cliff",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "night_harvest_moon",
+      "light_dir_to_light": [
+        0.497,
+        0.105,
+        0.861
+      ]
+    },
+    {
+      "id": "night_comet_peaks",
+      "light_dir_to_light": [
+        -0.814,
+        0.5,
+        -0.296
+      ]
+    },
+    {
+      "id": "night_dish_array",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "night_castle_bats",
+      "light_dir_to_light": [
+        -0.321,
+        0.342,
+        -0.883
+      ]
+    },
+    {
+      "id": "night_cloud_rift_stars",
+      "light_dir_to_light": [
+        0.242,
+        0.707,
+        -0.664
+      ]
+    },
+    {
+      "id": "night_snowfield_pines_blue",
+      "light_dir_to_light": [
+        -0.72,
+        0.643,
+        0.262
+      ]
+    },
+    {
+      "id": "alien_ringed_giant",
+      "light_dir_to_light": [
+        0.696,
+        0.707,
+        0.123
+      ]
+    },
+    {
+      "id": "alien_twin_suns",
+      "light_dir_to_light": [
+        0.256,
+        0.156,
+        -0.954
+      ]
+    },
+    {
+      "id": "alien_green_nebula_sky",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "alien_floating_rocks",
+      "light_dir_to_light": [
+        0.814,
+        0.5,
+        -0.296
+      ]
+    },
+    {
+      "id": "alien_ash_moons",
+      "light_dir_to_light": [
+        0.568,
+        0.469,
+        -0.676
+      ]
+    },
+    {
+      "id": "alien_crystal_dawn",
+      "light_dir_to_light": [
+        -0.342,
+        0.052,
+        -0.938
+      ]
+    },
+    {
+      "id": "alien_eye_planet",
+      "light_dir_to_light": [
+        -0.982,
+        0.07,
+        0.173
+      ]
+    },
+    {
+      "id": "alien_tentacle_horizon",
+      "light_dir_to_light": [
+        -0.137,
+        0.616,
+        -0.776
+      ]
+    },
+    {
+      "id": "hell_ember_clouds",
+      "light_dir_to_light": [
+        0.0,
+        0.5,
+        -0.866
+      ]
+    },
+    {
+      "id": "hell_black_sun",
+      "light_dir_to_light": [
+        0.41,
+        0.574,
+        -0.709
+      ]
+    },
+    {
+      "id": "hell_lava_sea",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "hell_gate_tower",
+      "light_dir_to_light": [
+        0.0,
+        0.342,
+        -0.94
+      ]
+    },
+    {
+      "id": "hell_crimson_eclipse",
+      "light_dir_to_light": [
+        -0.129,
+        0.669,
+        -0.732
+      ]
+    },
+    {
+      "id": "hell_smoke_pillars",
+      "light_dir_to_light": [
+        0.0,
+        0.259,
+        -0.966
+      ]
+    },
+    {
+      "id": "liminal_pool_peach",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "liminal_mint_void",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "liminal_lilac_dusk",
+      "light_dir_to_light": [
+        -0.637,
+        0.139,
+        0.759
+      ]
+    },
+    {
+      "id": "liminal_pool_rooms_blue",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "liminal_green_overpass",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "liminal_afternoon_yellow",
+      "light_dir_to_light": [
+        0.754,
+        0.643,
+        0.133
+      ]
+    },
+    {
+      "id": "liminal_mall_stripes",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "liminal_cloud_wallpaper",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_green_lake",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_violet_ridge",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_ring_overhead",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_cabin_smoke",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_red_arc",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_fjord_green",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_daylight_ice",
+      "light_dir_to_light": [
+        -0.94,
+        0.017,
+        0.342
+      ]
+    },
+    {
+      "id": "eclipse_total_corona",
+      "light_dir_to_light": [
+        0.0,
+        0.707,
+        -0.707
+      ]
+    },
+    {
+      "id": "eclipse_diamond_ring",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "eclipse_lunar_blood",
+      "light_dir_to_light": [
+        -0.372,
+        0.669,
+        -0.644
+      ]
+    },
+    {
+      "id": "eclipse_partial_noon",
+      "light_dir_to_light": [
+        0.082,
+        0.883,
+        -0.462
+      ]
+    },
+    {
+      "id": "eclipse_dual_alien",
+      "light_dir_to_light": [
+        0.133,
+        0.643,
+        -0.754
+      ]
+    },
+    {
+      "id": "city_neon_rain_glow",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_sodium_dome",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_harbour_bridge",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_airport_haze",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_rooftop_water_towers",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_stadium_floodlights",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_cooling_towers_steam",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "under_kelp_shafts",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "under_deep_trench",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "under_reef_noon",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "under_wreck_murk",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "under_ice_cavern",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dream_gradient_stairs",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dream_moon_ocean_void",
+      "light_dir_to_light": [
+        0.0,
+        0.309,
+        -0.951
+      ]
+    },
+    {
+      "id": "dream_eye_clouds",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dream_stairs_clouds_up",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dream_inverted_horizon",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "void_single_star",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "void_violet_ripples",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dream_candy_sunrise",
+      "light_dir_to_light": [
+        0.0,
+        0.174,
+        -0.985
+      ]
+    },
+    {
+      "id": "day_cumulus_blue",
+      "light_dir_to_light": [
+        0.497,
+        0.819,
+        -0.287
+      ]
+    },
+    {
+      "id": "day_cirrus_high",
+      "light_dir_to_light": [
+        -0.696,
+        0.707,
+        0.123
+      ]
+    },
+    {
+      "id": "day_afternoon_rows",
+      "light_dir_to_light": [
+        0.0,
+        0.707,
+        -0.707
+      ]
+    },
+    {
+      "id": "day_desert_noon",
+      "light_dir_to_light": [
+        0.0,
+        0.94,
+        -0.342
+      ]
+    },
+    {
+      "id": "day_alpine_meadow",
+      "light_dir_to_light": [
+        -0.587,
+        0.643,
+        -0.492
+      ]
+    },
+    {
+      "id": "day_tropical_island",
+      "light_dir_to_light": [
+        0.413,
+        0.766,
+        -0.492
+      ]
+    },
+    {
+      "id": "day_windy_streaks",
+      "light_dir_to_light": [
+        -0.766,
+        0.643,
+        0.0
+      ]
+    },
+    {
+      "id": "day_cloud_sea_summit",
+      "light_dir_to_light": [
+        0.28,
+        0.574,
+        -0.77
+      ]
+    },
+    {
+      "id": "day_hot_haze_pylons",
+      "light_dir_to_light": [
+        0.633,
+        0.766,
+        0.112
+      ]
+    },
+    {
+      "id": "sil_pylon_march_dusk",
+      "light_dir_to_light": [
+        -0.866,
+        0.017,
+        0.5
+      ]
+    },
+    {
+      "id": "sil_radio_masts_red",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_lighthouse_dawn",
+      "light_dir_to_light": [
+        0.984,
+        0.035,
+        0.174
+      ]
+    },
+    {
+      "id": "sil_wind_turbines_fog",
+      "light_dir_to_light": [
+        -0.858,
+        0.139,
+        -0.495
+      ]
+    },
+    {
+      "id": "sil_oilrig_sunset",
+      "light_dir_to_light": [
+        0.0,
+        0.035,
+        -0.999
+      ]
+    },
+    {
+      "id": "sil_cranes_port_night",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_smokestacks_dusk",
+      "light_dir_to_light": [
+        -0.983,
+        0.052,
+        0.173
+      ]
+    },
+    {
+      "id": "sil_water_tower_sunset",
+      "light_dir_to_light": [
+        0.5,
+        0.035,
+        -0.865
+      ]
+    },
+    {
+      "id": "sil_cooling_towers_sunrise",
+      "light_dir_to_light": [
+        -0.765,
+        0.052,
+        0.642
+      ]
+    },
+    {
+      "id": "sil_church_hill_storm",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_pagoda_mist",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_torii_sea_dawn",
+      "light_dir_to_light": [
+        -0.342,
+        0.052,
+        -0.938
+      ]
+    },
+    {
+      "id": "sil_ferris_dusk",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_needle_tower_city",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_suspension_bridge_fog",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_stonehenge_sunrise",
+      "light_dir_to_light": [
+        -0.174,
+        0.035,
+        -0.984
+      ]
+    },
+    {
+      "id": "sil_ruins_overcast",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_castle_cliff_gold",
+      "light_dir_to_light": [
+        0.982,
+        0.07,
+        0.173
+      ]
+    },
+    {
+      "id": "sil_dish_valley_noon",
+      "light_dir_to_light": [
+        0.0,
+        0.906,
+        -0.423
+      ]
+    },
+    {
+      "id": "sil_gasholder_smog",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_monolith_plain_dusk",
+      "light_dir_to_light": [
+        -0.939,
+        0.035,
+        -0.342
+      ]
+    },
+    {
+      "id": "sil_ship_graveyard",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_dead_trees_winter",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "rain_grey_window_day",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "snow_blizzard_dusk",
+      "light_dir_to_light": [
+        -0.979,
+        0.105,
+        -0.173
+      ]
+    },
+    {
+      "id": "dust_storm_wall",
+      "light_dir_to_light": [
+        0.754,
+        0.643,
+        0.133
+      ]
+    },
+    {
+      "id": "hail_green_cores",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "rainbow_after_storm",
+      "light_dir_to_light": [
+        -0.629,
+        0.208,
+        -0.749
+      ]
+    },
+    {
+      "id": "sunset_bands_sea_red",
+      "light_dir_to_light": [
+        0.174,
+        0.017,
+        -0.985
+      ]
+    },
+    {
+      "id": "dusk_deco_skyline__night",
+      "light_dir_to_light": [
+        0.641,
+        0.07,
+        -0.764
+      ]
+    },
+    {
+      "id": "dawn_guyed_mast__night",
+      "light_dir_to_light": [
+        0.087,
+        0.035,
+        0.996
+      ]
+    },
+    {
+      "id": "dusk_desert_buttes__cool",
+      "light_dir_to_light": [
+        -0.936,
+        0.087,
+        0.341
+      ]
+    },
+    {
+      "id": "dusk_ferris_fair__cool",
+      "light_dir_to_light": [
+        -0.979,
+        0.105,
+        0.173
+      ]
+    },
+    {
+      "id": "overcast_rain_curtains__night",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "overcast_winter_deadwood__cool",
+      "light_dir_to_light": [
+        -0.803,
+        0.375,
+        -0.464
+      ]
+    },
+    {
+      "id": "overcast_suburb_poles__cool",
+      "light_dir_to_light": [
+        -0.22,
+        0.766,
+        -0.604
+      ]
+    },
+    {
+      "id": "storm_tornado_plain__warm",
+      "light_dir_to_light": [
+        -0.612,
+        0.707,
+        -0.354
+      ]
+    },
+    {
+      "id": "storm_hurricane_eye__cool",
+      "light_dir_to_light": [
+        0.0,
+        0.996,
+        -0.087
+      ]
+    },
+    {
+      "id": "storm_dry_dusk_mesa__cool",
+      "light_dir_to_light": [
+        -0.498,
+        0.087,
+        0.863
+      ]
+    },
+    {
+      "id": "fog_graveyard_moon__cool",
+      "light_dir_to_light": [
+        0.663,
+        0.5,
+        -0.557
+      ]
+    },
+    {
+      "id": "fog_alpine_layers__warm",
+      "light_dir_to_light": [
+        0.956,
+        0.242,
+        0.168
+      ]
+    },
+    {
+      "id": "night_full_moon_clouds__warm",
+      "light_dir_to_light": [
+        -0.394,
+        0.616,
+        -0.682
+      ]
+    },
+    {
+      "id": "night_desert_dunes__warm",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "night_dish_array__cool",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "alien_ringed_giant__warm",
+      "light_dir_to_light": [
+        0.696,
+        0.707,
+        0.123
+      ]
+    },
+    {
+      "id": "alien_ash_moons__warm",
+      "light_dir_to_light": [
+        0.568,
+        0.469,
+        -0.676
+      ]
+    },
+    {
+      "id": "hell_ember_clouds__cool",
+      "light_dir_to_light": [
+        0.0,
+        0.5,
+        -0.866
+      ]
+    },
+    {
+      "id": "hell_crimson_eclipse__cool",
+      "light_dir_to_light": [
+        -0.129,
+        0.669,
+        -0.732
+      ]
+    },
+    {
+      "id": "liminal_lilac_dusk__warm",
+      "light_dir_to_light": [
+        -0.637,
+        0.139,
+        0.759
+      ]
+    },
+    {
+      "id": "liminal_mall_stripes__rg",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_ring_overhead__warm",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "aurora_daylight_ice__warm",
+      "light_dir_to_light": [
+        -0.94,
+        0.017,
+        0.342
+      ]
+    },
+    {
+      "id": "eclipse_partial_noon__warm",
+      "light_dir_to_light": [
+        0.082,
+        0.883,
+        -0.462
+      ]
+    },
+    {
+      "id": "city_harbour_bridge__warm",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "city_cooling_towers_steam__cool",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "under_wreck_murk__cool",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dream_eye_clouds__cool",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "void_violet_ripples__warm",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "day_afternoon_rows__warm",
+      "light_dir_to_light": [
+        0.0,
+        0.707,
+        -0.707
+      ]
+    },
+    {
+      "id": "day_windy_streaks__warm",
+      "light_dir_to_light": [
+        -0.766,
+        0.643,
+        0.0
+      ]
+    },
+    {
+      "id": "sil_radio_masts_red__night",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_cranes_port_night__warm",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_church_hill_storm__night",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_needle_tower_city__night",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "sil_castle_cliff_gold__night",
+      "light_dir_to_light": [
+        0.982,
+        0.07,
+        0.173
+      ]
+    },
+    {
+      "id": "sil_ship_graveyard__night",
+      "light_dir_to_light": [
+        0.0,
+        0.866,
+        -0.5
+      ]
+    },
+    {
+      "id": "dust_storm_wall__night",
+      "light_dir_to_light": [
+        0.754,
+        0.643,
+        0.133
+      ]
+    }
+  ],
+  "problems": []
+}

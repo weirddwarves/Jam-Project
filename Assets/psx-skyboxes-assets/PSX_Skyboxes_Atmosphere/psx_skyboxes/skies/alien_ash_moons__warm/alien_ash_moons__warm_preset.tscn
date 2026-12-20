@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/alien_ash_moons__warm/alien_ash_moons__warm.tres" id="1"]
+
+[node name="Atmosphere_alien_ash_moons__warm" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.76604, -0.30177, 0.56755, 0.00000, 0.88295, 0.46947, -0.64279, 0.35964, -0.67638, 0, 0, 0)
+light_color = Color(0.910, 0.878, 0.816, 1)
+light_energy = 0.70
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

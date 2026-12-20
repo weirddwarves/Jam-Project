@@ -1,0 +1,24 @@
+[gd_resource type="Environment" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://psx_skyboxes/shaders/psx_cube_sky.gdshader" id="1"]
+[ext_resource type="CompressedCubemap" path="res://psx_skyboxes/skies/dust_storm_wall__night/cubemap_3x2.png" id="2"]
+
+[sub_resource type="ShaderMaterial" id="3"]
+shader = ExtResource("1")
+shader_parameter/sky_cube = ExtResource("2")
+
+[sub_resource type="Sky" id="4"]
+sky_material = SubResource("3")
+
+[resource]
+background_mode = 2
+sky = SubResource("4")
+ambient_light_source = 2
+ambient_light_color = Color(0.220, 0.202, 0.154, 1)
+ambient_light_energy = 1.0
+tonemap_mode = 0
+fog_enabled = true
+fog_light_color = Color(0.227, 0.198, 0.178, 1)
+fog_light_energy = 1.0
+fog_density = 0.009
+fog_sky_affect = 0.0

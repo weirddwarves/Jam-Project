@@ -1,0 +1,7 @@
+PSX Skyboxes & Atmosphere - licence
+Licensor: Raw Signal (hopefulsham).
+You may use these files in commercial and non-commercial games, apps and videos.
+You may not resell, redistribute or share the files themselves (original or modified), alone or in another asset pack.
+Demo textures: the 41 PNG files in psx_textures/ are from our PSX Textures pack. They are included only so the demo project runs. They may not be reused or redistributed outside the demo. The full pack is at https://hopefulsham.itch.io/.
+AI disclosure: made with procedural code written with AI assistance; no image- or 3D-generation models were used.
+Provided as is, without warranty.

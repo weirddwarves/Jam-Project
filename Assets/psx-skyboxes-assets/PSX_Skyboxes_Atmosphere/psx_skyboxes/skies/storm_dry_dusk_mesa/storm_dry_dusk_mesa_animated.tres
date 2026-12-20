@@ -1,0 +1,26 @@
+[gd_resource type="Environment" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://psx_skyboxes/shaders/psx_animated_sky.gdshader" id="1"]
+[ext_resource type="CompressedCubemap" path="res://psx_skyboxes/skies/storm_dry_dusk_mesa/cubemap_3x2.png" id="2"]
+
+[sub_resource type="ShaderMaterial" id="3"]
+shader = ExtResource("1")
+shader_parameter/sky_cube = ExtResource("2")
+shader_parameter/cloud_color = Color(0.550, 0.292, 0.589, 1)
+shader_parameter/cloud_amount = 0.55
+shader_parameter/cloud_speed = 0.03
+shader_parameter/star_amount = 0.0
+shader_parameter/lightning_rate = 0.35
+
+[sub_resource type="Sky" id="4"]
+sky_material = SubResource("3")
+
+[resource]
+background_mode = 2
+sky = SubResource("4")
+ambient_light_source = 2
+ambient_light_color = Color(0.288, 0.137, 0.311, 1)
+fog_enabled = true
+fog_light_color = Color(0.735, 0.394, 0.274, 1)
+fog_density = 0.009
+fog_sky_affect = 0.0

@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/day_tropical_island/day_tropical_island.tres" id="1"]
+
+[node name="Atmosphere_day_tropical_island" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.76604, -0.49240, 0.41318, 0.00000, 0.64279, 0.76604, -0.64279, 0.58682, -0.49240, 0, 0, 0)
+light_color = Color(1.000, 0.957, 0.847, 1)
+light_energy = 1.40
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

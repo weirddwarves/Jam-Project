@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/dusk_desert_buttes__cool/dusk_desert_buttes__cool.tres" id="1"]
+
+[node name="Atmosphere_dusk_desert_buttes__cool" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.34202, 0.08190, -0.93612, -0.00000, 0.99619, 0.08716, 0.93969, -0.02981, 0.34072, 0, 0, 0)
+light_color = Color(1.000, 0.878, 0.627, 1)
+light_energy = 1.30
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

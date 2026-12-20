@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/eclipse_partial_noon/eclipse_partial_noon.tres" id="1"]
+
+[node name="Atmosphere_eclipse_partial_noon" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.98481, -0.15332, 0.08152, 0.00000, 0.46947, 0.88295, -0.17365, 0.86953, -0.46234, 0, 0, 0)
+light_color = Color(1.000, 0.910, 0.690, 1)
+light_energy = 0.90
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

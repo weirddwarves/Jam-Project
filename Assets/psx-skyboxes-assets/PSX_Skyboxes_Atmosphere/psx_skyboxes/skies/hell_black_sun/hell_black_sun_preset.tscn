@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/hell_black_sun/hell_black_sun.tres" id="1"]
+
+[node name="Atmosphere_hell_black_sun" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.86603, -0.28679, 0.40958, 0.00000, 0.81915, 0.57358, -0.50000, 0.49673, -0.70941, 0, 0, 0)
+light_color = Color(1.000, 0.314, 0.188, 1)
+light_energy = 0.80
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

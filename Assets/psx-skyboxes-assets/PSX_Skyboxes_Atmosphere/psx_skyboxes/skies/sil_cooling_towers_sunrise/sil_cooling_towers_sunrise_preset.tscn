@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/sil_cooling_towers_sunrise/sil_cooling_towers_sunrise.tres" id="1"]
+
+[node name="Atmosphere_sil_cooling_towers_sunrise" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.64279, 0.04009, -0.76499, -0.00000, 0.99863, 0.05234, 0.76604, -0.03364, 0.64191, 0, 0, 0)
+light_color = Color(1.000, 0.910, 0.753, 1)
+light_energy = 0.90
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

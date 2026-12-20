@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/sil_oilrig_sunset/sil_oilrig_sunset.tres" id="1"]
+
+[node name="Atmosphere_sil_oilrig_sunset" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-1.00000, 0.00000, 0.00000, 0.00000, 0.99939, 0.03490, 0.00000, 0.03490, -0.99939, 0, 0, 0)
+light_color = Color(1.000, 0.565, 0.314, 1)
+light_energy = 1.10
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

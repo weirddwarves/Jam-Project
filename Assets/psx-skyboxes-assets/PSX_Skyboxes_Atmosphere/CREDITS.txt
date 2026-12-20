@@ -1,0 +1,6 @@
+PSX Skyboxes & Atmosphere - credits
+Skies: every sky is computed from view direction by Python and numpy code (gradients, noise clouds, stars, celestial bodies, silhouettes), posterised and dithered with a 4 x 4 ordered pattern, and written as 512 px cube faces and an equirect with Pillow. No photographs, no downloaded images and no skybox libraries.
+Godot files: the Environment, preset scene and animated files are written by script. The two sky shaders are our own.
+Demo textures: the 41 files in psx_textures/ are from our own PSX Textures pack (Raw Signal, hopefulsham). They are included only so the demo runs and may not be reused or redistributed outside the demo. The full pack is at https://hopefulsham.itch.io/.
+The code was written with AI assistance. Made with procedural code written with AI assistance; no image- or 3D-generation models were used.
+No third-party assets are included.

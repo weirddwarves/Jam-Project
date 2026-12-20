@@ -1,0 +1,26 @@
+[gd_resource type="Environment" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://psx_skyboxes/shaders/psx_animated_sky.gdshader" id="1"]
+[ext_resource type="CompressedCubemap" path="res://psx_skyboxes/skies/night_snowfield_pines_blue/cubemap_3x2.png" id="2"]
+
+[sub_resource type="ShaderMaterial" id="3"]
+shader = ExtResource("1")
+shader_parameter/sky_cube = ExtResource("2")
+shader_parameter/cloud_color = Color(0.267, 0.424, 0.742, 1)
+shader_parameter/cloud_amount = 0.35
+shader_parameter/cloud_speed = 0.012
+shader_parameter/star_amount = 0.0
+shader_parameter/lightning_rate = 0.0
+
+[sub_resource type="Sky" id="4"]
+sky_material = SubResource("3")
+
+[resource]
+background_mode = 2
+sky = SubResource("4")
+ambient_light_source = 2
+ambient_light_color = Color(0.122, 0.214, 0.401, 1)
+fog_enabled = true
+fog_light_color = Color(0.150, 0.287, 0.479, 1)
+fog_density = 0.0025
+fog_sky_affect = 0.0

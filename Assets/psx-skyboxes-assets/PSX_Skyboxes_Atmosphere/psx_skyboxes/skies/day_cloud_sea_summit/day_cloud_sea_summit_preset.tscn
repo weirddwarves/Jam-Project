@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/day_cloud_sea_summit/day_cloud_sea_summit.tres" id="1"]
+
+[node name="Atmosphere_day_cloud_sea_summit" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.93969, -0.19617, 0.28017, 0.00000, 0.81915, 0.57358, -0.34202, 0.53899, -0.76975, 0, 0, 0)
+light_color = Color(1.000, 0.957, 0.847, 1)
+light_energy = 1.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/snow_blizzard_dusk/snow_blizzard_dusk.tres" id="1"]
+
+[node name="Atmosphere_snow_blizzard_dusk" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.17365, 0.10294, -0.97941, 0.00000, 0.99452, 0.10453, 0.98481, 0.01815, -0.17270, 0, 0, 0)
+light_color = Color(1.000, 0.910, 0.816, 1)
+light_energy = 0.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

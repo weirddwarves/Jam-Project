@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/overcast_flat_stratus/overcast_flat_stratus.tres" id="1"]
+
+[node name="Atmosphere_overcast_flat_stratus" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.86603, -0.43301, 0.25000, 0.00000, 0.50000, 0.86603, -0.50000, 0.75000, -0.43301, 0, 0, 0)
+light_color = Color(0.875, 0.894, 0.910, 1)
+light_energy = 0.55
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

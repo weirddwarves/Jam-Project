@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/night_harvest_moon/night_harvest_moon.tres" id="1"]
+
+[node name="Atmosphere_night_harvest_moon" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="MoonLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.86603, -0.05226, 0.49726, 0.00000, 0.99452, 0.10453, -0.50000, -0.09052, 0.86128, 0, 0, 0)
+light_color = Color(1.000, 0.690, 0.439, 1)
+light_energy = 0.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

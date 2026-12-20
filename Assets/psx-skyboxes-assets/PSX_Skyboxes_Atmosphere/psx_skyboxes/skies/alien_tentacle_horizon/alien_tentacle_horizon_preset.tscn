@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/alien_tentacle_horizon/alien_tentacle_horizon.tres" id="1"]
+
+[node name="Atmosphere_alien_tentacle_horizon" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="MoonLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.98481, 0.10691, -0.13684, 0.00000, 0.78801, 0.61566, 0.17365, 0.60631, -0.77604, 0, 0, 0)
+light_color = Color(0.753, 0.941, 0.627, 1)
+light_energy = 0.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

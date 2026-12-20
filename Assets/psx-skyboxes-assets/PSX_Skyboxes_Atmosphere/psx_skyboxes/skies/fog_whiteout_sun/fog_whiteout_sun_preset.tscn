@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/fog_whiteout_sun/fog_whiteout_sun.tres" id="1"]
+
+[node name="Atmosphere_fog_whiteout_sun" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.98481, -0.07063, 0.15864, 0.00000, 0.91355, 0.40674, -0.17365, 0.40056, -0.89967, 0, 0, 0)
+light_color = Color(1.000, 1.000, 1.000, 1)
+light_energy = 0.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

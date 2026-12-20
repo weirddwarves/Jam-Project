@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/rainbow_after_storm/rainbow_after_storm.tres" id="1"]
+
+[node name="Atmosphere_rainbow_after_storm" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.76604, 0.13364, -0.62874, 0.00000, 0.97815, 0.20791, 0.64279, 0.15927, -0.74930, 0, 0, 0)
+light_color = Color(1.000, 0.941, 0.753, 1)
+light_energy = 1.20
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/storm_dry_dusk_mesa/storm_dry_dusk_mesa.tres" id="1"]
+
+[node name="Atmosphere_storm_dry_dusk_mesa" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.86603, 0.04358, -0.49810, -0.00000, 0.99619, 0.08716, 0.50000, -0.07548, 0.86273, 0, 0, 0)
+light_color = Color(1.000, 0.878, 0.627, 1)
+light_energy = 1.30
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

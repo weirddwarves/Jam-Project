@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/overcast_suburb_poles__cool/overcast_suburb_poles__cool.tres" id="1"]
+
+[node name="Atmosphere_overcast_suburb_poles__cool" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.93969, 0.26200, -0.21985, 0.00000, 0.64279, 0.76604, 0.34202, 0.71985, -0.60402, 0, 0, 0)
+light_color = Color(0.941, 0.910, 0.816, 1)
+light_energy = 0.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

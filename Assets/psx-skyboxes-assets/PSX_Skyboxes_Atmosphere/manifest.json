@@ -1,0 +1,5387 @@
+{
+ "pack": "PSX Skyboxes & Atmosphere",
+ "strict_unique": 152,
+ "variants": 38,
+ "total_sky_sets": 190,
+ "categories": {
+  "dusk-dawn": 16,
+  "overcast": 13,
+  "storm": 15,
+  "fog": 9,
+  "night": 13,
+  "alien": 8,
+  "hell": 6,
+  "liminal": 8,
+  "aurora": 7,
+  "eclipse": 5,
+  "city": 7,
+  "underwater": 5,
+  "dream": 8,
+  "day": 9,
+  "horizon": 23
+ },
+ "closest_pairs": [
+  {
+   "rms": 0.0686,
+   "a": "overcast_flat_stratus",
+   "b": "liminal_green_overpass"
+  },
+  {
+   "rms": 0.0779,
+   "a": "sil_radio_masts_red",
+   "b": "sil_cranes_port_night"
+  },
+  {
+   "rms": 0.0806,
+   "a": "sil_oilrig_sunset",
+   "b": "sunset_bands_sea_red"
+  },
+  {
+   "rms": 0.091,
+   "a": "sil_wind_turbines_fog",
+   "b": "sil_suspension_bridge_fog"
+  },
+  {
+   "rms": 0.0964,
+   "a": "overcast_whiteout_gasholder",
+   "b": "fog_whiteout_sun"
+  },
+  {
+   "rms": 0.0989,
+   "a": "city_sodium_dome",
+   "b": "city_cooling_towers_steam"
+  },
+  {
+   "rms": 0.0989,
+   "a": "night_harvest_moon",
+   "b": "city_sodium_dome"
+  },
+  {
+   "rms": 0.1023,
+   "a": "city_sodium_dome",
+   "b": "city_rooftop_water_towers"
+  }
+ ],
+ "skies": [
+  {
+   "id": "dusk_deco_skyline",
+   "base": "dusk_deco_skyline",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "cumulus|setting sun|deco skyline",
+   "levels": 7,
+   "light": {
+    "az": 40,
+    "el": 4,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_deco_skyline/equirect.png",
+    "skies/dusk_deco_skyline/cubemap_3x2.png",
+    "skies/dusk_deco_skyline/dusk_deco_skyline.tres",
+    "skies/dusk_deco_skyline/dusk_deco_skyline_preset.tscn",
+    "skies/dusk_deco_skyline/dusk_deco_skyline_animated.tres",
+    "skies/dusk_deco_skyline/cube_px.png",
+    "skies/dusk_deco_skyline/cube_nx.png",
+    "skies/dusk_deco_skyline/cube_py.png",
+    "skies/dusk_deco_skyline/cube_ny.png",
+    "skies/dusk_deco_skyline/cube_pz.png",
+    "skies/dusk_deco_skyline/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_pine_venus",
+   "base": "dusk_pine_venus",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "thin streaks|evening star|pine treeline",
+   "levels": 6,
+   "light": {
+    "az": -70,
+    "el": 3,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_pine_venus/equirect.png",
+    "skies/dusk_pine_venus/cubemap_3x2.png",
+    "skies/dusk_pine_venus/dusk_pine_venus.tres",
+    "skies/dusk_pine_venus/dusk_pine_venus_preset.tscn",
+    "skies/dusk_pine_venus/dusk_pine_venus_animated.tres",
+    "skies/dusk_pine_venus/cube_px.png",
+    "skies/dusk_pine_venus/cube_nx.png",
+    "skies/dusk_pine_venus/cube_py.png",
+    "skies/dusk_pine_venus/cube_ny.png",
+    "skies/dusk_pine_venus/cube_pz.png",
+    "skies/dusk_pine_venus/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dawn_mist_ridges",
+   "base": "dawn_mist_ridges",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "layered ridges|rising sun|valley mist",
+   "levels": 7,
+   "light": {
+    "az": -60,
+    "el": 5,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dawn_mist_ridges/equirect.png",
+    "skies/dawn_mist_ridges/cubemap_3x2.png",
+    "skies/dawn_mist_ridges/dawn_mist_ridges.tres",
+    "skies/dawn_mist_ridges/dawn_mist_ridges_preset.tscn",
+    "skies/dawn_mist_ridges/dawn_mist_ridges_animated.tres",
+    "skies/dawn_mist_ridges/cube_px.png",
+    "skies/dawn_mist_ridges/cube_nx.png",
+    "skies/dawn_mist_ridges/cube_py.png",
+    "skies/dawn_mist_ridges/cube_ny.png",
+    "skies/dawn_mist_ridges/cube_pz.png",
+    "skies/dawn_mist_ridges/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_pylon_march",
+   "base": "dusk_pylon_march",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "stratus bands|pylon row on wires",
+   "levels": 6,
+   "light": {
+    "az": 90,
+    "el": 2,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_pylon_march/equirect.png",
+    "skies/dusk_pylon_march/cubemap_3x2.png",
+    "skies/dusk_pylon_march/dusk_pylon_march.tres",
+    "skies/dusk_pylon_march/dusk_pylon_march_preset.tscn",
+    "skies/dusk_pylon_march/dusk_pylon_march_animated.tres",
+    "skies/dusk_pylon_march/cube_px.png",
+    "skies/dusk_pylon_march/cube_nx.png",
+    "skies/dusk_pylon_march/cube_py.png",
+    "skies/dusk_pylon_march/cube_ny.png",
+    "skies/dusk_pylon_march/cube_pz.png",
+    "skies/dusk_pylon_march/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dawn_guyed_mast",
+   "base": "dawn_guyed_mast",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "cirrus|pink dawn|guyed radio mast",
+   "levels": 6,
+   "light": {
+    "az": 175,
+    "el": 2,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dawn_guyed_mast/equirect.png",
+    "skies/dawn_guyed_mast/cubemap_3x2.png",
+    "skies/dawn_guyed_mast/dawn_guyed_mast.tres",
+    "skies/dawn_guyed_mast/dawn_guyed_mast_preset.tscn",
+    "skies/dawn_guyed_mast/dawn_guyed_mast_animated.tres",
+    "skies/dawn_guyed_mast/cube_px.png",
+    "skies/dawn_guyed_mast/cube_nx.png",
+    "skies/dawn_guyed_mast/cube_py.png",
+    "skies/dawn_guyed_mast/cube_ny.png",
+    "skies/dawn_guyed_mast/cube_pz.png",
+    "skies/dawn_guyed_mast/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sunset_lighthouse_sea",
+   "base": "sunset_lighthouse_sea",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "sun glitter sea|lighthouse and beam",
+   "levels": 7,
+   "light": {
+    "az": -20,
+    "el": 5,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sunset_lighthouse_sea/equirect.png",
+    "skies/sunset_lighthouse_sea/cubemap_3x2.png",
+    "skies/sunset_lighthouse_sea/sunset_lighthouse_sea.tres",
+    "skies/sunset_lighthouse_sea/sunset_lighthouse_sea_preset.tscn",
+    "skies/sunset_lighthouse_sea/sunset_lighthouse_sea_animated.tres",
+    "skies/sunset_lighthouse_sea/cube_px.png",
+    "skies/sunset_lighthouse_sea/cube_nx.png",
+    "skies/sunset_lighthouse_sea/cube_py.png",
+    "skies/sunset_lighthouse_sea/cube_ny.png",
+    "skies/sunset_lighthouse_sea/cube_pz.png",
+    "skies/sunset_lighthouse_sea/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_godrays_hills",
+   "base": "dusk_godrays_hills",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "crepuscular rays|hidden sun behind bank|hills",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 9,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_godrays_hills/equirect.png",
+    "skies/dusk_godrays_hills/cubemap_3x2.png",
+    "skies/dusk_godrays_hills/dusk_godrays_hills.tres",
+    "skies/dusk_godrays_hills/dusk_godrays_hills_preset.tscn",
+    "skies/dusk_godrays_hills/dusk_godrays_hills_animated.tres",
+    "skies/dusk_godrays_hills/cube_px.png",
+    "skies/dusk_godrays_hills/cube_nx.png",
+    "skies/dusk_godrays_hills/cube_py.png",
+    "skies/dusk_godrays_hills/cube_ny.png",
+    "skies/dusk_godrays_hills/cube_pz.png",
+    "skies/dusk_godrays_hills/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dawn_mackerel_sea",
+   "base": "dawn_mackerel_sea",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "rows of altocumulus|flat pink sea",
+   "levels": 6,
+   "light": {
+    "az": 120,
+    "el": 3,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dawn_mackerel_sea/equirect.png",
+    "skies/dawn_mackerel_sea/cubemap_3x2.png",
+    "skies/dawn_mackerel_sea/dawn_mackerel_sea.tres",
+    "skies/dawn_mackerel_sea/dawn_mackerel_sea_preset.tscn",
+    "skies/dawn_mackerel_sea/dawn_mackerel_sea_animated.tres",
+    "skies/dawn_mackerel_sea/cube_px.png",
+    "skies/dawn_mackerel_sea/cube_nx.png",
+    "skies/dawn_mackerel_sea/cube_py.png",
+    "skies/dawn_mackerel_sea/cube_ny.png",
+    "skies/dawn_mackerel_sea/cube_pz.png",
+    "skies/dawn_mackerel_sea/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_desert_buttes",
+   "base": "dusk_desert_buttes",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "lenticular clouds|huge red sun|mesa buttes",
+   "levels": 7,
+   "light": {
+    "az": -110,
+    "el": 5,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_desert_buttes/equirect.png",
+    "skies/dusk_desert_buttes/cubemap_3x2.png",
+    "skies/dusk_desert_buttes/dusk_desert_buttes.tres",
+    "skies/dusk_desert_buttes/dusk_desert_buttes_preset.tscn",
+    "skies/dusk_desert_buttes/dusk_desert_buttes_animated.tres",
+    "skies/dusk_desert_buttes/cube_px.png",
+    "skies/dusk_desert_buttes/cube_nx.png",
+    "skies/dusk_desert_buttes/cube_py.png",
+    "skies/dusk_desert_buttes/cube_ny.png",
+    "skies/dusk_desert_buttes/cube_pz.png",
+    "skies/dusk_desert_buttes/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_refinery_smog",
+   "base": "dusk_refinery_smog",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "smog layers|orange sun disc|smokestack plumes",
+   "levels": 6,
+   "light": {
+    "az": -15,
+    "el": 4,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_refinery_smog/equirect.png",
+    "skies/dusk_refinery_smog/cubemap_3x2.png",
+    "skies/dusk_refinery_smog/dusk_refinery_smog.tres",
+    "skies/dusk_refinery_smog/dusk_refinery_smog_preset.tscn",
+    "skies/dusk_refinery_smog/dusk_refinery_smog_animated.tres",
+    "skies/dusk_refinery_smog/cube_px.png",
+    "skies/dusk_refinery_smog/cube_nx.png",
+    "skies/dusk_refinery_smog/cube_py.png",
+    "skies/dusk_refinery_smog/cube_ny.png",
+    "skies/dusk_refinery_smog/cube_pz.png",
+    "skies/dusk_refinery_smog/cube_nz.png"
+   ]
+  },
+  {
+   "id": "bluehour_city_crescent",
+   "base": "bluehour_city_crescent",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "blue hour|thin crescent moon|lit window skyline",
+   "levels": 7,
+   "light": {
+    "az": 60,
+    "el": 38,
+    "energy": 0.5,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/bluehour_city_crescent/equirect.png",
+    "skies/bluehour_city_crescent/cubemap_3x2.png",
+    "skies/bluehour_city_crescent/bluehour_city_crescent.tres",
+    "skies/bluehour_city_crescent/bluehour_city_crescent_preset.tscn",
+    "skies/bluehour_city_crescent/bluehour_city_crescent_animated.tres",
+    "skies/bluehour_city_crescent/cube_px.png",
+    "skies/bluehour_city_crescent/cube_nx.png",
+    "skies/bluehour_city_crescent/cube_py.png",
+    "skies/bluehour_city_crescent/cube_ny.png",
+    "skies/bluehour_city_crescent/cube_pz.png",
+    "skies/bluehour_city_crescent/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dawn_turbine_fields",
+   "base": "dawn_turbine_fields",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "low stratus|pale sunrise|wind turbines",
+   "levels": 7,
+   "light": {
+    "az": -160,
+    "el": 4,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dawn_turbine_fields/equirect.png",
+    "skies/dawn_turbine_fields/cubemap_3x2.png",
+    "skies/dawn_turbine_fields/dawn_turbine_fields.tres",
+    "skies/dawn_turbine_fields/dawn_turbine_fields_preset.tscn",
+    "skies/dawn_turbine_fields/dawn_turbine_fields_animated.tres",
+    "skies/dawn_turbine_fields/cube_px.png",
+    "skies/dawn_turbine_fields/cube_nx.png",
+    "skies/dawn_turbine_fields/cube_py.png",
+    "skies/dawn_turbine_fields/cube_ny.png",
+    "skies/dawn_turbine_fields/cube_pz.png",
+    "skies/dawn_turbine_fields/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_ferris_fair",
+   "base": "dusk_ferris_fair",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "cotton-candy cirrus|ferris wheel lit gondolas",
+   "levels": 6,
+   "light": {
+    "az": -100,
+    "el": 6,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_ferris_fair/equirect.png",
+    "skies/dusk_ferris_fair/cubemap_3x2.png",
+    "skies/dusk_ferris_fair/dusk_ferris_fair.tres",
+    "skies/dusk_ferris_fair/dusk_ferris_fair_preset.tscn",
+    "skies/dusk_ferris_fair/dusk_ferris_fair_animated.tres",
+    "skies/dusk_ferris_fair/cube_px.png",
+    "skies/dusk_ferris_fair/cube_nx.png",
+    "skies/dusk_ferris_fair/cube_py.png",
+    "skies/dusk_ferris_fair/cube_ny.png",
+    "skies/dusk_ferris_fair/cube_pz.png",
+    "skies/dusk_ferris_fair/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sunset_palm_cumulus",
+   "base": "sunset_palm_cumulus",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "towering cumulus|tropical sea|palm silhouettes",
+   "levels": 7,
+   "light": {
+    "az": 30,
+    "el": 6,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sunset_palm_cumulus/equirect.png",
+    "skies/sunset_palm_cumulus/cubemap_3x2.png",
+    "skies/sunset_palm_cumulus/sunset_palm_cumulus.tres",
+    "skies/sunset_palm_cumulus/sunset_palm_cumulus_preset.tscn",
+    "skies/sunset_palm_cumulus/sunset_palm_cumulus_animated.tres",
+    "skies/sunset_palm_cumulus/cube_px.png",
+    "skies/sunset_palm_cumulus/cube_nx.png",
+    "skies/sunset_palm_cumulus/cube_py.png",
+    "skies/sunset_palm_cumulus/cube_ny.png",
+    "skies/sunset_palm_cumulus/cube_pz.png",
+    "skies/sunset_palm_cumulus/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_suspension_bridge",
+   "base": "dusk_suspension_bridge",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "violet high cloud|long bridge on water",
+   "levels": 6,
+   "light": {
+    "az": -135,
+    "el": 2,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_suspension_bridge/equirect.png",
+    "skies/dusk_suspension_bridge/cubemap_3x2.png",
+    "skies/dusk_suspension_bridge/dusk_suspension_bridge.tres",
+    "skies/dusk_suspension_bridge/dusk_suspension_bridge_preset.tscn",
+    "skies/dusk_suspension_bridge/dusk_suspension_bridge_animated.tres",
+    "skies/dusk_suspension_bridge/cube_px.png",
+    "skies/dusk_suspension_bridge/cube_nx.png",
+    "skies/dusk_suspension_bridge/cube_py.png",
+    "skies/dusk_suspension_bridge/cube_ny.png",
+    "skies/dusk_suspension_bridge/cube_pz.png",
+    "skies/dusk_suspension_bridge/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_flat_stratus",
+   "base": "overcast_flat_stratus",
+   "variant": null,
+   "category": "overcast",
+   "subject": "seamless stratus sheet|far treeline",
+   "levels": 6,
+   "light": {
+    "az": 30,
+    "el": 60,
+    "energy": 0.55,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_flat_stratus/equirect.png",
+    "skies/overcast_flat_stratus/cubemap_3x2.png",
+    "skies/overcast_flat_stratus/overcast_flat_stratus.tres",
+    "skies/overcast_flat_stratus/overcast_flat_stratus_preset.tscn",
+    "skies/overcast_flat_stratus/overcast_flat_stratus_animated.tres",
+    "skies/overcast_flat_stratus/cube_px.png",
+    "skies/overcast_flat_stratus/cube_nx.png",
+    "skies/overcast_flat_stratus/cube_py.png",
+    "skies/overcast_flat_stratus/cube_ny.png",
+    "skies/overcast_flat_stratus/cube_pz.png",
+    "skies/overcast_flat_stratus/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_rain_curtains",
+   "base": "overcast_rain_curtains",
+   "variant": null,
+   "category": "overcast",
+   "subject": "slate cloud ceiling|hanging rain curtains|wet hills",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_rain_curtains/equirect.png",
+    "skies/overcast_rain_curtains/cubemap_3x2.png",
+    "skies/overcast_rain_curtains/overcast_rain_curtains.tres",
+    "skies/overcast_rain_curtains/overcast_rain_curtains_preset.tscn",
+    "skies/overcast_rain_curtains/overcast_rain_curtains_animated.tres",
+    "skies/overcast_rain_curtains/cube_px.png",
+    "skies/overcast_rain_curtains/cube_nx.png",
+    "skies/overcast_rain_curtains/cube_py.png",
+    "skies/overcast_rain_curtains/cube_ny.png",
+    "skies/overcast_rain_curtains/cube_pz.png",
+    "skies/overcast_rain_curtains/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_sunbeam_break",
+   "base": "overcast_sunbeam_break",
+   "variant": null,
+   "category": "overcast",
+   "subject": "break in the cloud|pale blue window|snow peaks",
+   "levels": 7,
+   "light": {
+    "az": 80,
+    "el": 38,
+    "energy": 1.2,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_sunbeam_break/equirect.png",
+    "skies/overcast_sunbeam_break/cubemap_3x2.png",
+    "skies/overcast_sunbeam_break/overcast_sunbeam_break.tres",
+    "skies/overcast_sunbeam_break/overcast_sunbeam_break_preset.tscn",
+    "skies/overcast_sunbeam_break/overcast_sunbeam_break_animated.tres",
+    "skies/overcast_sunbeam_break/cube_px.png",
+    "skies/overcast_sunbeam_break/cube_nx.png",
+    "skies/overcast_sunbeam_break/cube_py.png",
+    "skies/overcast_sunbeam_break/cube_ny.png",
+    "skies/overcast_sunbeam_break/cube_pz.png",
+    "skies/overcast_sunbeam_break/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_mammatus_aftermath",
+   "base": "overcast_mammatus_aftermath",
+   "variant": null,
+   "category": "overcast",
+   "subject": "mammatus pouches|yellow storm light|cornfield flatland",
+   "levels": 6,
+   "light": {
+    "az": -90,
+    "el": 40,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_mammatus_aftermath/equirect.png",
+    "skies/overcast_mammatus_aftermath/cubemap_3x2.png",
+    "skies/overcast_mammatus_aftermath/overcast_mammatus_aftermath.tres",
+    "skies/overcast_mammatus_aftermath/overcast_mammatus_aftermath_preset.tscn",
+    "skies/overcast_mammatus_aftermath/overcast_mammatus_aftermath_animated.tres",
+    "skies/overcast_mammatus_aftermath/cube_px.png",
+    "skies/overcast_mammatus_aftermath/cube_nx.png",
+    "skies/overcast_mammatus_aftermath/cube_py.png",
+    "skies/overcast_mammatus_aftermath/cube_ny.png",
+    "skies/overcast_mammatus_aftermath/cube_pz.png",
+    "skies/overcast_mammatus_aftermath/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_ashfall_volcano",
+   "base": "overcast_ashfall_volcano",
+   "variant": null,
+   "category": "overcast",
+   "subject": "ash cloud plume|glowing crater|volcano",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_ashfall_volcano/equirect.png",
+    "skies/overcast_ashfall_volcano/cubemap_3x2.png",
+    "skies/overcast_ashfall_volcano/overcast_ashfall_volcano.tres",
+    "skies/overcast_ashfall_volcano/overcast_ashfall_volcano_preset.tscn",
+    "skies/overcast_ashfall_volcano/overcast_ashfall_volcano_animated.tres",
+    "skies/overcast_ashfall_volcano/cube_px.png",
+    "skies/overcast_ashfall_volcano/cube_nx.png",
+    "skies/overcast_ashfall_volcano/cube_py.png",
+    "skies/overcast_ashfall_volcano/cube_ny.png",
+    "skies/overcast_ashfall_volcano/cube_pz.png",
+    "skies/overcast_ashfall_volcano/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_winter_deadwood",
+   "base": "overcast_winter_deadwood",
+   "variant": null,
+   "category": "overcast",
+   "subject": "milk-white sky|bare dead trees|faint sun",
+   "levels": 5,
+   "light": {
+    "az": -60,
+    "el": 22,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_winter_deadwood/equirect.png",
+    "skies/overcast_winter_deadwood/cubemap_3x2.png",
+    "skies/overcast_winter_deadwood/overcast_winter_deadwood.tres",
+    "skies/overcast_winter_deadwood/overcast_winter_deadwood_preset.tscn",
+    "skies/overcast_winter_deadwood/overcast_winter_deadwood_animated.tres",
+    "skies/overcast_winter_deadwood/cube_px.png",
+    "skies/overcast_winter_deadwood/cube_nx.png",
+    "skies/overcast_winter_deadwood/cube_py.png",
+    "skies/overcast_winter_deadwood/cube_ny.png",
+    "skies/overcast_winter_deadwood/cube_pz.png",
+    "skies/overcast_winter_deadwood/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_cooling_towers",
+   "base": "overcast_cooling_towers",
+   "variant": null,
+   "category": "overcast",
+   "subject": "yellow-grey ceiling|cooling towers and steam",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 50,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_cooling_towers/equirect.png",
+    "skies/overcast_cooling_towers/cubemap_3x2.png",
+    "skies/overcast_cooling_towers/overcast_cooling_towers.tres",
+    "skies/overcast_cooling_towers/overcast_cooling_towers_preset.tscn",
+    "skies/overcast_cooling_towers/overcast_cooling_towers_animated.tres",
+    "skies/overcast_cooling_towers/cube_px.png",
+    "skies/overcast_cooling_towers/cube_nx.png",
+    "skies/overcast_cooling_towers/cube_py.png",
+    "skies/overcast_cooling_towers/cube_ny.png",
+    "skies/overcast_cooling_towers/cube_pz.png",
+    "skies/overcast_cooling_towers/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_harbour_cranes",
+   "base": "overcast_harbour_cranes",
+   "variant": null,
+   "category": "overcast",
+   "subject": "cold blue-grey sky|container cranes|tanker on the sea",
+   "levels": 6,
+   "light": {
+    "az": 60,
+    "el": 50,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_harbour_cranes/equirect.png",
+    "skies/overcast_harbour_cranes/cubemap_3x2.png",
+    "skies/overcast_harbour_cranes/overcast_harbour_cranes.tres",
+    "skies/overcast_harbour_cranes/overcast_harbour_cranes_preset.tscn",
+    "skies/overcast_harbour_cranes/overcast_harbour_cranes_animated.tres",
+    "skies/overcast_harbour_cranes/cube_px.png",
+    "skies/overcast_harbour_cranes/cube_nx.png",
+    "skies/overcast_harbour_cranes/cube_py.png",
+    "skies/overcast_harbour_cranes/cube_ny.png",
+    "skies/overcast_harbour_cranes/cube_pz.png",
+    "skies/overcast_harbour_cranes/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_gothic_gloom",
+   "base": "overcast_gothic_gloom",
+   "variant": null,
+   "category": "overcast",
+   "subject": "bruised cloud mass|gothic church and graves|low dim sun",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_gothic_gloom/equirect.png",
+    "skies/overcast_gothic_gloom/cubemap_3x2.png",
+    "skies/overcast_gothic_gloom/overcast_gothic_gloom.tres",
+    "skies/overcast_gothic_gloom/overcast_gothic_gloom_preset.tscn",
+    "skies/overcast_gothic_gloom/overcast_gothic_gloom_animated.tres",
+    "skies/overcast_gothic_gloom/cube_px.png",
+    "skies/overcast_gothic_gloom/cube_nx.png",
+    "skies/overcast_gothic_gloom/cube_py.png",
+    "skies/overcast_gothic_gloom/cube_ny.png",
+    "skies/overcast_gothic_gloom/cube_pz.png",
+    "skies/overcast_gothic_gloom/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_suburb_poles",
+   "base": "overcast_suburb_poles",
+   "variant": null,
+   "category": "overcast",
+   "subject": "beige haze sky|telegraph pole row|flat suburb",
+   "levels": 5,
+   "light": {
+    "az": -20,
+    "el": 50,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_suburb_poles/equirect.png",
+    "skies/overcast_suburb_poles/cubemap_3x2.png",
+    "skies/overcast_suburb_poles/overcast_suburb_poles.tres",
+    "skies/overcast_suburb_poles/overcast_suburb_poles_preset.tscn",
+    "skies/overcast_suburb_poles/overcast_suburb_poles_animated.tres",
+    "skies/overcast_suburb_poles/cube_px.png",
+    "skies/overcast_suburb_poles/cube_nx.png",
+    "skies/overcast_suburb_poles/cube_py.png",
+    "skies/overcast_suburb_poles/cube_ny.png",
+    "skies/overcast_suburb_poles/cube_pz.png",
+    "skies/overcast_suburb_poles/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_whiteout_gasholder",
+   "base": "overcast_whiteout_gasholder",
+   "variant": null,
+   "category": "overcast",
+   "subject": "overexposed milk sky|gasholder and chimney",
+   "levels": 5,
+   "light": {
+    "az": 40,
+    "el": 30,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_whiteout_gasholder/equirect.png",
+    "skies/overcast_whiteout_gasholder/cubemap_3x2.png",
+    "skies/overcast_whiteout_gasholder/overcast_whiteout_gasholder.tres",
+    "skies/overcast_whiteout_gasholder/overcast_whiteout_gasholder_preset.tscn",
+    "skies/overcast_whiteout_gasholder/overcast_whiteout_gasholder_animated.tres",
+    "skies/overcast_whiteout_gasholder/cube_px.png",
+    "skies/overcast_whiteout_gasholder/cube_nx.png",
+    "skies/overcast_whiteout_gasholder/cube_py.png",
+    "skies/overcast_whiteout_gasholder/cube_ny.png",
+    "skies/overcast_whiteout_gasholder/cube_pz.png",
+    "skies/overcast_whiteout_gasholder/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_sea_forkbolt",
+   "base": "storm_sea_forkbolt",
+   "variant": null,
+   "category": "storm",
+   "subject": "anvil wall|forked bolt|open sea",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 40,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_sea_forkbolt/equirect.png",
+    "skies/storm_sea_forkbolt/cubemap_3x2.png",
+    "skies/storm_sea_forkbolt/storm_sea_forkbolt.tres",
+    "skies/storm_sea_forkbolt/storm_sea_forkbolt_preset.tscn",
+    "skies/storm_sea_forkbolt/storm_sea_forkbolt_animated.tres",
+    "skies/storm_sea_forkbolt/cube_px.png",
+    "skies/storm_sea_forkbolt/cube_nx.png",
+    "skies/storm_sea_forkbolt/cube_py.png",
+    "skies/storm_sea_forkbolt/cube_ny.png",
+    "skies/storm_sea_forkbolt/cube_pz.png",
+    "skies/storm_sea_forkbolt/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_supercell_anvil",
+   "base": "storm_supercell_anvil",
+   "variant": null,
+   "category": "storm",
+   "subject": "green supercell anvil|wall cloud and mammatus|wheat plain",
+   "levels": 6,
+   "light": {
+    "az": -90,
+    "el": 40,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_supercell_anvil/equirect.png",
+    "skies/storm_supercell_anvil/cubemap_3x2.png",
+    "skies/storm_supercell_anvil/storm_supercell_anvil.tres",
+    "skies/storm_supercell_anvil/storm_supercell_anvil_preset.tscn",
+    "skies/storm_supercell_anvil/storm_supercell_anvil_animated.tres",
+    "skies/storm_supercell_anvil/cube_px.png",
+    "skies/storm_supercell_anvil/cube_nx.png",
+    "skies/storm_supercell_anvil/cube_py.png",
+    "skies/storm_supercell_anvil/cube_ny.png",
+    "skies/storm_supercell_anvil/cube_pz.png",
+    "skies/storm_supercell_anvil/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_tornado_plain",
+   "base": "storm_tornado_plain",
+   "variant": null,
+   "category": "storm",
+   "subject": "wall cloud|funnel tornado|dust skirt",
+   "levels": 6,
+   "light": {
+    "az": -60,
+    "el": 45,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_tornado_plain/equirect.png",
+    "skies/storm_tornado_plain/cubemap_3x2.png",
+    "skies/storm_tornado_plain/storm_tornado_plain.tres",
+    "skies/storm_tornado_plain/storm_tornado_plain_preset.tscn",
+    "skies/storm_tornado_plain/storm_tornado_plain_animated.tres",
+    "skies/storm_tornado_plain/cube_px.png",
+    "skies/storm_tornado_plain/cube_nx.png",
+    "skies/storm_tornado_plain/cube_py.png",
+    "skies/storm_tornado_plain/cube_ny.png",
+    "skies/storm_tornado_plain/cube_pz.png",
+    "skies/storm_tornado_plain/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_night_sheet_city",
+   "base": "storm_night_sheet_city",
+   "variant": null,
+   "category": "storm",
+   "subject": "sheet lightning inside cloud|lit city skyline at night",
+   "levels": 6,
+   "light": {
+    "az": 20,
+    "el": 30,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_night_sheet_city/equirect.png",
+    "skies/storm_night_sheet_city/cubemap_3x2.png",
+    "skies/storm_night_sheet_city/storm_night_sheet_city.tres",
+    "skies/storm_night_sheet_city/storm_night_sheet_city_preset.tscn",
+    "skies/storm_night_sheet_city/storm_night_sheet_city_animated.tres",
+    "skies/storm_night_sheet_city/cube_px.png",
+    "skies/storm_night_sheet_city/cube_nx.png",
+    "skies/storm_night_sheet_city/cube_py.png",
+    "skies/storm_night_sheet_city/cube_ny.png",
+    "skies/storm_night_sheet_city/cube_pz.png",
+    "skies/storm_night_sheet_city/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_pine_triple_bolt",
+   "base": "storm_pine_triple_bolt",
+   "variant": null,
+   "category": "storm",
+   "subject": "purple thunderhead|triple bolts|pine treeline",
+   "levels": 6,
+   "light": {
+    "az": 10,
+    "el": 45,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_pine_triple_bolt/equirect.png",
+    "skies/storm_pine_triple_bolt/cubemap_3x2.png",
+    "skies/storm_pine_triple_bolt/storm_pine_triple_bolt.tres",
+    "skies/storm_pine_triple_bolt/storm_pine_triple_bolt_preset.tscn",
+    "skies/storm_pine_triple_bolt/storm_pine_triple_bolt_animated.tres",
+    "skies/storm_pine_triple_bolt/cube_px.png",
+    "skies/storm_pine_triple_bolt/cube_nx.png",
+    "skies/storm_pine_triple_bolt/cube_py.png",
+    "skies/storm_pine_triple_bolt/cube_ny.png",
+    "skies/storm_pine_triple_bolt/cube_pz.png",
+    "skies/storm_pine_triple_bolt/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_haboob_wall",
+   "base": "storm_haboob_wall",
+   "variant": null,
+   "category": "storm",
+   "subject": "advancing dust wall|brown sky|mesa",
+   "levels": 6,
+   "light": {
+    "az": 120,
+    "el": 40,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_haboob_wall/equirect.png",
+    "skies/storm_haboob_wall/cubemap_3x2.png",
+    "skies/storm_haboob_wall/storm_haboob_wall.tres",
+    "skies/storm_haboob_wall/storm_haboob_wall_preset.tscn",
+    "skies/storm_haboob_wall/storm_haboob_wall_animated.tres",
+    "skies/storm_haboob_wall/cube_px.png",
+    "skies/storm_haboob_wall/cube_nx.png",
+    "skies/storm_haboob_wall/cube_py.png",
+    "skies/storm_haboob_wall/cube_ny.png",
+    "skies/storm_haboob_wall/cube_pz.png",
+    "skies/storm_haboob_wall/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_hurricane_eye",
+   "base": "storm_hurricane_eye",
+   "variant": null,
+   "category": "storm",
+   "subject": "hurricane spiral overhead|eye at zenith|flooded sea",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 85,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_hurricane_eye/equirect.png",
+    "skies/storm_hurricane_eye/cubemap_3x2.png",
+    "skies/storm_hurricane_eye/storm_hurricane_eye.tres",
+    "skies/storm_hurricane_eye/storm_hurricane_eye_preset.tscn",
+    "skies/storm_hurricane_eye/storm_hurricane_eye_animated.tres",
+    "skies/storm_hurricane_eye/cube_px.png",
+    "skies/storm_hurricane_eye/cube_nx.png",
+    "skies/storm_hurricane_eye/cube_py.png",
+    "skies/storm_hurricane_eye/cube_ny.png",
+    "skies/storm_hurricane_eye/cube_pz.png",
+    "skies/storm_hurricane_eye/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_rain_hills_far_bolt",
+   "base": "storm_rain_hills_far_bolt",
+   "variant": null,
+   "category": "storm",
+   "subject": "rain shafts under dark base|single far bolt|green hills",
+   "levels": 6,
+   "light": {
+    "az": -10,
+    "el": 40,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_rain_hills_far_bolt/equirect.png",
+    "skies/storm_rain_hills_far_bolt/cubemap_3x2.png",
+    "skies/storm_rain_hills_far_bolt/storm_rain_hills_far_bolt.tres",
+    "skies/storm_rain_hills_far_bolt/storm_rain_hills_far_bolt_preset.tscn",
+    "skies/storm_rain_hills_far_bolt/storm_rain_hills_far_bolt_animated.tres",
+    "skies/storm_rain_hills_far_bolt/cube_px.png",
+    "skies/storm_rain_hills_far_bolt/cube_nx.png",
+    "skies/storm_rain_hills_far_bolt/cube_py.png",
+    "skies/storm_rain_hills_far_bolt/cube_ny.png",
+    "skies/storm_rain_hills_far_bolt/cube_pz.png",
+    "skies/storm_rain_hills_far_bolt/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_pylon_strike",
+   "base": "storm_pylon_strike",
+   "variant": null,
+   "category": "storm",
+   "subject": "teal storm ceiling|bolt hitting pylon line|wires",
+   "levels": 6,
+   "light": {
+    "az": -15,
+    "el": 35,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_pylon_strike/equirect.png",
+    "skies/storm_pylon_strike/cubemap_3x2.png",
+    "skies/storm_pylon_strike/storm_pylon_strike.tres",
+    "skies/storm_pylon_strike/storm_pylon_strike_preset.tscn",
+    "skies/storm_pylon_strike/storm_pylon_strike_animated.tres",
+    "skies/storm_pylon_strike/cube_px.png",
+    "skies/storm_pylon_strike/cube_nx.png",
+    "skies/storm_pylon_strike/cube_py.png",
+    "skies/storm_pylon_strike/cube_ny.png",
+    "skies/storm_pylon_strike/cube_pz.png",
+    "skies/storm_pylon_strike/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_lighthouse_night",
+   "base": "storm_lighthouse_night",
+   "variant": null,
+   "category": "storm",
+   "subject": "night squall|lighthouse beam through rain|black rolling swell",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 30,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_lighthouse_night/equirect.png",
+    "skies/storm_lighthouse_night/cubemap_3x2.png",
+    "skies/storm_lighthouse_night/storm_lighthouse_night.tres",
+    "skies/storm_lighthouse_night/storm_lighthouse_night_preset.tscn",
+    "skies/storm_lighthouse_night/storm_lighthouse_night_animated.tres",
+    "skies/storm_lighthouse_night/cube_px.png",
+    "skies/storm_lighthouse_night/cube_nx.png",
+    "skies/storm_lighthouse_night/cube_py.png",
+    "skies/storm_lighthouse_night/cube_ny.png",
+    "skies/storm_lighthouse_night/cube_pz.png",
+    "skies/storm_lighthouse_night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_dry_dusk_mesa",
+   "base": "storm_dry_dusk_mesa",
+   "variant": null,
+   "category": "storm",
+   "subject": "orange sunset under thunderheads|distant dry bolts|buttes",
+   "levels": 7,
+   "light": {
+    "az": -150,
+    "el": 5,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_dry_dusk_mesa/equirect.png",
+    "skies/storm_dry_dusk_mesa/cubemap_3x2.png",
+    "skies/storm_dry_dusk_mesa/storm_dry_dusk_mesa.tres",
+    "skies/storm_dry_dusk_mesa/storm_dry_dusk_mesa_preset.tscn",
+    "skies/storm_dry_dusk_mesa/storm_dry_dusk_mesa_animated.tres",
+    "skies/storm_dry_dusk_mesa/cube_px.png",
+    "skies/storm_dry_dusk_mesa/cube_nx.png",
+    "skies/storm_dry_dusk_mesa/cube_py.png",
+    "skies/storm_dry_dusk_mesa/cube_ny.png",
+    "skies/storm_dry_dusk_mesa/cube_pz.png",
+    "skies/storm_dry_dusk_mesa/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_mast_strike",
+   "base": "storm_mast_strike",
+   "variant": null,
+   "category": "storm",
+   "subject": "charcoal sky|bolt on a radio mast|red beacons",
+   "levels": 6,
+   "light": {
+    "az": 20,
+    "el": 40,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_mast_strike/equirect.png",
+    "skies/storm_mast_strike/cubemap_3x2.png",
+    "skies/storm_mast_strike/storm_mast_strike.tres",
+    "skies/storm_mast_strike/storm_mast_strike_preset.tscn",
+    "skies/storm_mast_strike/storm_mast_strike_animated.tres",
+    "skies/storm_mast_strike/cube_px.png",
+    "skies/storm_mast_strike/cube_nx.png",
+    "skies/storm_mast_strike/cube_py.png",
+    "skies/storm_mast_strike/cube_ny.png",
+    "skies/storm_mast_strike/cube_pz.png",
+    "skies/storm_mast_strike/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_pine_valley",
+   "base": "fog_pine_valley",
+   "variant": null,
+   "category": "fog",
+   "subject": "white fog bank|five receding pine layers",
+   "levels": 7,
+   "light": {
+    "az": 30,
+    "el": 55,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_pine_valley/equirect.png",
+    "skies/fog_pine_valley/cubemap_3x2.png",
+    "skies/fog_pine_valley/fog_pine_valley.tres",
+    "skies/fog_pine_valley/fog_pine_valley_preset.tscn",
+    "skies/fog_pine_valley/fog_pine_valley_animated.tres",
+    "skies/fog_pine_valley/cube_px.png",
+    "skies/fog_pine_valley/cube_nx.png",
+    "skies/fog_pine_valley/cube_py.png",
+    "skies/fog_pine_valley/cube_ny.png",
+    "skies/fog_pine_valley/cube_pz.png",
+    "skies/fog_pine_valley/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_harbour_morning",
+   "base": "fog_harbour_morning",
+   "variant": null,
+   "category": "fog",
+   "subject": "pale sea fog|sailing ship ghost|buoy-flat water",
+   "levels": 7,
+   "light": {
+    "az": -70,
+    "el": 16,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_harbour_morning/equirect.png",
+    "skies/fog_harbour_morning/cubemap_3x2.png",
+    "skies/fog_harbour_morning/fog_harbour_morning.tres",
+    "skies/fog_harbour_morning/fog_harbour_morning_preset.tscn",
+    "skies/fog_harbour_morning/fog_harbour_morning_animated.tres",
+    "skies/fog_harbour_morning/cube_px.png",
+    "skies/fog_harbour_morning/cube_nx.png",
+    "skies/fog_harbour_morning/cube_py.png",
+    "skies/fog_harbour_morning/cube_ny.png",
+    "skies/fog_harbour_morning/cube_pz.png",
+    "skies/fog_harbour_morning/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_graveyard_moon",
+   "base": "fog_graveyard_moon",
+   "variant": null,
+   "category": "fog",
+   "subject": "green-grey mist|moon smeared behind fog|dead trees and chapel",
+   "levels": 6,
+   "light": {
+    "az": 50,
+    "el": 30,
+    "energy": 0.7,
+    "kind": "moon"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_graveyard_moon/equirect.png",
+    "skies/fog_graveyard_moon/cubemap_3x2.png",
+    "skies/fog_graveyard_moon/fog_graveyard_moon.tres",
+    "skies/fog_graveyard_moon/fog_graveyard_moon_preset.tscn",
+    "skies/fog_graveyard_moon/fog_graveyard_moon_animated.tres",
+    "skies/fog_graveyard_moon/cube_px.png",
+    "skies/fog_graveyard_moon/cube_nx.png",
+    "skies/fog_graveyard_moon/cube_py.png",
+    "skies/fog_graveyard_moon/cube_ny.png",
+    "skies/fog_graveyard_moon/cube_pz.png",
+    "skies/fog_graveyard_moon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_gaslamp_smog",
+   "base": "fog_gaslamp_smog",
+   "variant": null,
+   "category": "fog",
+   "subject": "brown pea-soup smog|haloed gas lamps|ruined skyline",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_gaslamp_smog/equirect.png",
+    "skies/fog_gaslamp_smog/cubemap_3x2.png",
+    "skies/fog_gaslamp_smog/fog_gaslamp_smog.tres",
+    "skies/fog_gaslamp_smog/fog_gaslamp_smog_preset.tscn",
+    "skies/fog_gaslamp_smog/fog_gaslamp_smog_animated.tres",
+    "skies/fog_gaslamp_smog/cube_px.png",
+    "skies/fog_gaslamp_smog/cube_nx.png",
+    "skies/fog_gaslamp_smog/cube_py.png",
+    "skies/fog_gaslamp_smog/cube_ny.png",
+    "skies/fog_gaslamp_smog/cube_pz.png",
+    "skies/fog_gaslamp_smog/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_refinery_flare",
+   "base": "fog_refinery_flare",
+   "variant": null,
+   "category": "fog",
+   "subject": "grey-orange smog|gas flare stack|flame haze",
+   "levels": 6,
+   "light": {
+    "az": 80,
+    "el": 6,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_refinery_flare/equirect.png",
+    "skies/fog_refinery_flare/cubemap_3x2.png",
+    "skies/fog_refinery_flare/fog_refinery_flare.tres",
+    "skies/fog_refinery_flare/fog_refinery_flare_preset.tscn",
+    "skies/fog_refinery_flare/fog_refinery_flare_animated.tres",
+    "skies/fog_refinery_flare/cube_px.png",
+    "skies/fog_refinery_flare/cube_nx.png",
+    "skies/fog_refinery_flare/cube_py.png",
+    "skies/fog_refinery_flare/cube_ny.png",
+    "skies/fog_refinery_flare/cube_pz.png",
+    "skies/fog_refinery_flare/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_swamp_fireflies",
+   "base": "fog_swamp_fireflies",
+   "variant": null,
+   "category": "fog",
+   "subject": "low green mist|cypress knees line|fireflies",
+   "levels": 6,
+   "light": {
+    "az": -40,
+    "el": 35,
+    "energy": 0.45,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_swamp_fireflies/equirect.png",
+    "skies/fog_swamp_fireflies/cubemap_3x2.png",
+    "skies/fog_swamp_fireflies/fog_swamp_fireflies.tres",
+    "skies/fog_swamp_fireflies/fog_swamp_fireflies_preset.tscn",
+    "skies/fog_swamp_fireflies/fog_swamp_fireflies_animated.tres",
+    "skies/fog_swamp_fireflies/cube_px.png",
+    "skies/fog_swamp_fireflies/cube_nx.png",
+    "skies/fog_swamp_fireflies/cube_py.png",
+    "skies/fog_swamp_fireflies/cube_ny.png",
+    "skies/fog_swamp_fireflies/cube_pz.png",
+    "skies/fog_swamp_fireflies/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_alpine_layers",
+   "base": "fog_alpine_layers",
+   "variant": null,
+   "category": "fog",
+   "subject": "cold blue fog layers|peaks above the inversion|tiny sun",
+   "levels": 7,
+   "light": {
+    "az": 100,
+    "el": 14,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_alpine_layers/equirect.png",
+    "skies/fog_alpine_layers/cubemap_3x2.png",
+    "skies/fog_alpine_layers/fog_alpine_layers.tres",
+    "skies/fog_alpine_layers/fog_alpine_layers_preset.tscn",
+    "skies/fog_alpine_layers/fog_alpine_layers_animated.tres",
+    "skies/fog_alpine_layers/cube_px.png",
+    "skies/fog_alpine_layers/cube_nx.png",
+    "skies/fog_alpine_layers/cube_py.png",
+    "skies/fog_alpine_layers/cube_ny.png",
+    "skies/fog_alpine_layers/cube_pz.png",
+    "skies/fog_alpine_layers/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_sodium_motorway",
+   "base": "fog_sodium_motorway",
+   "variant": null,
+   "category": "fog",
+   "subject": "orange sodium night fog|streetlight row|empty flyover",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_sodium_motorway/equirect.png",
+    "skies/fog_sodium_motorway/cubemap_3x2.png",
+    "skies/fog_sodium_motorway/fog_sodium_motorway.tres",
+    "skies/fog_sodium_motorway/fog_sodium_motorway_preset.tscn",
+    "skies/fog_sodium_motorway/fog_sodium_motorway_animated.tres",
+    "skies/fog_sodium_motorway/cube_px.png",
+    "skies/fog_sodium_motorway/cube_nx.png",
+    "skies/fog_sodium_motorway/cube_py.png",
+    "skies/fog_sodium_motorway/cube_ny.png",
+    "skies/fog_sodium_motorway/cube_pz.png",
+    "skies/fog_sodium_motorway/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_whiteout_sun",
+   "base": "fog_whiteout_sun",
+   "variant": null,
+   "category": "fog",
+   "subject": "total white-out|pale sun disc|ghost tree smudge",
+   "levels": 8,
+   "light": {
+    "az": 10,
+    "el": 24,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_whiteout_sun/equirect.png",
+    "skies/fog_whiteout_sun/cubemap_3x2.png",
+    "skies/fog_whiteout_sun/fog_whiteout_sun.tres",
+    "skies/fog_whiteout_sun/fog_whiteout_sun_preset.tscn",
+    "skies/fog_whiteout_sun/fog_whiteout_sun_animated.tres",
+    "skies/fog_whiteout_sun/cube_px.png",
+    "skies/fog_whiteout_sun/cube_nx.png",
+    "skies/fog_whiteout_sun/cube_py.png",
+    "skies/fog_whiteout_sun/cube_ny.png",
+    "skies/fog_whiteout_sun/cube_pz.png",
+    "skies/fog_whiteout_sun/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_milkyway_pines",
+   "base": "night_milkyway_pines",
+   "variant": null,
+   "category": "night",
+   "subject": "milky way band|pine treeline|shooting-star free",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.25,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_milkyway_pines/equirect.png",
+    "skies/night_milkyway_pines/cubemap_3x2.png",
+    "skies/night_milkyway_pines/night_milkyway_pines.tres",
+    "skies/night_milkyway_pines/night_milkyway_pines_preset.tscn",
+    "skies/night_milkyway_pines/night_milkyway_pines_animated.tres",
+    "skies/night_milkyway_pines/cube_px.png",
+    "skies/night_milkyway_pines/cube_nx.png",
+    "skies/night_milkyway_pines/cube_py.png",
+    "skies/night_milkyway_pines/cube_ny.png",
+    "skies/night_milkyway_pines/cube_pz.png",
+    "skies/night_milkyway_pines/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_full_moon_clouds",
+   "base": "night_full_moon_clouds",
+   "variant": null,
+   "category": "night",
+   "subject": "full cratered moon|moonlit cumulus|big halo",
+   "levels": 6,
+   "light": {
+    "az": -30,
+    "el": 38,
+    "energy": 0.9,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_full_moon_clouds/equirect.png",
+    "skies/night_full_moon_clouds/cubemap_3x2.png",
+    "skies/night_full_moon_clouds/night_full_moon_clouds.tres",
+    "skies/night_full_moon_clouds/night_full_moon_clouds_preset.tscn",
+    "skies/night_full_moon_clouds/night_full_moon_clouds_animated.tres",
+    "skies/night_full_moon_clouds/cube_px.png",
+    "skies/night_full_moon_clouds/cube_nx.png",
+    "skies/night_full_moon_clouds/cube_py.png",
+    "skies/night_full_moon_clouds/cube_ny.png",
+    "skies/night_full_moon_clouds/cube_pz.png",
+    "skies/night_full_moon_clouds/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_crescent_sea",
+   "base": "night_crescent_sea",
+   "variant": null,
+   "category": "night",
+   "subject": "fat crescent moon|glitter path|sparse stars",
+   "levels": 6,
+   "light": {
+    "az": -55,
+    "el": 24,
+    "energy": 0.7,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_crescent_sea/equirect.png",
+    "skies/night_crescent_sea/cubemap_3x2.png",
+    "skies/night_crescent_sea/night_crescent_sea.tres",
+    "skies/night_crescent_sea/night_crescent_sea_preset.tscn",
+    "skies/night_crescent_sea/night_crescent_sea_animated.tres",
+    "skies/night_crescent_sea/cube_px.png",
+    "skies/night_crescent_sea/cube_nx.png",
+    "skies/night_crescent_sea/cube_py.png",
+    "skies/night_crescent_sea/cube_ny.png",
+    "skies/night_crescent_sea/cube_pz.png",
+    "skies/night_crescent_sea/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_meteor_shower",
+   "base": "night_meteor_shower",
+   "variant": null,
+   "category": "night",
+   "subject": "meteor shower streaks|dense starfield|jagged mountains",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 70,
+    "energy": 0.25,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_meteor_shower/equirect.png",
+    "skies/night_meteor_shower/cubemap_3x2.png",
+    "skies/night_meteor_shower/night_meteor_shower.tres",
+    "skies/night_meteor_shower/night_meteor_shower_preset.tscn",
+    "skies/night_meteor_shower/night_meteor_shower_animated.tres",
+    "skies/night_meteor_shower/cube_px.png",
+    "skies/night_meteor_shower/cube_nx.png",
+    "skies/night_meteor_shower/cube_py.png",
+    "skies/night_meteor_shower/cube_ny.png",
+    "skies/night_meteor_shower/cube_pz.png",
+    "skies/night_meteor_shower/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_observatory",
+   "base": "night_observatory",
+   "variant": null,
+   "category": "night",
+   "subject": "star trails of detail|observatory dome slit|milky arch",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.25,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_observatory/equirect.png",
+    "skies/night_observatory/cubemap_3x2.png",
+    "skies/night_observatory/night_observatory.tres",
+    "skies/night_observatory/night_observatory_preset.tscn",
+    "skies/night_observatory/night_observatory_animated.tres",
+    "skies/night_observatory/cube_px.png",
+    "skies/night_observatory/cube_nx.png",
+    "skies/night_observatory/cube_py.png",
+    "skies/night_observatory/cube_ny.png",
+    "skies/night_observatory/cube_pz.png",
+    "skies/night_observatory/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_desert_dunes",
+   "base": "night_desert_dunes",
+   "variant": null,
+   "category": "night",
+   "subject": "razor starfield|moonless desert dunes|zodiacal glow",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_desert_dunes/equirect.png",
+    "skies/night_desert_dunes/cubemap_3x2.png",
+    "skies/night_desert_dunes/night_desert_dunes.tres",
+    "skies/night_desert_dunes/night_desert_dunes_preset.tscn",
+    "skies/night_desert_dunes/night_desert_dunes_animated.tres",
+    "skies/night_desert_dunes/cube_px.png",
+    "skies/night_desert_dunes/cube_nx.png",
+    "skies/night_desert_dunes/cube_py.png",
+    "skies/night_desert_dunes/cube_ny.png",
+    "skies/night_desert_dunes/cube_pz.png",
+    "skies/night_desert_dunes/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_lighthouse_cliff",
+   "base": "night_lighthouse_cliff",
+   "variant": null,
+   "category": "night",
+   "subject": "starry sky|lighthouse sweeping beam|black sea",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.25,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_lighthouse_cliff/equirect.png",
+    "skies/night_lighthouse_cliff/cubemap_3x2.png",
+    "skies/night_lighthouse_cliff/night_lighthouse_cliff.tres",
+    "skies/night_lighthouse_cliff/night_lighthouse_cliff_preset.tscn",
+    "skies/night_lighthouse_cliff/night_lighthouse_cliff_animated.tres",
+    "skies/night_lighthouse_cliff/cube_px.png",
+    "skies/night_lighthouse_cliff/cube_nx.png",
+    "skies/night_lighthouse_cliff/cube_py.png",
+    "skies/night_lighthouse_cliff/cube_ny.png",
+    "skies/night_lighthouse_cliff/cube_pz.png",
+    "skies/night_lighthouse_cliff/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_harvest_moon",
+   "base": "night_harvest_moon",
+   "variant": null,
+   "category": "night",
+   "subject": "huge orange moon low|wheat haze|grain silos",
+   "levels": 6,
+   "light": {
+    "az": 150,
+    "el": 6,
+    "energy": 0.8,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_harvest_moon/equirect.png",
+    "skies/night_harvest_moon/cubemap_3x2.png",
+    "skies/night_harvest_moon/night_harvest_moon.tres",
+    "skies/night_harvest_moon/night_harvest_moon_preset.tscn",
+    "skies/night_harvest_moon/night_harvest_moon_animated.tres",
+    "skies/night_harvest_moon/cube_px.png",
+    "skies/night_harvest_moon/cube_nx.png",
+    "skies/night_harvest_moon/cube_py.png",
+    "skies/night_harvest_moon/cube_ny.png",
+    "skies/night_harvest_moon/cube_pz.png",
+    "skies/night_harvest_moon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_comet_peaks",
+   "base": "night_comet_peaks",
+   "variant": null,
+   "category": "night",
+   "subject": "long ion-tail comet|snow peaks lit by starlight",
+   "levels": 6,
+   "light": {
+    "az": -70,
+    "el": 30,
+    "energy": 0.4,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_comet_peaks/equirect.png",
+    "skies/night_comet_peaks/cubemap_3x2.png",
+    "skies/night_comet_peaks/night_comet_peaks.tres",
+    "skies/night_comet_peaks/night_comet_peaks_preset.tscn",
+    "skies/night_comet_peaks/night_comet_peaks_animated.tres",
+    "skies/night_comet_peaks/cube_px.png",
+    "skies/night_comet_peaks/cube_nx.png",
+    "skies/night_comet_peaks/cube_py.png",
+    "skies/night_comet_peaks/cube_ny.png",
+    "skies/night_comet_peaks/cube_pz.png",
+    "skies/night_comet_peaks/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_dish_array",
+   "base": "night_dish_array",
+   "variant": null,
+   "category": "night",
+   "subject": "radio telescope dishes|dense stars with milky band",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.25,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_dish_array/equirect.png",
+    "skies/night_dish_array/cubemap_3x2.png",
+    "skies/night_dish_array/night_dish_array.tres",
+    "skies/night_dish_array/night_dish_array_preset.tscn",
+    "skies/night_dish_array/night_dish_array_animated.tres",
+    "skies/night_dish_array/cube_px.png",
+    "skies/night_dish_array/cube_nx.png",
+    "skies/night_dish_array/cube_py.png",
+    "skies/night_dish_array/cube_ny.png",
+    "skies/night_dish_array/cube_pz.png",
+    "skies/night_dish_array/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_castle_bats",
+   "base": "night_castle_bats",
+   "variant": null,
+   "category": "night",
+   "subject": "moon behind castle|bat flock|crag",
+   "levels": 6,
+   "light": {
+    "az": -20,
+    "el": 20,
+    "energy": 0.7,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_castle_bats/equirect.png",
+    "skies/night_castle_bats/cubemap_3x2.png",
+    "skies/night_castle_bats/night_castle_bats.tres",
+    "skies/night_castle_bats/night_castle_bats_preset.tscn",
+    "skies/night_castle_bats/night_castle_bats_animated.tres",
+    "skies/night_castle_bats/cube_px.png",
+    "skies/night_castle_bats/cube_nx.png",
+    "skies/night_castle_bats/cube_py.png",
+    "skies/night_castle_bats/cube_ny.png",
+    "skies/night_castle_bats/cube_pz.png",
+    "skies/night_castle_bats/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_cloud_rift_stars",
+   "base": "night_cloud_rift_stars",
+   "variant": null,
+   "category": "night",
+   "subject": "thick cloud ceiling|rift showing stars|rim-lit edges",
+   "levels": 6,
+   "light": {
+    "az": 20,
+    "el": 45,
+    "energy": 0.7,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_cloud_rift_stars/equirect.png",
+    "skies/night_cloud_rift_stars/cubemap_3x2.png",
+    "skies/night_cloud_rift_stars/night_cloud_rift_stars.tres",
+    "skies/night_cloud_rift_stars/night_cloud_rift_stars_preset.tscn",
+    "skies/night_cloud_rift_stars/night_cloud_rift_stars_animated.tres",
+    "skies/night_cloud_rift_stars/cube_px.png",
+    "skies/night_cloud_rift_stars/cube_nx.png",
+    "skies/night_cloud_rift_stars/cube_py.png",
+    "skies/night_cloud_rift_stars/cube_ny.png",
+    "skies/night_cloud_rift_stars/cube_pz.png",
+    "skies/night_cloud_rift_stars/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_snowfield_pines_blue",
+   "base": "night_snowfield_pines_blue",
+   "variant": null,
+   "category": "night",
+   "subject": "blue moonlit sky|snow-laden spruce|bright snowfield",
+   "levels": 6,
+   "light": {
+    "az": -110,
+    "el": 40,
+    "energy": 0.9,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_snowfield_pines_blue/equirect.png",
+    "skies/night_snowfield_pines_blue/cubemap_3x2.png",
+    "skies/night_snowfield_pines_blue/night_snowfield_pines_blue.tres",
+    "skies/night_snowfield_pines_blue/night_snowfield_pines_blue_preset.tscn",
+    "skies/night_snowfield_pines_blue/night_snowfield_pines_blue_animated.tres",
+    "skies/night_snowfield_pines_blue/cube_px.png",
+    "skies/night_snowfield_pines_blue/cube_nx.png",
+    "skies/night_snowfield_pines_blue/cube_py.png",
+    "skies/night_snowfield_pines_blue/cube_ny.png",
+    "skies/night_snowfield_pines_blue/cube_pz.png",
+    "skies/night_snowfield_pines_blue/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_ringed_giant",
+   "base": "alien_ringed_giant",
+   "variant": null,
+   "category": "alien",
+   "subject": "huge ringed gas giant|teal haze|bone-white plain",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 45,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_ringed_giant/equirect.png",
+    "skies/alien_ringed_giant/cubemap_3x2.png",
+    "skies/alien_ringed_giant/alien_ringed_giant.tres",
+    "skies/alien_ringed_giant/alien_ringed_giant_preset.tscn",
+    "skies/alien_ringed_giant/alien_ringed_giant_animated.tres",
+    "skies/alien_ringed_giant/cube_px.png",
+    "skies/alien_ringed_giant/cube_nx.png",
+    "skies/alien_ringed_giant/cube_py.png",
+    "skies/alien_ringed_giant/cube_ny.png",
+    "skies/alien_ringed_giant/cube_pz.png",
+    "skies/alien_ringed_giant/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_twin_suns",
+   "base": "alien_twin_suns",
+   "variant": null,
+   "category": "alien",
+   "subject": "two suns|orange-violet sky|spire forest",
+   "levels": 6,
+   "light": {
+    "az": 15,
+    "el": 9,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_twin_suns/equirect.png",
+    "skies/alien_twin_suns/cubemap_3x2.png",
+    "skies/alien_twin_suns/alien_twin_suns.tres",
+    "skies/alien_twin_suns/alien_twin_suns_preset.tscn",
+    "skies/alien_twin_suns/alien_twin_suns_animated.tres",
+    "skies/alien_twin_suns/cube_px.png",
+    "skies/alien_twin_suns/cube_nx.png",
+    "skies/alien_twin_suns/cube_py.png",
+    "skies/alien_twin_suns/cube_ny.png",
+    "skies/alien_twin_suns/cube_pz.png",
+    "skies/alien_twin_suns/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_green_nebula_sky",
+   "base": "alien_green_nebula_sky",
+   "variant": null,
+   "category": "alien",
+   "subject": "green nebula filling sky|three tiny moons|bioluminescent hills",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.5,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_green_nebula_sky/equirect.png",
+    "skies/alien_green_nebula_sky/cubemap_3x2.png",
+    "skies/alien_green_nebula_sky/alien_green_nebula_sky.tres",
+    "skies/alien_green_nebula_sky/alien_green_nebula_sky_preset.tscn",
+    "skies/alien_green_nebula_sky/alien_green_nebula_sky_animated.tres",
+    "skies/alien_green_nebula_sky/cube_px.png",
+    "skies/alien_green_nebula_sky/cube_nx.png",
+    "skies/alien_green_nebula_sky/cube_py.png",
+    "skies/alien_green_nebula_sky/cube_ny.png",
+    "skies/alien_green_nebula_sky/cube_pz.png",
+    "skies/alien_green_nebula_sky/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_floating_rocks",
+   "base": "alien_floating_rocks",
+   "variant": null,
+   "category": "alien",
+   "subject": "floating islands|pink gas sky|waterfall tails",
+   "levels": 6,
+   "light": {
+    "az": 70,
+    "el": 30,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_floating_rocks/equirect.png",
+    "skies/alien_floating_rocks/cubemap_3x2.png",
+    "skies/alien_floating_rocks/alien_floating_rocks.tres",
+    "skies/alien_floating_rocks/alien_floating_rocks_preset.tscn",
+    "skies/alien_floating_rocks/alien_floating_rocks_animated.tres",
+    "skies/alien_floating_rocks/cube_px.png",
+    "skies/alien_floating_rocks/cube_nx.png",
+    "skies/alien_floating_rocks/cube_py.png",
+    "skies/alien_floating_rocks/cube_ny.png",
+    "skies/alien_floating_rocks/cube_pz.png",
+    "skies/alien_floating_rocks/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_ash_moons",
+   "base": "alien_ash_moons",
+   "variant": null,
+   "category": "alien",
+   "subject": "ash-grey sky|huge cracked moon|dead-white dust",
+   "levels": 6,
+   "light": {
+    "az": 40,
+    "el": 28,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_ash_moons/equirect.png",
+    "skies/alien_ash_moons/cubemap_3x2.png",
+    "skies/alien_ash_moons/alien_ash_moons.tres",
+    "skies/alien_ash_moons/alien_ash_moons_preset.tscn",
+    "skies/alien_ash_moons/alien_ash_moons_animated.tres",
+    "skies/alien_ash_moons/cube_px.png",
+    "skies/alien_ash_moons/cube_nx.png",
+    "skies/alien_ash_moons/cube_py.png",
+    "skies/alien_ash_moons/cube_ny.png",
+    "skies/alien_ash_moons/cube_pz.png",
+    "skies/alien_ash_moons/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_crystal_dawn",
+   "base": "alien_crystal_dawn",
+   "variant": null,
+   "category": "alien",
+   "subject": "prism sky bands|crystal shards on horizon|pale dual sunrise",
+   "levels": 6,
+   "light": {
+    "az": -20,
+    "el": 3,
+    "energy": 1.2,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_crystal_dawn/equirect.png",
+    "skies/alien_crystal_dawn/cubemap_3x2.png",
+    "skies/alien_crystal_dawn/alien_crystal_dawn.tres",
+    "skies/alien_crystal_dawn/alien_crystal_dawn_preset.tscn",
+    "skies/alien_crystal_dawn/alien_crystal_dawn_animated.tres",
+    "skies/alien_crystal_dawn/cube_px.png",
+    "skies/alien_crystal_dawn/cube_nx.png",
+    "skies/alien_crystal_dawn/cube_py.png",
+    "skies/alien_crystal_dawn/cube_ny.png",
+    "skies/alien_crystal_dawn/cube_pz.png",
+    "skies/alien_crystal_dawn/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_eye_planet",
+   "base": "alien_eye_planet",
+   "variant": null,
+   "category": "alien",
+   "subject": "giant eyeball-banded planet|red dwarf horizon|salt flats",
+   "levels": 6,
+   "light": {
+    "az": -100,
+    "el": 4,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_eye_planet/equirect.png",
+    "skies/alien_eye_planet/cubemap_3x2.png",
+    "skies/alien_eye_planet/alien_eye_planet.tres",
+    "skies/alien_eye_planet/alien_eye_planet_preset.tscn",
+    "skies/alien_eye_planet/alien_eye_planet_animated.tres",
+    "skies/alien_eye_planet/cube_px.png",
+    "skies/alien_eye_planet/cube_nx.png",
+    "skies/alien_eye_planet/cube_py.png",
+    "skies/alien_eye_planet/cube_ny.png",
+    "skies/alien_eye_planet/cube_pz.png",
+    "skies/alien_eye_planet/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_tentacle_horizon",
+   "base": "alien_tentacle_horizon",
+   "variant": null,
+   "category": "alien",
+   "subject": "purple fog sea|tall tendrils|sickly green moon",
+   "levels": 5,
+   "light": {
+    "az": -10,
+    "el": 38,
+    "energy": 0.6,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_tentacle_horizon/equirect.png",
+    "skies/alien_tentacle_horizon/cubemap_3x2.png",
+    "skies/alien_tentacle_horizon/alien_tentacle_horizon.tres",
+    "skies/alien_tentacle_horizon/alien_tentacle_horizon_preset.tscn",
+    "skies/alien_tentacle_horizon/alien_tentacle_horizon_animated.tres",
+    "skies/alien_tentacle_horizon/cube_px.png",
+    "skies/alien_tentacle_horizon/cube_nx.png",
+    "skies/alien_tentacle_horizon/cube_py.png",
+    "skies/alien_tentacle_horizon/cube_ny.png",
+    "skies/alien_tentacle_horizon/cube_pz.png",
+    "skies/alien_tentacle_horizon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_ember_clouds",
+   "base": "hell_ember_clouds",
+   "variant": null,
+   "category": "hell",
+   "subject": "burning red cloud ceiling|ember specks|obsidian ground",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 30,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_ember_clouds/equirect.png",
+    "skies/hell_ember_clouds/cubemap_3x2.png",
+    "skies/hell_ember_clouds/hell_ember_clouds.tres",
+    "skies/hell_ember_clouds/hell_ember_clouds_preset.tscn",
+    "skies/hell_ember_clouds/hell_ember_clouds_animated.tres",
+    "skies/hell_ember_clouds/cube_px.png",
+    "skies/hell_ember_clouds/cube_nx.png",
+    "skies/hell_ember_clouds/cube_py.png",
+    "skies/hell_ember_clouds/cube_ny.png",
+    "skies/hell_ember_clouds/cube_pz.png",
+    "skies/hell_ember_clouds/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_black_sun",
+   "base": "hell_black_sun",
+   "variant": null,
+   "category": "hell",
+   "subject": "black sun with red corona|blood sky|bone spires",
+   "levels": 6,
+   "light": {
+    "az": 30,
+    "el": 35,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_black_sun/equirect.png",
+    "skies/hell_black_sun/cubemap_3x2.png",
+    "skies/hell_black_sun/hell_black_sun.tres",
+    "skies/hell_black_sun/hell_black_sun_preset.tscn",
+    "skies/hell_black_sun/hell_black_sun_animated.tres",
+    "skies/hell_black_sun/cube_px.png",
+    "skies/hell_black_sun/cube_nx.png",
+    "skies/hell_black_sun/cube_py.png",
+    "skies/hell_black_sun/cube_ny.png",
+    "skies/hell_black_sun/cube_pz.png",
+    "skies/hell_black_sun/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_lava_sea",
+   "base": "hell_lava_sea",
+   "variant": null,
+   "category": "hell",
+   "subject": "lava ocean glitter|ash-smoke ceiling|rock stacks",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_lava_sea/equirect.png",
+    "skies/hell_lava_sea/cubemap_3x2.png",
+    "skies/hell_lava_sea/hell_lava_sea.tres",
+    "skies/hell_lava_sea/hell_lava_sea_preset.tscn",
+    "skies/hell_lava_sea/hell_lava_sea_animated.tres",
+    "skies/hell_lava_sea/cube_px.png",
+    "skies/hell_lava_sea/cube_nx.png",
+    "skies/hell_lava_sea/cube_py.png",
+    "skies/hell_lava_sea/cube_ny.png",
+    "skies/hell_lava_sea/cube_pz.png",
+    "skies/hell_lava_sea/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_gate_tower",
+   "base": "hell_gate_tower",
+   "variant": null,
+   "category": "hell",
+   "subject": "burnt orange horizon|towering gate silhouette|rain of sparks",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 20,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_gate_tower/equirect.png",
+    "skies/hell_gate_tower/cubemap_3x2.png",
+    "skies/hell_gate_tower/hell_gate_tower.tres",
+    "skies/hell_gate_tower/hell_gate_tower_preset.tscn",
+    "skies/hell_gate_tower/hell_gate_tower_animated.tres",
+    "skies/hell_gate_tower/cube_px.png",
+    "skies/hell_gate_tower/cube_nx.png",
+    "skies/hell_gate_tower/cube_py.png",
+    "skies/hell_gate_tower/cube_ny.png",
+    "skies/hell_gate_tower/cube_pz.png",
+    "skies/hell_gate_tower/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_crimson_eclipse",
+   "base": "hell_crimson_eclipse",
+   "variant": null,
+   "category": "hell",
+   "subject": "crimson eclipse ring|blood-grey haze|dead forest",
+   "levels": 6,
+   "light": {
+    "az": -10,
+    "el": 42,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_crimson_eclipse/equirect.png",
+    "skies/hell_crimson_eclipse/cubemap_3x2.png",
+    "skies/hell_crimson_eclipse/hell_crimson_eclipse.tres",
+    "skies/hell_crimson_eclipse/hell_crimson_eclipse_preset.tscn",
+    "skies/hell_crimson_eclipse/hell_crimson_eclipse_animated.tres",
+    "skies/hell_crimson_eclipse/cube_px.png",
+    "skies/hell_crimson_eclipse/cube_nx.png",
+    "skies/hell_crimson_eclipse/cube_py.png",
+    "skies/hell_crimson_eclipse/cube_ny.png",
+    "skies/hell_crimson_eclipse/cube_pz.png",
+    "skies/hell_crimson_eclipse/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_smoke_pillars",
+   "base": "hell_smoke_pillars",
+   "variant": null,
+   "category": "hell",
+   "subject": "columns of black smoke|orange underlight|scorched plain",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 15,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_smoke_pillars/equirect.png",
+    "skies/hell_smoke_pillars/cubemap_3x2.png",
+    "skies/hell_smoke_pillars/hell_smoke_pillars.tres",
+    "skies/hell_smoke_pillars/hell_smoke_pillars_preset.tscn",
+    "skies/hell_smoke_pillars/hell_smoke_pillars_animated.tres",
+    "skies/hell_smoke_pillars/cube_px.png",
+    "skies/hell_smoke_pillars/cube_nx.png",
+    "skies/hell_smoke_pillars/cube_py.png",
+    "skies/hell_smoke_pillars/cube_ny.png",
+    "skies/hell_smoke_pillars/cube_pz.png",
+    "skies/hell_smoke_pillars/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_pool_peach",
+   "base": "liminal_pool_peach",
+   "variant": null,
+   "category": "liminal",
+   "subject": "flat peach sky|chipped cloud cartoons|blank tile horizon",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_pool_peach/equirect.png",
+    "skies/liminal_pool_peach/cubemap_3x2.png",
+    "skies/liminal_pool_peach/liminal_pool_peach.tres",
+    "skies/liminal_pool_peach/liminal_pool_peach_preset.tscn",
+    "skies/liminal_pool_peach/liminal_pool_peach_animated.tres",
+    "skies/liminal_pool_peach/cube_px.png",
+    "skies/liminal_pool_peach/cube_nx.png",
+    "skies/liminal_pool_peach/cube_py.png",
+    "skies/liminal_pool_peach/cube_ny.png",
+    "skies/liminal_pool_peach/cube_pz.png",
+    "skies/liminal_pool_peach/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_mint_void",
+   "base": "liminal_mint_void",
+   "variant": null,
+   "category": "liminal",
+   "subject": "endless mint gradient|single pale cloud strip|empty grid floor",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_mint_void/equirect.png",
+    "skies/liminal_mint_void/cubemap_3x2.png",
+    "skies/liminal_mint_void/liminal_mint_void.tres",
+    "skies/liminal_mint_void/liminal_mint_void_preset.tscn",
+    "skies/liminal_mint_void/liminal_mint_void_animated.tres",
+    "skies/liminal_mint_void/cube_px.png",
+    "skies/liminal_mint_void/cube_nx.png",
+    "skies/liminal_mint_void/cube_py.png",
+    "skies/liminal_mint_void/cube_ny.png",
+    "skies/liminal_mint_void/cube_pz.png",
+    "skies/liminal_mint_void/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_lilac_dusk",
+   "base": "liminal_lilac_dusk",
+   "variant": null,
+   "category": "liminal",
+   "subject": "lilac haze|faint pink sun|empty parking lot lights",
+   "levels": 8,
+   "light": {
+    "az": -140,
+    "el": 8,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_lilac_dusk/equirect.png",
+    "skies/liminal_lilac_dusk/cubemap_3x2.png",
+    "skies/liminal_lilac_dusk/liminal_lilac_dusk.tres",
+    "skies/liminal_lilac_dusk/liminal_lilac_dusk_preset.tscn",
+    "skies/liminal_lilac_dusk/liminal_lilac_dusk_animated.tres",
+    "skies/liminal_lilac_dusk/cube_px.png",
+    "skies/liminal_lilac_dusk/cube_nx.png",
+    "skies/liminal_lilac_dusk/cube_py.png",
+    "skies/liminal_lilac_dusk/cube_ny.png",
+    "skies/liminal_lilac_dusk/cube_pz.png",
+    "skies/liminal_lilac_dusk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_pool_rooms_blue",
+   "base": "liminal_pool_rooms_blue",
+   "variant": null,
+   "category": "liminal",
+   "subject": "flat sky blue|tiled pool skyline|bright overexposed noon",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_pool_rooms_blue/equirect.png",
+    "skies/liminal_pool_rooms_blue/cubemap_3x2.png",
+    "skies/liminal_pool_rooms_blue/liminal_pool_rooms_blue.tres",
+    "skies/liminal_pool_rooms_blue/liminal_pool_rooms_blue_preset.tscn",
+    "skies/liminal_pool_rooms_blue/liminal_pool_rooms_blue_animated.tres",
+    "skies/liminal_pool_rooms_blue/cube_px.png",
+    "skies/liminal_pool_rooms_blue/cube_nx.png",
+    "skies/liminal_pool_rooms_blue/cube_py.png",
+    "skies/liminal_pool_rooms_blue/cube_ny.png",
+    "skies/liminal_pool_rooms_blue/cube_pz.png",
+    "skies/liminal_pool_rooms_blue/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_green_overpass",
+   "base": "liminal_green_overpass",
+   "variant": null,
+   "category": "liminal",
+   "subject": "dull grey-green sky|empty overpass line|no sun",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_green_overpass/equirect.png",
+    "skies/liminal_green_overpass/cubemap_3x2.png",
+    "skies/liminal_green_overpass/liminal_green_overpass.tres",
+    "skies/liminal_green_overpass/liminal_green_overpass_preset.tscn",
+    "skies/liminal_green_overpass/liminal_green_overpass_animated.tres",
+    "skies/liminal_green_overpass/cube_px.png",
+    "skies/liminal_green_overpass/cube_nx.png",
+    "skies/liminal_green_overpass/cube_py.png",
+    "skies/liminal_green_overpass/cube_ny.png",
+    "skies/liminal_green_overpass/cube_pz.png",
+    "skies/liminal_green_overpass/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_afternoon_yellow",
+   "base": "liminal_afternoon_yellow",
+   "variant": null,
+   "category": "liminal",
+   "subject": "yellow afternoon wash|identical suburban rooftops|stillness",
+   "levels": 8,
+   "light": {
+    "az": 100,
+    "el": 40,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_afternoon_yellow/equirect.png",
+    "skies/liminal_afternoon_yellow/cubemap_3x2.png",
+    "skies/liminal_afternoon_yellow/liminal_afternoon_yellow.tres",
+    "skies/liminal_afternoon_yellow/liminal_afternoon_yellow_preset.tscn",
+    "skies/liminal_afternoon_yellow/liminal_afternoon_yellow_animated.tres",
+    "skies/liminal_afternoon_yellow/cube_px.png",
+    "skies/liminal_afternoon_yellow/cube_nx.png",
+    "skies/liminal_afternoon_yellow/cube_py.png",
+    "skies/liminal_afternoon_yellow/cube_ny.png",
+    "skies/liminal_afternoon_yellow/cube_pz.png",
+    "skies/liminal_afternoon_yellow/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_mall_stripes",
+   "base": "liminal_mall_stripes",
+   "variant": null,
+   "category": "liminal",
+   "subject": "pastel stripe sky|stacked stripes fading|checker floor",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_mall_stripes/equirect.png",
+    "skies/liminal_mall_stripes/cubemap_3x2.png",
+    "skies/liminal_mall_stripes/liminal_mall_stripes.tres",
+    "skies/liminal_mall_stripes/liminal_mall_stripes_preset.tscn",
+    "skies/liminal_mall_stripes/liminal_mall_stripes_animated.tres",
+    "skies/liminal_mall_stripes/cube_px.png",
+    "skies/liminal_mall_stripes/cube_nx.png",
+    "skies/liminal_mall_stripes/cube_py.png",
+    "skies/liminal_mall_stripes/cube_ny.png",
+    "skies/liminal_mall_stripes/cube_pz.png",
+    "skies/liminal_mall_stripes/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_cloud_wallpaper",
+   "base": "liminal_cloud_wallpaper",
+   "variant": null,
+   "category": "liminal",
+   "subject": "wallpaper clouds on flat blue|repeating cartoon puffs|plain horizon",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_cloud_wallpaper/equirect.png",
+    "skies/liminal_cloud_wallpaper/cubemap_3x2.png",
+    "skies/liminal_cloud_wallpaper/liminal_cloud_wallpaper.tres",
+    "skies/liminal_cloud_wallpaper/liminal_cloud_wallpaper_preset.tscn",
+    "skies/liminal_cloud_wallpaper/liminal_cloud_wallpaper_animated.tres",
+    "skies/liminal_cloud_wallpaper/cube_px.png",
+    "skies/liminal_cloud_wallpaper/cube_nx.png",
+    "skies/liminal_cloud_wallpaper/cube_py.png",
+    "skies/liminal_cloud_wallpaper/cube_ny.png",
+    "skies/liminal_cloud_wallpaper/cube_pz.png",
+    "skies/liminal_cloud_wallpaper/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_green_lake",
+   "base": "aurora_green_lake",
+   "variant": null,
+   "category": "aurora",
+   "subject": "green curtains|mirror lake|spruce line",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_green_lake/equirect.png",
+    "skies/aurora_green_lake/cubemap_3x2.png",
+    "skies/aurora_green_lake/aurora_green_lake.tres",
+    "skies/aurora_green_lake/aurora_green_lake_preset.tscn",
+    "skies/aurora_green_lake/aurora_green_lake_animated.tres",
+    "skies/aurora_green_lake/cube_px.png",
+    "skies/aurora_green_lake/cube_nx.png",
+    "skies/aurora_green_lake/cube_py.png",
+    "skies/aurora_green_lake/cube_ny.png",
+    "skies/aurora_green_lake/cube_pz.png",
+    "skies/aurora_green_lake/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_violet_ridge",
+   "base": "aurora_violet_ridge",
+   "variant": null,
+   "category": "aurora",
+   "subject": "violet-pink curtains|snow ridge|bright stars",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_violet_ridge/equirect.png",
+    "skies/aurora_violet_ridge/cubemap_3x2.png",
+    "skies/aurora_violet_ridge/aurora_violet_ridge.tres",
+    "skies/aurora_violet_ridge/aurora_violet_ridge_preset.tscn",
+    "skies/aurora_violet_ridge/aurora_violet_ridge_animated.tres",
+    "skies/aurora_violet_ridge/cube_px.png",
+    "skies/aurora_violet_ridge/cube_nx.png",
+    "skies/aurora_violet_ridge/cube_py.png",
+    "skies/aurora_violet_ridge/cube_ny.png",
+    "skies/aurora_violet_ridge/cube_pz.png",
+    "skies/aurora_violet_ridge/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_ring_overhead",
+   "base": "aurora_ring_overhead",
+   "variant": null,
+   "category": "aurora",
+   "subject": "corona ring overhead|stars|flat tundra",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_ring_overhead/equirect.png",
+    "skies/aurora_ring_overhead/cubemap_3x2.png",
+    "skies/aurora_ring_overhead/aurora_ring_overhead.tres",
+    "skies/aurora_ring_overhead/aurora_ring_overhead_preset.tscn",
+    "skies/aurora_ring_overhead/aurora_ring_overhead_animated.tres",
+    "skies/aurora_ring_overhead/cube_px.png",
+    "skies/aurora_ring_overhead/cube_nx.png",
+    "skies/aurora_ring_overhead/cube_py.png",
+    "skies/aurora_ring_overhead/cube_ny.png",
+    "skies/aurora_ring_overhead/cube_pz.png",
+    "skies/aurora_ring_overhead/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_cabin_smoke",
+   "base": "aurora_cabin_smoke",
+   "variant": null,
+   "category": "aurora",
+   "subject": "green sheet aurora|cabin with chimney glow|wire pole row",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_cabin_smoke/equirect.png",
+    "skies/aurora_cabin_smoke/cubemap_3x2.png",
+    "skies/aurora_cabin_smoke/aurora_cabin_smoke.tres",
+    "skies/aurora_cabin_smoke/aurora_cabin_smoke_preset.tscn",
+    "skies/aurora_cabin_smoke/aurora_cabin_smoke_animated.tres",
+    "skies/aurora_cabin_smoke/cube_px.png",
+    "skies/aurora_cabin_smoke/cube_nx.png",
+    "skies/aurora_cabin_smoke/cube_py.png",
+    "skies/aurora_cabin_smoke/cube_ny.png",
+    "skies/aurora_cabin_smoke/cube_pz.png",
+    "skies/aurora_cabin_smoke/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_red_arc",
+   "base": "aurora_red_arc",
+   "variant": null,
+   "category": "aurora",
+   "subject": "rare red aurora arc|violet base|cold sea",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_red_arc/equirect.png",
+    "skies/aurora_red_arc/cubemap_3x2.png",
+    "skies/aurora_red_arc/aurora_red_arc.tres",
+    "skies/aurora_red_arc/aurora_red_arc_preset.tscn",
+    "skies/aurora_red_arc/aurora_red_arc_animated.tres",
+    "skies/aurora_red_arc/cube_px.png",
+    "skies/aurora_red_arc/cube_nx.png",
+    "skies/aurora_red_arc/cube_py.png",
+    "skies/aurora_red_arc/cube_ny.png",
+    "skies/aurora_red_arc/cube_pz.png",
+    "skies/aurora_red_arc/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_fjord_green",
+   "base": "aurora_fjord_green",
+   "variant": null,
+   "category": "aurora",
+   "subject": "aurora over fjord|steep cliffs|reflection streaks",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_fjord_green/equirect.png",
+    "skies/aurora_fjord_green/cubemap_3x2.png",
+    "skies/aurora_fjord_green/aurora_fjord_green.tres",
+    "skies/aurora_fjord_green/aurora_fjord_green_preset.tscn",
+    "skies/aurora_fjord_green/aurora_fjord_green_animated.tres",
+    "skies/aurora_fjord_green/cube_px.png",
+    "skies/aurora_fjord_green/cube_nx.png",
+    "skies/aurora_fjord_green/cube_py.png",
+    "skies/aurora_fjord_green/cube_ny.png",
+    "skies/aurora_fjord_green/cube_pz.png",
+    "skies/aurora_fjord_green/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_daylight_ice",
+   "base": "aurora_daylight_ice",
+   "variant": null,
+   "category": "aurora",
+   "subject": "faint pale aurora in dusk blue|glacier shelf|low sun",
+   "levels": 6,
+   "light": {
+    "az": -110,
+    "el": 1,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_daylight_ice/equirect.png",
+    "skies/aurora_daylight_ice/cubemap_3x2.png",
+    "skies/aurora_daylight_ice/aurora_daylight_ice.tres",
+    "skies/aurora_daylight_ice/aurora_daylight_ice_preset.tscn",
+    "skies/aurora_daylight_ice/aurora_daylight_ice_animated.tres",
+    "skies/aurora_daylight_ice/cube_px.png",
+    "skies/aurora_daylight_ice/cube_nx.png",
+    "skies/aurora_daylight_ice/cube_py.png",
+    "skies/aurora_daylight_ice/cube_ny.png",
+    "skies/aurora_daylight_ice/cube_pz.png",
+    "skies/aurora_daylight_ice/cube_nz.png"
+   ]
+  },
+  {
+   "id": "eclipse_total_corona",
+   "base": "eclipse_total_corona",
+   "variant": null,
+   "category": "eclipse",
+   "subject": "total solar eclipse|white corona streamers|twilight horizon ring",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 45,
+    "energy": 0.15,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/eclipse_total_corona/equirect.png",
+    "skies/eclipse_total_corona/cubemap_3x2.png",
+    "skies/eclipse_total_corona/eclipse_total_corona.tres",
+    "skies/eclipse_total_corona/eclipse_total_corona_preset.tscn",
+    "skies/eclipse_total_corona/eclipse_total_corona_animated.tres",
+    "skies/eclipse_total_corona/cube_px.png",
+    "skies/eclipse_total_corona/cube_nx.png",
+    "skies/eclipse_total_corona/cube_py.png",
+    "skies/eclipse_total_corona/cube_ny.png",
+    "skies/eclipse_total_corona/cube_pz.png",
+    "skies/eclipse_total_corona/cube_nz.png"
+   ]
+  },
+  {
+   "id": "eclipse_diamond_ring",
+   "base": "eclipse_diamond_ring",
+   "variant": null,
+   "category": "eclipse",
+   "subject": "diamond ring flash|pale dim noon|crowd-free beach",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/eclipse_diamond_ring/equirect.png",
+    "skies/eclipse_diamond_ring/cubemap_3x2.png",
+    "skies/eclipse_diamond_ring/eclipse_diamond_ring.tres",
+    "skies/eclipse_diamond_ring/eclipse_diamond_ring_preset.tscn",
+    "skies/eclipse_diamond_ring/eclipse_diamond_ring_animated.tres",
+    "skies/eclipse_diamond_ring/cube_px.png",
+    "skies/eclipse_diamond_ring/cube_nx.png",
+    "skies/eclipse_diamond_ring/cube_py.png",
+    "skies/eclipse_diamond_ring/cube_ny.png",
+    "skies/eclipse_diamond_ring/cube_pz.png",
+    "skies/eclipse_diamond_ring/cube_nz.png"
+   ]
+  },
+  {
+   "id": "eclipse_lunar_blood",
+   "base": "eclipse_lunar_blood",
+   "variant": null,
+   "category": "eclipse",
+   "subject": "blood-red lunar eclipse|stars returning|silhouette pines",
+   "levels": 6,
+   "light": {
+    "az": -30,
+    "el": 42,
+    "energy": 0.5,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/eclipse_lunar_blood/equirect.png",
+    "skies/eclipse_lunar_blood/cubemap_3x2.png",
+    "skies/eclipse_lunar_blood/eclipse_lunar_blood.tres",
+    "skies/eclipse_lunar_blood/eclipse_lunar_blood_preset.tscn",
+    "skies/eclipse_lunar_blood/eclipse_lunar_blood_animated.tres",
+    "skies/eclipse_lunar_blood/cube_px.png",
+    "skies/eclipse_lunar_blood/cube_nx.png",
+    "skies/eclipse_lunar_blood/cube_py.png",
+    "skies/eclipse_lunar_blood/cube_ny.png",
+    "skies/eclipse_lunar_blood/cube_pz.png",
+    "skies/eclipse_lunar_blood/cube_nz.png"
+   ]
+  },
+  {
+   "id": "eclipse_partial_noon",
+   "base": "eclipse_partial_noon",
+   "variant": null,
+   "category": "eclipse",
+   "subject": "bitten sun at noon|eerie yellow light|crescent shadows feel",
+   "levels": 6,
+   "light": {
+    "az": 10,
+    "el": 62,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/eclipse_partial_noon/equirect.png",
+    "skies/eclipse_partial_noon/cubemap_3x2.png",
+    "skies/eclipse_partial_noon/eclipse_partial_noon.tres",
+    "skies/eclipse_partial_noon/eclipse_partial_noon_preset.tscn",
+    "skies/eclipse_partial_noon/eclipse_partial_noon_animated.tres",
+    "skies/eclipse_partial_noon/cube_px.png",
+    "skies/eclipse_partial_noon/cube_nx.png",
+    "skies/eclipse_partial_noon/cube_py.png",
+    "skies/eclipse_partial_noon/cube_ny.png",
+    "skies/eclipse_partial_noon/cube_pz.png",
+    "skies/eclipse_partial_noon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "eclipse_dual_alien",
+   "base": "eclipse_dual_alien",
+   "variant": null,
+   "category": "eclipse",
+   "subject": "moon crossing a ringed planet|violet dusk|dim twin glow",
+   "levels": 6,
+   "light": {
+    "az": 10,
+    "el": 40,
+    "energy": 0.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/eclipse_dual_alien/equirect.png",
+    "skies/eclipse_dual_alien/cubemap_3x2.png",
+    "skies/eclipse_dual_alien/eclipse_dual_alien.tres",
+    "skies/eclipse_dual_alien/eclipse_dual_alien_preset.tscn",
+    "skies/eclipse_dual_alien/eclipse_dual_alien_animated.tres",
+    "skies/eclipse_dual_alien/cube_px.png",
+    "skies/eclipse_dual_alien/cube_nx.png",
+    "skies/eclipse_dual_alien/cube_py.png",
+    "skies/eclipse_dual_alien/cube_ny.png",
+    "skies/eclipse_dual_alien/cube_pz.png",
+    "skies/eclipse_dual_alien/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_neon_rain_glow",
+   "base": "city_neon_rain_glow",
+   "variant": null,
+   "category": "city",
+   "subject": "magenta-cyan light dome|rain streaks|dense towers",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_neon_rain_glow/equirect.png",
+    "skies/city_neon_rain_glow/cubemap_3x2.png",
+    "skies/city_neon_rain_glow/city_neon_rain_glow.tres",
+    "skies/city_neon_rain_glow/city_neon_rain_glow_preset.tscn",
+    "skies/city_neon_rain_glow/city_neon_rain_glow_animated.tres",
+    "skies/city_neon_rain_glow/cube_px.png",
+    "skies/city_neon_rain_glow/cube_nx.png",
+    "skies/city_neon_rain_glow/cube_py.png",
+    "skies/city_neon_rain_glow/cube_ny.png",
+    "skies/city_neon_rain_glow/cube_pz.png",
+    "skies/city_neon_rain_glow/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_sodium_dome",
+   "base": "city_sodium_dome",
+   "variant": null,
+   "category": "city",
+   "subject": "orange light-pollution dome|few stars|suburban rows",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_sodium_dome/equirect.png",
+    "skies/city_sodium_dome/cubemap_3x2.png",
+    "skies/city_sodium_dome/city_sodium_dome.tres",
+    "skies/city_sodium_dome/city_sodium_dome_preset.tscn",
+    "skies/city_sodium_dome/city_sodium_dome_animated.tres",
+    "skies/city_sodium_dome/cube_px.png",
+    "skies/city_sodium_dome/cube_nx.png",
+    "skies/city_sodium_dome/cube_py.png",
+    "skies/city_sodium_dome/cube_ny.png",
+    "skies/city_sodium_dome/cube_pz.png",
+    "skies/city_sodium_dome/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_harbour_bridge",
+   "base": "city_harbour_bridge",
+   "variant": null,
+   "category": "city",
+   "subject": "night bridge lights|city glow dome|water reflections",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_harbour_bridge/equirect.png",
+    "skies/city_harbour_bridge/cubemap_3x2.png",
+    "skies/city_harbour_bridge/city_harbour_bridge.tres",
+    "skies/city_harbour_bridge/city_harbour_bridge_preset.tscn",
+    "skies/city_harbour_bridge/city_harbour_bridge_animated.tres",
+    "skies/city_harbour_bridge/cube_px.png",
+    "skies/city_harbour_bridge/cube_nx.png",
+    "skies/city_harbour_bridge/cube_py.png",
+    "skies/city_harbour_bridge/cube_ny.png",
+    "skies/city_harbour_bridge/cube_pz.png",
+    "skies/city_harbour_bridge/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_airport_haze",
+   "base": "city_airport_haze",
+   "variant": null,
+   "category": "city",
+   "subject": "white-green runway haze|aircraft lights|tower mast",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_airport_haze/equirect.png",
+    "skies/city_airport_haze/cubemap_3x2.png",
+    "skies/city_airport_haze/city_airport_haze.tres",
+    "skies/city_airport_haze/city_airport_haze_preset.tscn",
+    "skies/city_airport_haze/city_airport_haze_animated.tres",
+    "skies/city_airport_haze/cube_px.png",
+    "skies/city_airport_haze/cube_nx.png",
+    "skies/city_airport_haze/cube_py.png",
+    "skies/city_airport_haze/cube_ny.png",
+    "skies/city_airport_haze/cube_pz.png",
+    "skies/city_airport_haze/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_rooftop_water_towers",
+   "base": "city_rooftop_water_towers",
+   "variant": null,
+   "category": "city",
+   "subject": "smoggy dusk-brown dome|rooftop water tanks|steam vents",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_rooftop_water_towers/equirect.png",
+    "skies/city_rooftop_water_towers/cubemap_3x2.png",
+    "skies/city_rooftop_water_towers/city_rooftop_water_towers.tres",
+    "skies/city_rooftop_water_towers/city_rooftop_water_towers_preset.tscn",
+    "skies/city_rooftop_water_towers/city_rooftop_water_towers_animated.tres",
+    "skies/city_rooftop_water_towers/cube_px.png",
+    "skies/city_rooftop_water_towers/cube_nx.png",
+    "skies/city_rooftop_water_towers/cube_py.png",
+    "skies/city_rooftop_water_towers/cube_ny.png",
+    "skies/city_rooftop_water_towers/cube_pz.png",
+    "skies/city_rooftop_water_towers/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_stadium_floodlights",
+   "base": "city_stadium_floodlights",
+   "variant": null,
+   "category": "city",
+   "subject": "floodlight cone glow|night haze|empty terraces",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_stadium_floodlights/equirect.png",
+    "skies/city_stadium_floodlights/cubemap_3x2.png",
+    "skies/city_stadium_floodlights/city_stadium_floodlights.tres",
+    "skies/city_stadium_floodlights/city_stadium_floodlights_preset.tscn",
+    "skies/city_stadium_floodlights/city_stadium_floodlights_animated.tres",
+    "skies/city_stadium_floodlights/cube_px.png",
+    "skies/city_stadium_floodlights/cube_nx.png",
+    "skies/city_stadium_floodlights/cube_py.png",
+    "skies/city_stadium_floodlights/cube_ny.png",
+    "skies/city_stadium_floodlights/cube_pz.png",
+    "skies/city_stadium_floodlights/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_cooling_towers_steam",
+   "base": "city_cooling_towers_steam",
+   "variant": null,
+   "category": "city",
+   "subject": "rust power-station glow|steam plumes|pylon line",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_cooling_towers_steam/equirect.png",
+    "skies/city_cooling_towers_steam/cubemap_3x2.png",
+    "skies/city_cooling_towers_steam/city_cooling_towers_steam.tres",
+    "skies/city_cooling_towers_steam/city_cooling_towers_steam_preset.tscn",
+    "skies/city_cooling_towers_steam/city_cooling_towers_steam_animated.tres",
+    "skies/city_cooling_towers_steam/cube_px.png",
+    "skies/city_cooling_towers_steam/cube_nx.png",
+    "skies/city_cooling_towers_steam/cube_py.png",
+    "skies/city_cooling_towers_steam/cube_ny.png",
+    "skies/city_cooling_towers_steam/cube_pz.png",
+    "skies/city_cooling_towers_steam/cube_nz.png"
+   ]
+  },
+  {
+   "id": "under_kelp_shafts",
+   "base": "under_kelp_shafts",
+   "variant": null,
+   "category": "underwater",
+   "subject": "green water|light shafts from surface|kelp silhouettes",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.04,
+   "files": [
+    "skies/under_kelp_shafts/equirect.png",
+    "skies/under_kelp_shafts/cubemap_3x2.png",
+    "skies/under_kelp_shafts/under_kelp_shafts.tres",
+    "skies/under_kelp_shafts/under_kelp_shafts_preset.tscn",
+    "skies/under_kelp_shafts/under_kelp_shafts_animated.tres",
+    "skies/under_kelp_shafts/cube_px.png",
+    "skies/under_kelp_shafts/cube_nx.png",
+    "skies/under_kelp_shafts/cube_py.png",
+    "skies/under_kelp_shafts/cube_ny.png",
+    "skies/under_kelp_shafts/cube_pz.png",
+    "skies/under_kelp_shafts/cube_nz.png"
+   ]
+  },
+  {
+   "id": "under_deep_trench",
+   "base": "under_deep_trench",
+   "variant": null,
+   "category": "underwater",
+   "subject": "near-black blue abyss|marine snow|distant glow lure",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.04,
+   "files": [
+    "skies/under_deep_trench/equirect.png",
+    "skies/under_deep_trench/cubemap_3x2.png",
+    "skies/under_deep_trench/under_deep_trench.tres",
+    "skies/under_deep_trench/under_deep_trench_preset.tscn",
+    "skies/under_deep_trench/under_deep_trench_animated.tres",
+    "skies/under_deep_trench/cube_px.png",
+    "skies/under_deep_trench/cube_nx.png",
+    "skies/under_deep_trench/cube_py.png",
+    "skies/under_deep_trench/cube_ny.png",
+    "skies/under_deep_trench/cube_pz.png",
+    "skies/under_deep_trench/cube_nz.png"
+   ]
+  },
+  {
+   "id": "under_reef_noon",
+   "base": "under_reef_noon",
+   "variant": null,
+   "category": "underwater",
+   "subject": "bright turquoise water|surface ripples overhead|coral stacks",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.04,
+   "files": [
+    "skies/under_reef_noon/equirect.png",
+    "skies/under_reef_noon/cubemap_3x2.png",
+    "skies/under_reef_noon/under_reef_noon.tres",
+    "skies/under_reef_noon/under_reef_noon_preset.tscn",
+    "skies/under_reef_noon/under_reef_noon_animated.tres",
+    "skies/under_reef_noon/cube_px.png",
+    "skies/under_reef_noon/cube_nx.png",
+    "skies/under_reef_noon/cube_py.png",
+    "skies/under_reef_noon/cube_ny.png",
+    "skies/under_reef_noon/cube_pz.png",
+    "skies/under_reef_noon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "under_wreck_murk",
+   "base": "under_wreck_murk",
+   "variant": null,
+   "category": "underwater",
+   "subject": "brown murky silt|sunken ship hull|dim lantern glow",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.04,
+   "files": [
+    "skies/under_wreck_murk/equirect.png",
+    "skies/under_wreck_murk/cubemap_3x2.png",
+    "skies/under_wreck_murk/under_wreck_murk.tres",
+    "skies/under_wreck_murk/under_wreck_murk_preset.tscn",
+    "skies/under_wreck_murk/under_wreck_murk_animated.tres",
+    "skies/under_wreck_murk/cube_px.png",
+    "skies/under_wreck_murk/cube_nx.png",
+    "skies/under_wreck_murk/cube_py.png",
+    "skies/under_wreck_murk/cube_ny.png",
+    "skies/under_wreck_murk/cube_pz.png",
+    "skies/under_wreck_murk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "under_ice_cavern",
+   "base": "under_ice_cavern",
+   "variant": null,
+   "category": "underwater",
+   "subject": "blue-white ice ceiling|diver bubbles|cold dark below",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.04,
+   "files": [
+    "skies/under_ice_cavern/equirect.png",
+    "skies/under_ice_cavern/cubemap_3x2.png",
+    "skies/under_ice_cavern/under_ice_cavern.tres",
+    "skies/under_ice_cavern/under_ice_cavern_preset.tscn",
+    "skies/under_ice_cavern/under_ice_cavern_animated.tres",
+    "skies/under_ice_cavern/cube_px.png",
+    "skies/under_ice_cavern/cube_nx.png",
+    "skies/under_ice_cavern/cube_py.png",
+    "skies/under_ice_cavern/cube_ny.png",
+    "skies/under_ice_cavern/cube_pz.png",
+    "skies/under_ice_cavern/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_gradient_stairs",
+   "base": "dream_gradient_stairs",
+   "variant": null,
+   "category": "dream",
+   "subject": "pink-to-blue gradient bands|floating pale cubes|empty grid",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_gradient_stairs/equirect.png",
+    "skies/dream_gradient_stairs/cubemap_3x2.png",
+    "skies/dream_gradient_stairs/dream_gradient_stairs.tres",
+    "skies/dream_gradient_stairs/dream_gradient_stairs_preset.tscn",
+    "skies/dream_gradient_stairs/dream_gradient_stairs_animated.tres",
+    "skies/dream_gradient_stairs/cube_px.png",
+    "skies/dream_gradient_stairs/cube_nx.png",
+    "skies/dream_gradient_stairs/cube_py.png",
+    "skies/dream_gradient_stairs/cube_ny.png",
+    "skies/dream_gradient_stairs/cube_pz.png",
+    "skies/dream_gradient_stairs/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_moon_ocean_void",
+   "base": "dream_moon_ocean_void",
+   "variant": null,
+   "category": "dream",
+   "subject": "giant moon over starless void|mirror sea|no horizon line",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 18,
+    "energy": 0.6,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_moon_ocean_void/equirect.png",
+    "skies/dream_moon_ocean_void/cubemap_3x2.png",
+    "skies/dream_moon_ocean_void/dream_moon_ocean_void.tres",
+    "skies/dream_moon_ocean_void/dream_moon_ocean_void_preset.tscn",
+    "skies/dream_moon_ocean_void/dream_moon_ocean_void_animated.tres",
+    "skies/dream_moon_ocean_void/cube_px.png",
+    "skies/dream_moon_ocean_void/cube_nx.png",
+    "skies/dream_moon_ocean_void/cube_py.png",
+    "skies/dream_moon_ocean_void/cube_ny.png",
+    "skies/dream_moon_ocean_void/cube_pz.png",
+    "skies/dream_moon_ocean_void/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_eye_clouds",
+   "base": "dream_eye_clouds",
+   "variant": null,
+   "category": "dream",
+   "subject": "pink cumulus corridor|giant star|checkered ground",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_eye_clouds/equirect.png",
+    "skies/dream_eye_clouds/cubemap_3x2.png",
+    "skies/dream_eye_clouds/dream_eye_clouds.tres",
+    "skies/dream_eye_clouds/dream_eye_clouds_preset.tscn",
+    "skies/dream_eye_clouds/dream_eye_clouds_animated.tres",
+    "skies/dream_eye_clouds/cube_px.png",
+    "skies/dream_eye_clouds/cube_nx.png",
+    "skies/dream_eye_clouds/cube_py.png",
+    "skies/dream_eye_clouds/cube_ny.png",
+    "skies/dream_eye_clouds/cube_pz.png",
+    "skies/dream_eye_clouds/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_stairs_clouds_up",
+   "base": "dream_stairs_clouds_up",
+   "variant": null,
+   "category": "dream",
+   "subject": "cloud floor below|stair-stepped clouds|bright gold zenith",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_stairs_clouds_up/equirect.png",
+    "skies/dream_stairs_clouds_up/cubemap_3x2.png",
+    "skies/dream_stairs_clouds_up/dream_stairs_clouds_up.tres",
+    "skies/dream_stairs_clouds_up/dream_stairs_clouds_up_preset.tscn",
+    "skies/dream_stairs_clouds_up/dream_stairs_clouds_up_animated.tres",
+    "skies/dream_stairs_clouds_up/cube_px.png",
+    "skies/dream_stairs_clouds_up/cube_nx.png",
+    "skies/dream_stairs_clouds_up/cube_py.png",
+    "skies/dream_stairs_clouds_up/cube_ny.png",
+    "skies/dream_stairs_clouds_up/cube_pz.png",
+    "skies/dream_stairs_clouds_up/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_inverted_horizon",
+   "base": "dream_inverted_horizon",
+   "variant": null,
+   "category": "dream",
+   "subject": "horizon mirrored overhead|two moons|pale sand",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_inverted_horizon/equirect.png",
+    "skies/dream_inverted_horizon/cubemap_3x2.png",
+    "skies/dream_inverted_horizon/dream_inverted_horizon.tres",
+    "skies/dream_inverted_horizon/dream_inverted_horizon_preset.tscn",
+    "skies/dream_inverted_horizon/dream_inverted_horizon_animated.tres",
+    "skies/dream_inverted_horizon/cube_px.png",
+    "skies/dream_inverted_horizon/cube_nx.png",
+    "skies/dream_inverted_horizon/cube_py.png",
+    "skies/dream_inverted_horizon/cube_ny.png",
+    "skies/dream_inverted_horizon/cube_pz.png",
+    "skies/dream_inverted_horizon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "void_single_star",
+   "base": "void_single_star",
+   "variant": null,
+   "category": "dream",
+   "subject": "pure black void|one bright star|faint grid floor",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/void_single_star/equirect.png",
+    "skies/void_single_star/cubemap_3x2.png",
+    "skies/void_single_star/void_single_star.tres",
+    "skies/void_single_star/void_single_star_preset.tscn",
+    "skies/void_single_star/void_single_star_animated.tres",
+    "skies/void_single_star/cube_px.png",
+    "skies/void_single_star/cube_nx.png",
+    "skies/void_single_star/cube_py.png",
+    "skies/void_single_star/cube_ny.png",
+    "skies/void_single_star/cube_pz.png",
+    "skies/void_single_star/cube_nz.png"
+   ]
+  },
+  {
+   "id": "void_violet_ripples",
+   "base": "void_violet_ripples",
+   "variant": null,
+   "category": "dream",
+   "subject": "violet concentric ripples|no stars|glass floor",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/void_violet_ripples/equirect.png",
+    "skies/void_violet_ripples/cubemap_3x2.png",
+    "skies/void_violet_ripples/void_violet_ripples.tres",
+    "skies/void_violet_ripples/void_violet_ripples_preset.tscn",
+    "skies/void_violet_ripples/void_violet_ripples_animated.tres",
+    "skies/void_violet_ripples/cube_px.png",
+    "skies/void_violet_ripples/cube_nx.png",
+    "skies/void_violet_ripples/cube_py.png",
+    "skies/void_violet_ripples/cube_ny.png",
+    "skies/void_violet_ripples/cube_pz.png",
+    "skies/void_violet_ripples/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_candy_sunrise",
+   "base": "dream_candy_sunrise",
+   "variant": null,
+   "category": "dream",
+   "subject": "banded candy sunrise|round sun|bubble clouds",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 10,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_candy_sunrise/equirect.png",
+    "skies/dream_candy_sunrise/cubemap_3x2.png",
+    "skies/dream_candy_sunrise/dream_candy_sunrise.tres",
+    "skies/dream_candy_sunrise/dream_candy_sunrise_preset.tscn",
+    "skies/dream_candy_sunrise/dream_candy_sunrise_animated.tres",
+    "skies/dream_candy_sunrise/cube_px.png",
+    "skies/dream_candy_sunrise/cube_nx.png",
+    "skies/dream_candy_sunrise/cube_py.png",
+    "skies/dream_candy_sunrise/cube_ny.png",
+    "skies/dream_candy_sunrise/cube_pz.png",
+    "skies/dream_candy_sunrise/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_cumulus_blue",
+   "base": "day_cumulus_blue",
+   "variant": null,
+   "category": "day",
+   "subject": "classic blue sky|painted cumulus|green hills",
+   "levels": 7,
+   "light": {
+    "az": 60,
+    "el": 55,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_cumulus_blue/equirect.png",
+    "skies/day_cumulus_blue/cubemap_3x2.png",
+    "skies/day_cumulus_blue/day_cumulus_blue.tres",
+    "skies/day_cumulus_blue/day_cumulus_blue_preset.tscn",
+    "skies/day_cumulus_blue/day_cumulus_blue_animated.tres",
+    "skies/day_cumulus_blue/cube_px.png",
+    "skies/day_cumulus_blue/cube_nx.png",
+    "skies/day_cumulus_blue/cube_py.png",
+    "skies/day_cumulus_blue/cube_ny.png",
+    "skies/day_cumulus_blue/cube_pz.png",
+    "skies/day_cumulus_blue/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_cirrus_high",
+   "base": "day_cirrus_high",
+   "variant": null,
+   "category": "day",
+   "subject": "wispy high cirrus|deep blue zenith|dry plain",
+   "levels": 7,
+   "light": {
+    "az": -100,
+    "el": 45,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_cirrus_high/equirect.png",
+    "skies/day_cirrus_high/cubemap_3x2.png",
+    "skies/day_cirrus_high/day_cirrus_high.tres",
+    "skies/day_cirrus_high/day_cirrus_high_preset.tscn",
+    "skies/day_cirrus_high/day_cirrus_high_animated.tres",
+    "skies/day_cirrus_high/cube_px.png",
+    "skies/day_cirrus_high/cube_nx.png",
+    "skies/day_cirrus_high/cube_py.png",
+    "skies/day_cirrus_high/cube_ny.png",
+    "skies/day_cirrus_high/cube_pz.png",
+    "skies/day_cirrus_high/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_afternoon_rows",
+   "base": "day_afternoon_rows",
+   "variant": null,
+   "category": "day",
+   "subject": "rows of small clouds|bright sun|sea horizon",
+   "levels": 7,
+   "light": {
+    "az": 0,
+    "el": 45,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_afternoon_rows/equirect.png",
+    "skies/day_afternoon_rows/cubemap_3x2.png",
+    "skies/day_afternoon_rows/day_afternoon_rows.tres",
+    "skies/day_afternoon_rows/day_afternoon_rows_preset.tscn",
+    "skies/day_afternoon_rows/day_afternoon_rows_animated.tres",
+    "skies/day_afternoon_rows/cube_px.png",
+    "skies/day_afternoon_rows/cube_nx.png",
+    "skies/day_afternoon_rows/cube_py.png",
+    "skies/day_afternoon_rows/cube_ny.png",
+    "skies/day_afternoon_rows/cube_pz.png",
+    "skies/day_afternoon_rows/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_desert_noon",
+   "base": "day_desert_noon",
+   "variant": null,
+   "category": "day",
+   "subject": "cloudless bleached sky|white sun|dune ridges",
+   "levels": 7,
+   "light": {
+    "az": 0,
+    "el": 70,
+    "energy": 1.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_desert_noon/equirect.png",
+    "skies/day_desert_noon/cubemap_3x2.png",
+    "skies/day_desert_noon/day_desert_noon.tres",
+    "skies/day_desert_noon/day_desert_noon_preset.tscn",
+    "skies/day_desert_noon/day_desert_noon_animated.tres",
+    "skies/day_desert_noon/cube_px.png",
+    "skies/day_desert_noon/cube_nx.png",
+    "skies/day_desert_noon/cube_py.png",
+    "skies/day_desert_noon/cube_ny.png",
+    "skies/day_desert_noon/cube_pz.png",
+    "skies/day_desert_noon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_alpine_meadow",
+   "base": "day_alpine_meadow",
+   "variant": null,
+   "category": "day",
+   "subject": "high-contrast peaks|crisp blue|pine fringe",
+   "levels": 7,
+   "light": {
+    "az": -50,
+    "el": 40,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_alpine_meadow/equirect.png",
+    "skies/day_alpine_meadow/cubemap_3x2.png",
+    "skies/day_alpine_meadow/day_alpine_meadow.tres",
+    "skies/day_alpine_meadow/day_alpine_meadow_preset.tscn",
+    "skies/day_alpine_meadow/day_alpine_meadow_animated.tres",
+    "skies/day_alpine_meadow/cube_px.png",
+    "skies/day_alpine_meadow/cube_nx.png",
+    "skies/day_alpine_meadow/cube_py.png",
+    "skies/day_alpine_meadow/cube_ny.png",
+    "skies/day_alpine_meadow/cube_pz.png",
+    "skies/day_alpine_meadow/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_tropical_island",
+   "base": "day_tropical_island",
+   "variant": null,
+   "category": "day",
+   "subject": "turquoise gradient|palm fringe|trade-wind puffs",
+   "levels": 7,
+   "light": {
+    "az": 40,
+    "el": 50,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_tropical_island/equirect.png",
+    "skies/day_tropical_island/cubemap_3x2.png",
+    "skies/day_tropical_island/day_tropical_island.tres",
+    "skies/day_tropical_island/day_tropical_island_preset.tscn",
+    "skies/day_tropical_island/day_tropical_island_animated.tres",
+    "skies/day_tropical_island/cube_px.png",
+    "skies/day_tropical_island/cube_nx.png",
+    "skies/day_tropical_island/cube_py.png",
+    "skies/day_tropical_island/cube_ny.png",
+    "skies/day_tropical_island/cube_pz.png",
+    "skies/day_tropical_island/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_windy_streaks",
+   "base": "day_windy_streaks",
+   "variant": null,
+   "category": "day",
+   "subject": "wind-combed streak clouds|crisp horizon|wheat field",
+   "levels": 7,
+   "light": {
+    "az": -90,
+    "el": 40,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_windy_streaks/equirect.png",
+    "skies/day_windy_streaks/cubemap_3x2.png",
+    "skies/day_windy_streaks/day_windy_streaks.tres",
+    "skies/day_windy_streaks/day_windy_streaks_preset.tscn",
+    "skies/day_windy_streaks/day_windy_streaks_animated.tres",
+    "skies/day_windy_streaks/cube_px.png",
+    "skies/day_windy_streaks/cube_nx.png",
+    "skies/day_windy_streaks/cube_py.png",
+    "skies/day_windy_streaks/cube_ny.png",
+    "skies/day_windy_streaks/cube_pz.png",
+    "skies/day_windy_streaks/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_cloud_sea_summit",
+   "base": "day_cloud_sea_summit",
+   "variant": null,
+   "category": "day",
+   "subject": "solid cloud sea below peaks|blinding sun|clear above",
+   "levels": 7,
+   "light": {
+    "az": 20,
+    "el": 35,
+    "energy": 1.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_cloud_sea_summit/equirect.png",
+    "skies/day_cloud_sea_summit/cubemap_3x2.png",
+    "skies/day_cloud_sea_summit/day_cloud_sea_summit.tres",
+    "skies/day_cloud_sea_summit/day_cloud_sea_summit_preset.tscn",
+    "skies/day_cloud_sea_summit/day_cloud_sea_summit_animated.tres",
+    "skies/day_cloud_sea_summit/cube_px.png",
+    "skies/day_cloud_sea_summit/cube_nx.png",
+    "skies/day_cloud_sea_summit/cube_py.png",
+    "skies/day_cloud_sea_summit/cube_ny.png",
+    "skies/day_cloud_sea_summit/cube_pz.png",
+    "skies/day_cloud_sea_summit/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_hot_haze_pylons",
+   "base": "day_hot_haze_pylons",
+   "variant": null,
+   "category": "day",
+   "subject": "hot white haze|pylon line|shimmer",
+   "levels": 7,
+   "light": {
+    "az": 100,
+    "el": 50,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_hot_haze_pylons/equirect.png",
+    "skies/day_hot_haze_pylons/cubemap_3x2.png",
+    "skies/day_hot_haze_pylons/day_hot_haze_pylons.tres",
+    "skies/day_hot_haze_pylons/day_hot_haze_pylons_preset.tscn",
+    "skies/day_hot_haze_pylons/day_hot_haze_pylons_animated.tres",
+    "skies/day_hot_haze_pylons/cube_px.png",
+    "skies/day_hot_haze_pylons/cube_nx.png",
+    "skies/day_hot_haze_pylons/cube_py.png",
+    "skies/day_hot_haze_pylons/cube_ny.png",
+    "skies/day_hot_haze_pylons/cube_pz.png",
+    "skies/day_hot_haze_pylons/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_pylon_march_dusk",
+   "base": "sil_pylon_march_dusk",
+   "variant": null,
+   "category": "horizon",
+   "subject": "orange dusk|marching pylon line|wire sag",
+   "levels": 6,
+   "light": {
+    "az": -120,
+    "el": 1,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_pylon_march_dusk/equirect.png",
+    "skies/sil_pylon_march_dusk/cubemap_3x2.png",
+    "skies/sil_pylon_march_dusk/sil_pylon_march_dusk.tres",
+    "skies/sil_pylon_march_dusk/sil_pylon_march_dusk_preset.tscn",
+    "skies/sil_pylon_march_dusk/sil_pylon_march_dusk_animated.tres",
+    "skies/sil_pylon_march_dusk/cube_px.png",
+    "skies/sil_pylon_march_dusk/cube_nx.png",
+    "skies/sil_pylon_march_dusk/cube_py.png",
+    "skies/sil_pylon_march_dusk/cube_ny.png",
+    "skies/sil_pylon_march_dusk/cube_pz.png",
+    "skies/sil_pylon_march_dusk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_radio_masts_red",
+   "base": "sil_radio_masts_red",
+   "variant": null,
+   "category": "horizon",
+   "subject": "twilight green-to-black|radio masts with red lights|guy wires",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_radio_masts_red/equirect.png",
+    "skies/sil_radio_masts_red/cubemap_3x2.png",
+    "skies/sil_radio_masts_red/sil_radio_masts_red.tres",
+    "skies/sil_radio_masts_red/sil_radio_masts_red_preset.tscn",
+    "skies/sil_radio_masts_red/sil_radio_masts_red_animated.tres",
+    "skies/sil_radio_masts_red/cube_px.png",
+    "skies/sil_radio_masts_red/cube_nx.png",
+    "skies/sil_radio_masts_red/cube_py.png",
+    "skies/sil_radio_masts_red/cube_ny.png",
+    "skies/sil_radio_masts_red/cube_pz.png",
+    "skies/sil_radio_masts_red/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_lighthouse_dawn",
+   "base": "sil_lighthouse_dawn",
+   "variant": null,
+   "category": "horizon",
+   "subject": "pink dawn|lighthouse on a skerry|calm sea",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 2,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_lighthouse_dawn/equirect.png",
+    "skies/sil_lighthouse_dawn/cubemap_3x2.png",
+    "skies/sil_lighthouse_dawn/sil_lighthouse_dawn.tres",
+    "skies/sil_lighthouse_dawn/sil_lighthouse_dawn_preset.tscn",
+    "skies/sil_lighthouse_dawn/sil_lighthouse_dawn_animated.tres",
+    "skies/sil_lighthouse_dawn/cube_px.png",
+    "skies/sil_lighthouse_dawn/cube_nx.png",
+    "skies/sil_lighthouse_dawn/cube_py.png",
+    "skies/sil_lighthouse_dawn/cube_ny.png",
+    "skies/sil_lighthouse_dawn/cube_pz.png",
+    "skies/sil_lighthouse_dawn/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_wind_turbines_fog",
+   "base": "sil_wind_turbines_fog",
+   "variant": null,
+   "category": "horizon",
+   "subject": "misty dawn|wind turbine ranks|blades turning stills",
+   "levels": 6,
+   "light": {
+    "az": -60,
+    "el": 8,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_wind_turbines_fog/equirect.png",
+    "skies/sil_wind_turbines_fog/cubemap_3x2.png",
+    "skies/sil_wind_turbines_fog/sil_wind_turbines_fog.tres",
+    "skies/sil_wind_turbines_fog/sil_wind_turbines_fog_preset.tscn",
+    "skies/sil_wind_turbines_fog/sil_wind_turbines_fog_animated.tres",
+    "skies/sil_wind_turbines_fog/cube_px.png",
+    "skies/sil_wind_turbines_fog/cube_nx.png",
+    "skies/sil_wind_turbines_fog/cube_py.png",
+    "skies/sil_wind_turbines_fog/cube_ny.png",
+    "skies/sil_wind_turbines_fog/cube_pz.png",
+    "skies/sil_wind_turbines_fog/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_oilrig_sunset",
+   "base": "sil_oilrig_sunset",
+   "variant": null,
+   "category": "horizon",
+   "subject": "red sea sunset|oil rig with flare|tanker",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 2,
+    "energy": 1.1,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_oilrig_sunset/equirect.png",
+    "skies/sil_oilrig_sunset/cubemap_3x2.png",
+    "skies/sil_oilrig_sunset/sil_oilrig_sunset.tres",
+    "skies/sil_oilrig_sunset/sil_oilrig_sunset_preset.tscn",
+    "skies/sil_oilrig_sunset/sil_oilrig_sunset_animated.tres",
+    "skies/sil_oilrig_sunset/cube_px.png",
+    "skies/sil_oilrig_sunset/cube_nx.png",
+    "skies/sil_oilrig_sunset/cube_py.png",
+    "skies/sil_oilrig_sunset/cube_ny.png",
+    "skies/sil_oilrig_sunset/cube_pz.png",
+    "skies/sil_oilrig_sunset/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_cranes_port_night",
+   "base": "sil_cranes_port_night",
+   "variant": null,
+   "category": "horizon",
+   "subject": "port cranes|sodium floodlight blobs|container stacks",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_cranes_port_night/equirect.png",
+    "skies/sil_cranes_port_night/cubemap_3x2.png",
+    "skies/sil_cranes_port_night/sil_cranes_port_night.tres",
+    "skies/sil_cranes_port_night/sil_cranes_port_night_preset.tscn",
+    "skies/sil_cranes_port_night/sil_cranes_port_night_animated.tres",
+    "skies/sil_cranes_port_night/cube_px.png",
+    "skies/sil_cranes_port_night/cube_nx.png",
+    "skies/sil_cranes_port_night/cube_py.png",
+    "skies/sil_cranes_port_night/cube_ny.png",
+    "skies/sil_cranes_port_night/cube_pz.png",
+    "skies/sil_cranes_port_night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_smokestacks_dusk",
+   "base": "sil_smokestacks_dusk",
+   "variant": null,
+   "category": "horizon",
+   "subject": "sepia dusk|tall smokestacks|ribbon of smoke",
+   "levels": 6,
+   "light": {
+    "az": -100,
+    "el": 3,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_smokestacks_dusk/equirect.png",
+    "skies/sil_smokestacks_dusk/cubemap_3x2.png",
+    "skies/sil_smokestacks_dusk/sil_smokestacks_dusk.tres",
+    "skies/sil_smokestacks_dusk/sil_smokestacks_dusk_preset.tscn",
+    "skies/sil_smokestacks_dusk/sil_smokestacks_dusk_animated.tres",
+    "skies/sil_smokestacks_dusk/cube_px.png",
+    "skies/sil_smokestacks_dusk/cube_nx.png",
+    "skies/sil_smokestacks_dusk/cube_py.png",
+    "skies/sil_smokestacks_dusk/cube_ny.png",
+    "skies/sil_smokestacks_dusk/cube_pz.png",
+    "skies/sil_smokestacks_dusk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_water_tower_sunset",
+   "base": "sil_water_tower_sunset",
+   "variant": null,
+   "category": "horizon",
+   "subject": "wide gold sunset|water tower|grain elevators",
+   "levels": 6,
+   "light": {
+    "az": 30,
+    "el": 2,
+    "energy": 1.1,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_water_tower_sunset/equirect.png",
+    "skies/sil_water_tower_sunset/cubemap_3x2.png",
+    "skies/sil_water_tower_sunset/sil_water_tower_sunset.tres",
+    "skies/sil_water_tower_sunset/sil_water_tower_sunset_preset.tscn",
+    "skies/sil_water_tower_sunset/sil_water_tower_sunset_animated.tres",
+    "skies/sil_water_tower_sunset/cube_px.png",
+    "skies/sil_water_tower_sunset/cube_nx.png",
+    "skies/sil_water_tower_sunset/cube_py.png",
+    "skies/sil_water_tower_sunset/cube_ny.png",
+    "skies/sil_water_tower_sunset/cube_pz.png",
+    "skies/sil_water_tower_sunset/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_cooling_towers_sunrise",
+   "base": "sil_cooling_towers_sunrise",
+   "variant": null,
+   "category": "horizon",
+   "subject": "pale sunrise|twin cooling towers|steam columns",
+   "levels": 6,
+   "light": {
+    "az": -130,
+    "el": 3,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_cooling_towers_sunrise/equirect.png",
+    "skies/sil_cooling_towers_sunrise/cubemap_3x2.png",
+    "skies/sil_cooling_towers_sunrise/sil_cooling_towers_sunrise.tres",
+    "skies/sil_cooling_towers_sunrise/sil_cooling_towers_sunrise_preset.tscn",
+    "skies/sil_cooling_towers_sunrise/sil_cooling_towers_sunrise_animated.tres",
+    "skies/sil_cooling_towers_sunrise/cube_px.png",
+    "skies/sil_cooling_towers_sunrise/cube_nx.png",
+    "skies/sil_cooling_towers_sunrise/cube_py.png",
+    "skies/sil_cooling_towers_sunrise/cube_ny.png",
+    "skies/sil_cooling_towers_sunrise/cube_pz.png",
+    "skies/sil_cooling_towers_sunrise/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_church_hill_storm",
+   "base": "sil_church_hill_storm",
+   "variant": null,
+   "category": "horizon",
+   "subject": "bruised purple sky|church on a hill|crows",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_church_hill_storm/equirect.png",
+    "skies/sil_church_hill_storm/cubemap_3x2.png",
+    "skies/sil_church_hill_storm/sil_church_hill_storm.tres",
+    "skies/sil_church_hill_storm/sil_church_hill_storm_preset.tscn",
+    "skies/sil_church_hill_storm/sil_church_hill_storm_animated.tres",
+    "skies/sil_church_hill_storm/cube_px.png",
+    "skies/sil_church_hill_storm/cube_nx.png",
+    "skies/sil_church_hill_storm/cube_py.png",
+    "skies/sil_church_hill_storm/cube_ny.png",
+    "skies/sil_church_hill_storm/cube_pz.png",
+    "skies/sil_church_hill_storm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_pagoda_mist",
+   "base": "sil_pagoda_mist",
+   "variant": null,
+   "category": "horizon",
+   "subject": "celadon mist|layered peaks|pagoda roofs",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_pagoda_mist/equirect.png",
+    "skies/sil_pagoda_mist/cubemap_3x2.png",
+    "skies/sil_pagoda_mist/sil_pagoda_mist.tres",
+    "skies/sil_pagoda_mist/sil_pagoda_mist_preset.tscn",
+    "skies/sil_pagoda_mist/sil_pagoda_mist_animated.tres",
+    "skies/sil_pagoda_mist/cube_px.png",
+    "skies/sil_pagoda_mist/cube_nx.png",
+    "skies/sil_pagoda_mist/cube_py.png",
+    "skies/sil_pagoda_mist/cube_ny.png",
+    "skies/sil_pagoda_mist/cube_pz.png",
+    "skies/sil_pagoda_mist/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_torii_sea_dawn",
+   "base": "sil_torii_sea_dawn",
+   "variant": null,
+   "category": "horizon",
+   "subject": "peach dawn|torii gate in water|sea glitter",
+   "levels": 6,
+   "light": {
+    "az": -20,
+    "el": 3,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_torii_sea_dawn/equirect.png",
+    "skies/sil_torii_sea_dawn/cubemap_3x2.png",
+    "skies/sil_torii_sea_dawn/sil_torii_sea_dawn.tres",
+    "skies/sil_torii_sea_dawn/sil_torii_sea_dawn_preset.tscn",
+    "skies/sil_torii_sea_dawn/sil_torii_sea_dawn_animated.tres",
+    "skies/sil_torii_sea_dawn/cube_px.png",
+    "skies/sil_torii_sea_dawn/cube_nx.png",
+    "skies/sil_torii_sea_dawn/cube_py.png",
+    "skies/sil_torii_sea_dawn/cube_ny.png",
+    "skies/sil_torii_sea_dawn/cube_pz.png",
+    "skies/sil_torii_sea_dawn/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_ferris_dusk",
+   "base": "sil_ferris_dusk",
+   "variant": null,
+   "category": "horizon",
+   "subject": "carnival dusk|ferris wheel lights|empty fairground",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_ferris_dusk/equirect.png",
+    "skies/sil_ferris_dusk/cubemap_3x2.png",
+    "skies/sil_ferris_dusk/sil_ferris_dusk.tres",
+    "skies/sil_ferris_dusk/sil_ferris_dusk_preset.tscn",
+    "skies/sil_ferris_dusk/sil_ferris_dusk_animated.tres",
+    "skies/sil_ferris_dusk/cube_px.png",
+    "skies/sil_ferris_dusk/cube_nx.png",
+    "skies/sil_ferris_dusk/cube_py.png",
+    "skies/sil_ferris_dusk/cube_ny.png",
+    "skies/sil_ferris_dusk/cube_pz.png",
+    "skies/sil_ferris_dusk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_needle_tower_city",
+   "base": "sil_needle_tower_city",
+   "variant": null,
+   "category": "horizon",
+   "subject": "observation needle tower|deep blue hour|skyline lights",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_needle_tower_city/equirect.png",
+    "skies/sil_needle_tower_city/cubemap_3x2.png",
+    "skies/sil_needle_tower_city/sil_needle_tower_city.tres",
+    "skies/sil_needle_tower_city/sil_needle_tower_city_preset.tscn",
+    "skies/sil_needle_tower_city/sil_needle_tower_city_animated.tres",
+    "skies/sil_needle_tower_city/cube_px.png",
+    "skies/sil_needle_tower_city/cube_nx.png",
+    "skies/sil_needle_tower_city/cube_py.png",
+    "skies/sil_needle_tower_city/cube_ny.png",
+    "skies/sil_needle_tower_city/cube_pz.png",
+    "skies/sil_needle_tower_city/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_suspension_bridge_fog",
+   "base": "sil_suspension_bridge_fog",
+   "variant": null,
+   "category": "horizon",
+   "subject": "rose fog morning|bridge deck and towers|red towers",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_suspension_bridge_fog/equirect.png",
+    "skies/sil_suspension_bridge_fog/cubemap_3x2.png",
+    "skies/sil_suspension_bridge_fog/sil_suspension_bridge_fog.tres",
+    "skies/sil_suspension_bridge_fog/sil_suspension_bridge_fog_preset.tscn",
+    "skies/sil_suspension_bridge_fog/sil_suspension_bridge_fog_animated.tres",
+    "skies/sil_suspension_bridge_fog/cube_px.png",
+    "skies/sil_suspension_bridge_fog/cube_nx.png",
+    "skies/sil_suspension_bridge_fog/cube_py.png",
+    "skies/sil_suspension_bridge_fog/cube_ny.png",
+    "skies/sil_suspension_bridge_fog/cube_pz.png",
+    "skies/sil_suspension_bridge_fog/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_stonehenge_sunrise",
+   "base": "sil_stonehenge_sunrise",
+   "variant": null,
+   "category": "horizon",
+   "subject": "gold sunrise haze|standing stones|dew grass",
+   "levels": 6,
+   "light": {
+    "az": -10,
+    "el": 2,
+    "energy": 1.1,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_stonehenge_sunrise/equirect.png",
+    "skies/sil_stonehenge_sunrise/cubemap_3x2.png",
+    "skies/sil_stonehenge_sunrise/sil_stonehenge_sunrise.tres",
+    "skies/sil_stonehenge_sunrise/sil_stonehenge_sunrise_preset.tscn",
+    "skies/sil_stonehenge_sunrise/sil_stonehenge_sunrise_animated.tres",
+    "skies/sil_stonehenge_sunrise/cube_px.png",
+    "skies/sil_stonehenge_sunrise/cube_nx.png",
+    "skies/sil_stonehenge_sunrise/cube_py.png",
+    "skies/sil_stonehenge_sunrise/cube_ny.png",
+    "skies/sil_stonehenge_sunrise/cube_pz.png",
+    "skies/sil_stonehenge_sunrise/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_ruins_overcast",
+   "base": "sil_ruins_overcast",
+   "variant": null,
+   "category": "horizon",
+   "subject": "low grey sky|broken columns|pale ground",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_ruins_overcast/equirect.png",
+    "skies/sil_ruins_overcast/cubemap_3x2.png",
+    "skies/sil_ruins_overcast/sil_ruins_overcast.tres",
+    "skies/sil_ruins_overcast/sil_ruins_overcast_preset.tscn",
+    "skies/sil_ruins_overcast/sil_ruins_overcast_animated.tres",
+    "skies/sil_ruins_overcast/cube_px.png",
+    "skies/sil_ruins_overcast/cube_nx.png",
+    "skies/sil_ruins_overcast/cube_py.png",
+    "skies/sil_ruins_overcast/cube_ny.png",
+    "skies/sil_ruins_overcast/cube_pz.png",
+    "skies/sil_ruins_overcast/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_castle_cliff_gold",
+   "base": "sil_castle_cliff_gold",
+   "variant": null,
+   "category": "horizon",
+   "subject": "late gold light|castle on a crag|clouds lit underneath",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 4,
+    "energy": 1.1,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_castle_cliff_gold/equirect.png",
+    "skies/sil_castle_cliff_gold/cubemap_3x2.png",
+    "skies/sil_castle_cliff_gold/sil_castle_cliff_gold.tres",
+    "skies/sil_castle_cliff_gold/sil_castle_cliff_gold_preset.tscn",
+    "skies/sil_castle_cliff_gold/sil_castle_cliff_gold_animated.tres",
+    "skies/sil_castle_cliff_gold/cube_px.png",
+    "skies/sil_castle_cliff_gold/cube_nx.png",
+    "skies/sil_castle_cliff_gold/cube_py.png",
+    "skies/sil_castle_cliff_gold/cube_ny.png",
+    "skies/sil_castle_cliff_gold/cube_pz.png",
+    "skies/sil_castle_cliff_gold/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_dish_valley_noon",
+   "base": "sil_dish_valley_noon",
+   "variant": null,
+   "category": "horizon",
+   "subject": "hard white noon|radio dishes in valley|dry hills",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 65,
+    "energy": 1.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_dish_valley_noon/equirect.png",
+    "skies/sil_dish_valley_noon/cubemap_3x2.png",
+    "skies/sil_dish_valley_noon/sil_dish_valley_noon.tres",
+    "skies/sil_dish_valley_noon/sil_dish_valley_noon_preset.tscn",
+    "skies/sil_dish_valley_noon/sil_dish_valley_noon_animated.tres",
+    "skies/sil_dish_valley_noon/cube_px.png",
+    "skies/sil_dish_valley_noon/cube_nx.png",
+    "skies/sil_dish_valley_noon/cube_py.png",
+    "skies/sil_dish_valley_noon/cube_ny.png",
+    "skies/sil_dish_valley_noon/cube_pz.png",
+    "skies/sil_dish_valley_noon/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_gasholder_smog",
+   "base": "sil_gasholder_smog",
+   "variant": null,
+   "category": "horizon",
+   "subject": "yellow industrial smog|gasholder ring|row houses",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_gasholder_smog/equirect.png",
+    "skies/sil_gasholder_smog/cubemap_3x2.png",
+    "skies/sil_gasholder_smog/sil_gasholder_smog.tres",
+    "skies/sil_gasholder_smog/sil_gasholder_smog_preset.tscn",
+    "skies/sil_gasholder_smog/sil_gasholder_smog_animated.tres",
+    "skies/sil_gasholder_smog/cube_px.png",
+    "skies/sil_gasholder_smog/cube_nx.png",
+    "skies/sil_gasholder_smog/cube_py.png",
+    "skies/sil_gasholder_smog/cube_ny.png",
+    "skies/sil_gasholder_smog/cube_pz.png",
+    "skies/sil_gasholder_smog/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_monolith_plain_dusk",
+   "base": "sil_monolith_plain_dusk",
+   "variant": null,
+   "category": "horizon",
+   "subject": "violet dusk|lone black monolith|empty salt plain",
+   "levels": 6,
+   "light": {
+    "az": -70,
+    "el": 2,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_monolith_plain_dusk/equirect.png",
+    "skies/sil_monolith_plain_dusk/cubemap_3x2.png",
+    "skies/sil_monolith_plain_dusk/sil_monolith_plain_dusk.tres",
+    "skies/sil_monolith_plain_dusk/sil_monolith_plain_dusk_preset.tscn",
+    "skies/sil_monolith_plain_dusk/sil_monolith_plain_dusk_animated.tres",
+    "skies/sil_monolith_plain_dusk/cube_px.png",
+    "skies/sil_monolith_plain_dusk/cube_nx.png",
+    "skies/sil_monolith_plain_dusk/cube_py.png",
+    "skies/sil_monolith_plain_dusk/cube_ny.png",
+    "skies/sil_monolith_plain_dusk/cube_pz.png",
+    "skies/sil_monolith_plain_dusk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_ship_graveyard",
+   "base": "sil_ship_graveyard",
+   "variant": null,
+   "category": "horizon",
+   "subject": "bruise-green dusk|rusted hulls aground|salt flat",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_ship_graveyard/equirect.png",
+    "skies/sil_ship_graveyard/cubemap_3x2.png",
+    "skies/sil_ship_graveyard/sil_ship_graveyard.tres",
+    "skies/sil_ship_graveyard/sil_ship_graveyard_preset.tscn",
+    "skies/sil_ship_graveyard/sil_ship_graveyard_animated.tres",
+    "skies/sil_ship_graveyard/cube_px.png",
+    "skies/sil_ship_graveyard/cube_nx.png",
+    "skies/sil_ship_graveyard/cube_py.png",
+    "skies/sil_ship_graveyard/cube_ny.png",
+    "skies/sil_ship_graveyard/cube_pz.png",
+    "skies/sil_ship_graveyard/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_dead_trees_winter",
+   "base": "sil_dead_trees_winter",
+   "variant": null,
+   "category": "horizon",
+   "subject": "white winter sky|bare tree line|snow plain",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_dead_trees_winter/equirect.png",
+    "skies/sil_dead_trees_winter/cubemap_3x2.png",
+    "skies/sil_dead_trees_winter/sil_dead_trees_winter.tres",
+    "skies/sil_dead_trees_winter/sil_dead_trees_winter_preset.tscn",
+    "skies/sil_dead_trees_winter/sil_dead_trees_winter_animated.tres",
+    "skies/sil_dead_trees_winter/cube_px.png",
+    "skies/sil_dead_trees_winter/cube_nx.png",
+    "skies/sil_dead_trees_winter/cube_py.png",
+    "skies/sil_dead_trees_winter/cube_ny.png",
+    "skies/sil_dead_trees_winter/cube_pz.png",
+    "skies/sil_dead_trees_winter/cube_nz.png"
+   ]
+  },
+  {
+   "id": "rain_grey_window_day",
+   "base": "rain_grey_window_day",
+   "variant": null,
+   "category": "overcast",
+   "subject": "steady rain veil|dim grey day|wet fields",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/rain_grey_window_day/equirect.png",
+    "skies/rain_grey_window_day/cubemap_3x2.png",
+    "skies/rain_grey_window_day/rain_grey_window_day.tres",
+    "skies/rain_grey_window_day/rain_grey_window_day_preset.tscn",
+    "skies/rain_grey_window_day/rain_grey_window_day_animated.tres",
+    "skies/rain_grey_window_day/cube_px.png",
+    "skies/rain_grey_window_day/cube_nx.png",
+    "skies/rain_grey_window_day/cube_py.png",
+    "skies/rain_grey_window_day/cube_ny.png",
+    "skies/rain_grey_window_day/cube_pz.png",
+    "skies/rain_grey_window_day/cube_nz.png"
+   ]
+  },
+  {
+   "id": "snow_blizzard_dusk",
+   "base": "snow_blizzard_dusk",
+   "variant": null,
+   "category": "overcast",
+   "subject": "snow-filled blue-grey air|dim sun smudge|spruce shapes",
+   "levels": 6,
+   "light": {
+    "az": -80,
+    "el": 6,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/snow_blizzard_dusk/equirect.png",
+    "skies/snow_blizzard_dusk/cubemap_3x2.png",
+    "skies/snow_blizzard_dusk/snow_blizzard_dusk.tres",
+    "skies/snow_blizzard_dusk/snow_blizzard_dusk_preset.tscn",
+    "skies/snow_blizzard_dusk/snow_blizzard_dusk_animated.tres",
+    "skies/snow_blizzard_dusk/cube_px.png",
+    "skies/snow_blizzard_dusk/cube_nx.png",
+    "skies/snow_blizzard_dusk/cube_py.png",
+    "skies/snow_blizzard_dusk/cube_ny.png",
+    "skies/snow_blizzard_dusk/cube_pz.png",
+    "skies/snow_blizzard_dusk/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dust_storm_wall",
+   "base": "dust_storm_wall",
+   "variant": null,
+   "category": "storm",
+   "subject": "ochre dust wall|dim orange sun|flat desert",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 40,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/dust_storm_wall/equirect.png",
+    "skies/dust_storm_wall/cubemap_3x2.png",
+    "skies/dust_storm_wall/dust_storm_wall.tres",
+    "skies/dust_storm_wall/dust_storm_wall_preset.tscn",
+    "skies/dust_storm_wall/dust_storm_wall_animated.tres",
+    "skies/dust_storm_wall/cube_px.png",
+    "skies/dust_storm_wall/cube_nx.png",
+    "skies/dust_storm_wall/cube_py.png",
+    "skies/dust_storm_wall/cube_ny.png",
+    "skies/dust_storm_wall/cube_pz.png",
+    "skies/dust_storm_wall/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hail_green_cores",
+   "base": "hail_green_cores",
+   "variant": null,
+   "category": "storm",
+   "subject": "sick green sky|hail core streaks|barn silhouette",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/hail_green_cores/equirect.png",
+    "skies/hail_green_cores/cubemap_3x2.png",
+    "skies/hail_green_cores/hail_green_cores.tres",
+    "skies/hail_green_cores/hail_green_cores_preset.tscn",
+    "skies/hail_green_cores/hail_green_cores_animated.tres",
+    "skies/hail_green_cores/cube_px.png",
+    "skies/hail_green_cores/cube_nx.png",
+    "skies/hail_green_cores/cube_py.png",
+    "skies/hail_green_cores/cube_ny.png",
+    "skies/hail_green_cores/cube_pz.png",
+    "skies/hail_green_cores/cube_nz.png"
+   ]
+  },
+  {
+   "id": "rainbow_after_storm",
+   "base": "rainbow_after_storm",
+   "variant": null,
+   "category": "storm",
+   "subject": "double rainbow|breaking cloud|wet gold light",
+   "levels": 6,
+   "light": {
+    "az": -40,
+    "el": 12,
+    "energy": 1.2,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/rainbow_after_storm/equirect.png",
+    "skies/rainbow_after_storm/cubemap_3x2.png",
+    "skies/rainbow_after_storm/rainbow_after_storm.tres",
+    "skies/rainbow_after_storm/rainbow_after_storm_preset.tscn",
+    "skies/rainbow_after_storm/rainbow_after_storm_animated.tres",
+    "skies/rainbow_after_storm/cube_px.png",
+    "skies/rainbow_after_storm/cube_nx.png",
+    "skies/rainbow_after_storm/cube_py.png",
+    "skies/rainbow_after_storm/cube_ny.png",
+    "skies/rainbow_after_storm/cube_pz.png",
+    "skies/rainbow_after_storm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sunset_bands_sea_red",
+   "base": "sunset_bands_sea_red",
+   "variant": null,
+   "category": "dusk-dawn",
+   "subject": "banded red sunset|sun touching sea|flat sea",
+   "levels": 6,
+   "light": {
+    "az": 10,
+    "el": 1,
+    "energy": 1.2,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sunset_bands_sea_red/equirect.png",
+    "skies/sunset_bands_sea_red/cubemap_3x2.png",
+    "skies/sunset_bands_sea_red/sunset_bands_sea_red.tres",
+    "skies/sunset_bands_sea_red/sunset_bands_sea_red_preset.tscn",
+    "skies/sunset_bands_sea_red/sunset_bands_sea_red_animated.tres",
+    "skies/sunset_bands_sea_red/cube_px.png",
+    "skies/sunset_bands_sea_red/cube_nx.png",
+    "skies/sunset_bands_sea_red/cube_py.png",
+    "skies/sunset_bands_sea_red/cube_ny.png",
+    "skies/sunset_bands_sea_red/cube_pz.png",
+    "skies/sunset_bands_sea_red/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_deco_skyline__night",
+   "base": "dusk_deco_skyline",
+   "variant": "night",
+   "category": "dusk-dawn",
+   "subject": "cumulus|setting sun|deco skyline",
+   "levels": 7,
+   "light": {
+    "az": 40,
+    "el": 4,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_deco_skyline__night/equirect.png",
+    "skies/dusk_deco_skyline__night/cubemap_3x2.png",
+    "skies/dusk_deco_skyline__night/dusk_deco_skyline__night.tres",
+    "skies/dusk_deco_skyline__night/dusk_deco_skyline__night_preset.tscn",
+    "skies/dusk_deco_skyline__night/dusk_deco_skyline__night_animated.tres",
+    "skies/dusk_deco_skyline__night/cube_px.png",
+    "skies/dusk_deco_skyline__night/cube_nx.png",
+    "skies/dusk_deco_skyline__night/cube_py.png",
+    "skies/dusk_deco_skyline__night/cube_ny.png",
+    "skies/dusk_deco_skyline__night/cube_pz.png",
+    "skies/dusk_deco_skyline__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dawn_guyed_mast__night",
+   "base": "dawn_guyed_mast",
+   "variant": "night",
+   "category": "dusk-dawn",
+   "subject": "cirrus|pink dawn|guyed radio mast",
+   "levels": 6,
+   "light": {
+    "az": 175,
+    "el": 2,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dawn_guyed_mast__night/equirect.png",
+    "skies/dawn_guyed_mast__night/cubemap_3x2.png",
+    "skies/dawn_guyed_mast__night/dawn_guyed_mast__night.tres",
+    "skies/dawn_guyed_mast__night/dawn_guyed_mast__night_preset.tscn",
+    "skies/dawn_guyed_mast__night/dawn_guyed_mast__night_animated.tres",
+    "skies/dawn_guyed_mast__night/cube_px.png",
+    "skies/dawn_guyed_mast__night/cube_nx.png",
+    "skies/dawn_guyed_mast__night/cube_py.png",
+    "skies/dawn_guyed_mast__night/cube_ny.png",
+    "skies/dawn_guyed_mast__night/cube_pz.png",
+    "skies/dawn_guyed_mast__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_desert_buttes__cool",
+   "base": "dusk_desert_buttes",
+   "variant": "cool",
+   "category": "dusk-dawn",
+   "subject": "lenticular clouds|huge red sun|mesa buttes",
+   "levels": 7,
+   "light": {
+    "az": -110,
+    "el": 5,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_desert_buttes__cool/equirect.png",
+    "skies/dusk_desert_buttes__cool/cubemap_3x2.png",
+    "skies/dusk_desert_buttes__cool/dusk_desert_buttes__cool.tres",
+    "skies/dusk_desert_buttes__cool/dusk_desert_buttes__cool_preset.tscn",
+    "skies/dusk_desert_buttes__cool/dusk_desert_buttes__cool_animated.tres",
+    "skies/dusk_desert_buttes__cool/cube_px.png",
+    "skies/dusk_desert_buttes__cool/cube_nx.png",
+    "skies/dusk_desert_buttes__cool/cube_py.png",
+    "skies/dusk_desert_buttes__cool/cube_ny.png",
+    "skies/dusk_desert_buttes__cool/cube_pz.png",
+    "skies/dusk_desert_buttes__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dusk_ferris_fair__cool",
+   "base": "dusk_ferris_fair",
+   "variant": "cool",
+   "category": "dusk-dawn",
+   "subject": "cotton-candy cirrus|ferris wheel lit gondolas",
+   "levels": 6,
+   "light": {
+    "az": -100,
+    "el": 6,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/dusk_ferris_fair__cool/equirect.png",
+    "skies/dusk_ferris_fair__cool/cubemap_3x2.png",
+    "skies/dusk_ferris_fair__cool/dusk_ferris_fair__cool.tres",
+    "skies/dusk_ferris_fair__cool/dusk_ferris_fair__cool_preset.tscn",
+    "skies/dusk_ferris_fair__cool/dusk_ferris_fair__cool_animated.tres",
+    "skies/dusk_ferris_fair__cool/cube_px.png",
+    "skies/dusk_ferris_fair__cool/cube_nx.png",
+    "skies/dusk_ferris_fair__cool/cube_py.png",
+    "skies/dusk_ferris_fair__cool/cube_ny.png",
+    "skies/dusk_ferris_fair__cool/cube_pz.png",
+    "skies/dusk_ferris_fair__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_rain_curtains__night",
+   "base": "overcast_rain_curtains",
+   "variant": "night",
+   "category": "overcast",
+   "subject": "slate cloud ceiling|hanging rain curtains|wet hills",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_rain_curtains__night/equirect.png",
+    "skies/overcast_rain_curtains__night/cubemap_3x2.png",
+    "skies/overcast_rain_curtains__night/overcast_rain_curtains__night.tres",
+    "skies/overcast_rain_curtains__night/overcast_rain_curtains__night_preset.tscn",
+    "skies/overcast_rain_curtains__night/overcast_rain_curtains__night_animated.tres",
+    "skies/overcast_rain_curtains__night/cube_px.png",
+    "skies/overcast_rain_curtains__night/cube_nx.png",
+    "skies/overcast_rain_curtains__night/cube_py.png",
+    "skies/overcast_rain_curtains__night/cube_ny.png",
+    "skies/overcast_rain_curtains__night/cube_pz.png",
+    "skies/overcast_rain_curtains__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_winter_deadwood__cool",
+   "base": "overcast_winter_deadwood",
+   "variant": "cool",
+   "category": "overcast",
+   "subject": "milk-white sky|bare dead trees|faint sun",
+   "levels": 5,
+   "light": {
+    "az": -60,
+    "el": 22,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_winter_deadwood__cool/equirect.png",
+    "skies/overcast_winter_deadwood__cool/cubemap_3x2.png",
+    "skies/overcast_winter_deadwood__cool/overcast_winter_deadwood__cool.tres",
+    "skies/overcast_winter_deadwood__cool/overcast_winter_deadwood__cool_preset.tscn",
+    "skies/overcast_winter_deadwood__cool/overcast_winter_deadwood__cool_animated.tres",
+    "skies/overcast_winter_deadwood__cool/cube_px.png",
+    "skies/overcast_winter_deadwood__cool/cube_nx.png",
+    "skies/overcast_winter_deadwood__cool/cube_py.png",
+    "skies/overcast_winter_deadwood__cool/cube_ny.png",
+    "skies/overcast_winter_deadwood__cool/cube_pz.png",
+    "skies/overcast_winter_deadwood__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "overcast_suburb_poles__cool",
+   "base": "overcast_suburb_poles",
+   "variant": "cool",
+   "category": "overcast",
+   "subject": "beige haze sky|telegraph pole row|flat suburb",
+   "levels": 5,
+   "light": {
+    "az": -20,
+    "el": 50,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.01,
+   "files": [
+    "skies/overcast_suburb_poles__cool/equirect.png",
+    "skies/overcast_suburb_poles__cool/cubemap_3x2.png",
+    "skies/overcast_suburb_poles__cool/overcast_suburb_poles__cool.tres",
+    "skies/overcast_suburb_poles__cool/overcast_suburb_poles__cool_preset.tscn",
+    "skies/overcast_suburb_poles__cool/overcast_suburb_poles__cool_animated.tres",
+    "skies/overcast_suburb_poles__cool/cube_px.png",
+    "skies/overcast_suburb_poles__cool/cube_nx.png",
+    "skies/overcast_suburb_poles__cool/cube_py.png",
+    "skies/overcast_suburb_poles__cool/cube_ny.png",
+    "skies/overcast_suburb_poles__cool/cube_pz.png",
+    "skies/overcast_suburb_poles__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_tornado_plain__warm",
+   "base": "storm_tornado_plain",
+   "variant": "warm",
+   "category": "storm",
+   "subject": "wall cloud|funnel tornado|dust skirt",
+   "levels": 6,
+   "light": {
+    "az": -60,
+    "el": 45,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_tornado_plain__warm/equirect.png",
+    "skies/storm_tornado_plain__warm/cubemap_3x2.png",
+    "skies/storm_tornado_plain__warm/storm_tornado_plain__warm.tres",
+    "skies/storm_tornado_plain__warm/storm_tornado_plain__warm_preset.tscn",
+    "skies/storm_tornado_plain__warm/storm_tornado_plain__warm_animated.tres",
+    "skies/storm_tornado_plain__warm/cube_px.png",
+    "skies/storm_tornado_plain__warm/cube_nx.png",
+    "skies/storm_tornado_plain__warm/cube_py.png",
+    "skies/storm_tornado_plain__warm/cube_ny.png",
+    "skies/storm_tornado_plain__warm/cube_pz.png",
+    "skies/storm_tornado_plain__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_hurricane_eye__cool",
+   "base": "storm_hurricane_eye",
+   "variant": "cool",
+   "category": "storm",
+   "subject": "hurricane spiral overhead|eye at zenith|flooded sea",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 85,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_hurricane_eye__cool/equirect.png",
+    "skies/storm_hurricane_eye__cool/cubemap_3x2.png",
+    "skies/storm_hurricane_eye__cool/storm_hurricane_eye__cool.tres",
+    "skies/storm_hurricane_eye__cool/storm_hurricane_eye__cool_preset.tscn",
+    "skies/storm_hurricane_eye__cool/storm_hurricane_eye__cool_animated.tres",
+    "skies/storm_hurricane_eye__cool/cube_px.png",
+    "skies/storm_hurricane_eye__cool/cube_nx.png",
+    "skies/storm_hurricane_eye__cool/cube_py.png",
+    "skies/storm_hurricane_eye__cool/cube_ny.png",
+    "skies/storm_hurricane_eye__cool/cube_pz.png",
+    "skies/storm_hurricane_eye__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "storm_dry_dusk_mesa__cool",
+   "base": "storm_dry_dusk_mesa",
+   "variant": "cool",
+   "category": "storm",
+   "subject": "orange sunset under thunderheads|distant dry bolts|buttes",
+   "levels": 7,
+   "light": {
+    "az": -150,
+    "el": 5,
+    "energy": 1.3,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/storm_dry_dusk_mesa__cool/equirect.png",
+    "skies/storm_dry_dusk_mesa__cool/cubemap_3x2.png",
+    "skies/storm_dry_dusk_mesa__cool/storm_dry_dusk_mesa__cool.tres",
+    "skies/storm_dry_dusk_mesa__cool/storm_dry_dusk_mesa__cool_preset.tscn",
+    "skies/storm_dry_dusk_mesa__cool/storm_dry_dusk_mesa__cool_animated.tres",
+    "skies/storm_dry_dusk_mesa__cool/cube_px.png",
+    "skies/storm_dry_dusk_mesa__cool/cube_nx.png",
+    "skies/storm_dry_dusk_mesa__cool/cube_py.png",
+    "skies/storm_dry_dusk_mesa__cool/cube_ny.png",
+    "skies/storm_dry_dusk_mesa__cool/cube_pz.png",
+    "skies/storm_dry_dusk_mesa__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_graveyard_moon__cool",
+   "base": "fog_graveyard_moon",
+   "variant": "cool",
+   "category": "fog",
+   "subject": "green-grey mist|moon smeared behind fog|dead trees and chapel",
+   "levels": 6,
+   "light": {
+    "az": 50,
+    "el": 30,
+    "energy": 0.7,
+    "kind": "moon"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_graveyard_moon__cool/equirect.png",
+    "skies/fog_graveyard_moon__cool/cubemap_3x2.png",
+    "skies/fog_graveyard_moon__cool/fog_graveyard_moon__cool.tres",
+    "skies/fog_graveyard_moon__cool/fog_graveyard_moon__cool_preset.tscn",
+    "skies/fog_graveyard_moon__cool/fog_graveyard_moon__cool_animated.tres",
+    "skies/fog_graveyard_moon__cool/cube_px.png",
+    "skies/fog_graveyard_moon__cool/cube_nx.png",
+    "skies/fog_graveyard_moon__cool/cube_py.png",
+    "skies/fog_graveyard_moon__cool/cube_ny.png",
+    "skies/fog_graveyard_moon__cool/cube_pz.png",
+    "skies/fog_graveyard_moon__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "fog_alpine_layers__warm",
+   "base": "fog_alpine_layers",
+   "variant": "warm",
+   "category": "fog",
+   "subject": "cold blue fog layers|peaks above the inversion|tiny sun",
+   "levels": 7,
+   "light": {
+    "az": 100,
+    "el": 14,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.011,
+   "files": [
+    "skies/fog_alpine_layers__warm/equirect.png",
+    "skies/fog_alpine_layers__warm/cubemap_3x2.png",
+    "skies/fog_alpine_layers__warm/fog_alpine_layers__warm.tres",
+    "skies/fog_alpine_layers__warm/fog_alpine_layers__warm_preset.tscn",
+    "skies/fog_alpine_layers__warm/fog_alpine_layers__warm_animated.tres",
+    "skies/fog_alpine_layers__warm/cube_px.png",
+    "skies/fog_alpine_layers__warm/cube_nx.png",
+    "skies/fog_alpine_layers__warm/cube_py.png",
+    "skies/fog_alpine_layers__warm/cube_ny.png",
+    "skies/fog_alpine_layers__warm/cube_pz.png",
+    "skies/fog_alpine_layers__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_full_moon_clouds__warm",
+   "base": "night_full_moon_clouds",
+   "variant": "warm",
+   "category": "night",
+   "subject": "full cratered moon|moonlit cumulus|big halo",
+   "levels": 6,
+   "light": {
+    "az": -30,
+    "el": 38,
+    "energy": 0.9,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_full_moon_clouds__warm/equirect.png",
+    "skies/night_full_moon_clouds__warm/cubemap_3x2.png",
+    "skies/night_full_moon_clouds__warm/night_full_moon_clouds__warm.tres",
+    "skies/night_full_moon_clouds__warm/night_full_moon_clouds__warm_preset.tscn",
+    "skies/night_full_moon_clouds__warm/night_full_moon_clouds__warm_animated.tres",
+    "skies/night_full_moon_clouds__warm/cube_px.png",
+    "skies/night_full_moon_clouds__warm/cube_nx.png",
+    "skies/night_full_moon_clouds__warm/cube_py.png",
+    "skies/night_full_moon_clouds__warm/cube_ny.png",
+    "skies/night_full_moon_clouds__warm/cube_pz.png",
+    "skies/night_full_moon_clouds__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_desert_dunes__warm",
+   "base": "night_desert_dunes",
+   "variant": "warm",
+   "category": "night",
+   "subject": "razor starfield|moonless desert dunes|zodiacal glow",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_desert_dunes__warm/equirect.png",
+    "skies/night_desert_dunes__warm/cubemap_3x2.png",
+    "skies/night_desert_dunes__warm/night_desert_dunes__warm.tres",
+    "skies/night_desert_dunes__warm/night_desert_dunes__warm_preset.tscn",
+    "skies/night_desert_dunes__warm/night_desert_dunes__warm_animated.tres",
+    "skies/night_desert_dunes__warm/cube_px.png",
+    "skies/night_desert_dunes__warm/cube_nx.png",
+    "skies/night_desert_dunes__warm/cube_py.png",
+    "skies/night_desert_dunes__warm/cube_ny.png",
+    "skies/night_desert_dunes__warm/cube_pz.png",
+    "skies/night_desert_dunes__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "night_dish_array__cool",
+   "base": "night_dish_array",
+   "variant": "cool",
+   "category": "night",
+   "subject": "radio telescope dishes|dense stars with milky band",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.25,
+    "kind": "moon"
+   },
+   "fog_density": 0.0025,
+   "files": [
+    "skies/night_dish_array__cool/equirect.png",
+    "skies/night_dish_array__cool/cubemap_3x2.png",
+    "skies/night_dish_array__cool/night_dish_array__cool.tres",
+    "skies/night_dish_array__cool/night_dish_array__cool_preset.tscn",
+    "skies/night_dish_array__cool/night_dish_array__cool_animated.tres",
+    "skies/night_dish_array__cool/cube_px.png",
+    "skies/night_dish_array__cool/cube_nx.png",
+    "skies/night_dish_array__cool/cube_py.png",
+    "skies/night_dish_array__cool/cube_ny.png",
+    "skies/night_dish_array__cool/cube_pz.png",
+    "skies/night_dish_array__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_ringed_giant__warm",
+   "base": "alien_ringed_giant",
+   "variant": "warm",
+   "category": "alien",
+   "subject": "huge ringed gas giant|teal haze|bone-white plain",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 45,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_ringed_giant__warm/equirect.png",
+    "skies/alien_ringed_giant__warm/cubemap_3x2.png",
+    "skies/alien_ringed_giant__warm/alien_ringed_giant__warm.tres",
+    "skies/alien_ringed_giant__warm/alien_ringed_giant__warm_preset.tscn",
+    "skies/alien_ringed_giant__warm/alien_ringed_giant__warm_animated.tres",
+    "skies/alien_ringed_giant__warm/cube_px.png",
+    "skies/alien_ringed_giant__warm/cube_nx.png",
+    "skies/alien_ringed_giant__warm/cube_py.png",
+    "skies/alien_ringed_giant__warm/cube_ny.png",
+    "skies/alien_ringed_giant__warm/cube_pz.png",
+    "skies/alien_ringed_giant__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "alien_ash_moons__warm",
+   "base": "alien_ash_moons",
+   "variant": "warm",
+   "category": "alien",
+   "subject": "ash-grey sky|huge cracked moon|dead-white dust",
+   "levels": 6,
+   "light": {
+    "az": 40,
+    "el": 28,
+    "energy": 0.7,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/alien_ash_moons__warm/equirect.png",
+    "skies/alien_ash_moons__warm/cubemap_3x2.png",
+    "skies/alien_ash_moons__warm/alien_ash_moons__warm.tres",
+    "skies/alien_ash_moons__warm/alien_ash_moons__warm_preset.tscn",
+    "skies/alien_ash_moons__warm/alien_ash_moons__warm_animated.tres",
+    "skies/alien_ash_moons__warm/cube_px.png",
+    "skies/alien_ash_moons__warm/cube_nx.png",
+    "skies/alien_ash_moons__warm/cube_py.png",
+    "skies/alien_ash_moons__warm/cube_ny.png",
+    "skies/alien_ash_moons__warm/cube_pz.png",
+    "skies/alien_ash_moons__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_ember_clouds__cool",
+   "base": "hell_ember_clouds",
+   "variant": "cool",
+   "category": "hell",
+   "subject": "burning red cloud ceiling|ember specks|obsidian ground",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 30,
+    "energy": 1.0,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_ember_clouds__cool/equirect.png",
+    "skies/hell_ember_clouds__cool/cubemap_3x2.png",
+    "skies/hell_ember_clouds__cool/hell_ember_clouds__cool.tres",
+    "skies/hell_ember_clouds__cool/hell_ember_clouds__cool_preset.tscn",
+    "skies/hell_ember_clouds__cool/hell_ember_clouds__cool_animated.tres",
+    "skies/hell_ember_clouds__cool/cube_px.png",
+    "skies/hell_ember_clouds__cool/cube_nx.png",
+    "skies/hell_ember_clouds__cool/cube_py.png",
+    "skies/hell_ember_clouds__cool/cube_ny.png",
+    "skies/hell_ember_clouds__cool/cube_pz.png",
+    "skies/hell_ember_clouds__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "hell_crimson_eclipse__cool",
+   "base": "hell_crimson_eclipse",
+   "variant": "cool",
+   "category": "hell",
+   "subject": "crimson eclipse ring|blood-grey haze|dead forest",
+   "levels": 6,
+   "light": {
+    "az": -10,
+    "el": 42,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.012,
+   "files": [
+    "skies/hell_crimson_eclipse__cool/equirect.png",
+    "skies/hell_crimson_eclipse__cool/cubemap_3x2.png",
+    "skies/hell_crimson_eclipse__cool/hell_crimson_eclipse__cool.tres",
+    "skies/hell_crimson_eclipse__cool/hell_crimson_eclipse__cool_preset.tscn",
+    "skies/hell_crimson_eclipse__cool/hell_crimson_eclipse__cool_animated.tres",
+    "skies/hell_crimson_eclipse__cool/cube_px.png",
+    "skies/hell_crimson_eclipse__cool/cube_nx.png",
+    "skies/hell_crimson_eclipse__cool/cube_py.png",
+    "skies/hell_crimson_eclipse__cool/cube_ny.png",
+    "skies/hell_crimson_eclipse__cool/cube_pz.png",
+    "skies/hell_crimson_eclipse__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_lilac_dusk__warm",
+   "base": "liminal_lilac_dusk",
+   "variant": "warm",
+   "category": "liminal",
+   "subject": "lilac haze|faint pink sun|empty parking lot lights",
+   "levels": 8,
+   "light": {
+    "az": -140,
+    "el": 8,
+    "energy": 0.5,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_lilac_dusk__warm/equirect.png",
+    "skies/liminal_lilac_dusk__warm/cubemap_3x2.png",
+    "skies/liminal_lilac_dusk__warm/liminal_lilac_dusk__warm.tres",
+    "skies/liminal_lilac_dusk__warm/liminal_lilac_dusk__warm_preset.tscn",
+    "skies/liminal_lilac_dusk__warm/liminal_lilac_dusk__warm_animated.tres",
+    "skies/liminal_lilac_dusk__warm/cube_px.png",
+    "skies/liminal_lilac_dusk__warm/cube_nx.png",
+    "skies/liminal_lilac_dusk__warm/cube_py.png",
+    "skies/liminal_lilac_dusk__warm/cube_ny.png",
+    "skies/liminal_lilac_dusk__warm/cube_pz.png",
+    "skies/liminal_lilac_dusk__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "liminal_mall_stripes__rg",
+   "base": "liminal_mall_stripes",
+   "variant": "rg",
+   "category": "liminal",
+   "subject": "pastel stripe sky|stacked stripes fading|checker floor",
+   "levels": 8,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/liminal_mall_stripes__rg/equirect.png",
+    "skies/liminal_mall_stripes__rg/cubemap_3x2.png",
+    "skies/liminal_mall_stripes__rg/liminal_mall_stripes__rg.tres",
+    "skies/liminal_mall_stripes__rg/liminal_mall_stripes__rg_preset.tscn",
+    "skies/liminal_mall_stripes__rg/liminal_mall_stripes__rg_animated.tres",
+    "skies/liminal_mall_stripes__rg/cube_px.png",
+    "skies/liminal_mall_stripes__rg/cube_nx.png",
+    "skies/liminal_mall_stripes__rg/cube_py.png",
+    "skies/liminal_mall_stripes__rg/cube_ny.png",
+    "skies/liminal_mall_stripes__rg/cube_pz.png",
+    "skies/liminal_mall_stripes__rg/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_ring_overhead__warm",
+   "base": "aurora_ring_overhead",
+   "variant": "warm",
+   "category": "aurora",
+   "subject": "corona ring overhead|stars|flat tundra",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_ring_overhead__warm/equirect.png",
+    "skies/aurora_ring_overhead__warm/cubemap_3x2.png",
+    "skies/aurora_ring_overhead__warm/aurora_ring_overhead__warm.tres",
+    "skies/aurora_ring_overhead__warm/aurora_ring_overhead__warm_preset.tscn",
+    "skies/aurora_ring_overhead__warm/aurora_ring_overhead__warm_animated.tres",
+    "skies/aurora_ring_overhead__warm/cube_px.png",
+    "skies/aurora_ring_overhead__warm/cube_nx.png",
+    "skies/aurora_ring_overhead__warm/cube_py.png",
+    "skies/aurora_ring_overhead__warm/cube_ny.png",
+    "skies/aurora_ring_overhead__warm/cube_pz.png",
+    "skies/aurora_ring_overhead__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "aurora_daylight_ice__warm",
+   "base": "aurora_daylight_ice",
+   "variant": "warm",
+   "category": "aurora",
+   "subject": "faint pale aurora in dusk blue|glacier shelf|low sun",
+   "levels": 6,
+   "light": {
+    "az": -110,
+    "el": 1,
+    "energy": 0.8,
+    "kind": "sun"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/aurora_daylight_ice__warm/equirect.png",
+    "skies/aurora_daylight_ice__warm/cubemap_3x2.png",
+    "skies/aurora_daylight_ice__warm/aurora_daylight_ice__warm.tres",
+    "skies/aurora_daylight_ice__warm/aurora_daylight_ice__warm_preset.tscn",
+    "skies/aurora_daylight_ice__warm/aurora_daylight_ice__warm_animated.tres",
+    "skies/aurora_daylight_ice__warm/cube_px.png",
+    "skies/aurora_daylight_ice__warm/cube_nx.png",
+    "skies/aurora_daylight_ice__warm/cube_py.png",
+    "skies/aurora_daylight_ice__warm/cube_ny.png",
+    "skies/aurora_daylight_ice__warm/cube_pz.png",
+    "skies/aurora_daylight_ice__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "eclipse_partial_noon__warm",
+   "base": "eclipse_partial_noon",
+   "variant": "warm",
+   "category": "eclipse",
+   "subject": "bitten sun at noon|eerie yellow light|crescent shadows feel",
+   "levels": 6,
+   "light": {
+    "az": 10,
+    "el": 62,
+    "energy": 0.9,
+    "kind": "sun"
+   },
+   "fog_density": 0.003,
+   "files": [
+    "skies/eclipse_partial_noon__warm/equirect.png",
+    "skies/eclipse_partial_noon__warm/cubemap_3x2.png",
+    "skies/eclipse_partial_noon__warm/eclipse_partial_noon__warm.tres",
+    "skies/eclipse_partial_noon__warm/eclipse_partial_noon__warm_preset.tscn",
+    "skies/eclipse_partial_noon__warm/eclipse_partial_noon__warm_animated.tres",
+    "skies/eclipse_partial_noon__warm/cube_px.png",
+    "skies/eclipse_partial_noon__warm/cube_nx.png",
+    "skies/eclipse_partial_noon__warm/cube_py.png",
+    "skies/eclipse_partial_noon__warm/cube_ny.png",
+    "skies/eclipse_partial_noon__warm/cube_pz.png",
+    "skies/eclipse_partial_noon__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_harbour_bridge__warm",
+   "base": "city_harbour_bridge",
+   "variant": "warm",
+   "category": "city",
+   "subject": "night bridge lights|city glow dome|water reflections",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_harbour_bridge__warm/equirect.png",
+    "skies/city_harbour_bridge__warm/cubemap_3x2.png",
+    "skies/city_harbour_bridge__warm/city_harbour_bridge__warm.tres",
+    "skies/city_harbour_bridge__warm/city_harbour_bridge__warm_preset.tscn",
+    "skies/city_harbour_bridge__warm/city_harbour_bridge__warm_animated.tres",
+    "skies/city_harbour_bridge__warm/cube_px.png",
+    "skies/city_harbour_bridge__warm/cube_nx.png",
+    "skies/city_harbour_bridge__warm/cube_py.png",
+    "skies/city_harbour_bridge__warm/cube_ny.png",
+    "skies/city_harbour_bridge__warm/cube_pz.png",
+    "skies/city_harbour_bridge__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "city_cooling_towers_steam__cool",
+   "base": "city_cooling_towers_steam",
+   "variant": "cool",
+   "category": "city",
+   "subject": "rust power-station glow|steam plumes|pylon line",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.008,
+   "files": [
+    "skies/city_cooling_towers_steam__cool/equirect.png",
+    "skies/city_cooling_towers_steam__cool/cubemap_3x2.png",
+    "skies/city_cooling_towers_steam__cool/city_cooling_towers_steam__cool.tres",
+    "skies/city_cooling_towers_steam__cool/city_cooling_towers_steam__cool_preset.tscn",
+    "skies/city_cooling_towers_steam__cool/city_cooling_towers_steam__cool_animated.tres",
+    "skies/city_cooling_towers_steam__cool/cube_px.png",
+    "skies/city_cooling_towers_steam__cool/cube_nx.png",
+    "skies/city_cooling_towers_steam__cool/cube_py.png",
+    "skies/city_cooling_towers_steam__cool/cube_ny.png",
+    "skies/city_cooling_towers_steam__cool/cube_pz.png",
+    "skies/city_cooling_towers_steam__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "under_wreck_murk__cool",
+   "base": "under_wreck_murk",
+   "variant": "cool",
+   "category": "underwater",
+   "subject": "brown murky silt|sunken ship hull|dim lantern glow",
+   "levels": 5,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.04,
+   "files": [
+    "skies/under_wreck_murk__cool/equirect.png",
+    "skies/under_wreck_murk__cool/cubemap_3x2.png",
+    "skies/under_wreck_murk__cool/under_wreck_murk__cool.tres",
+    "skies/under_wreck_murk__cool/under_wreck_murk__cool_preset.tscn",
+    "skies/under_wreck_murk__cool/under_wreck_murk__cool_animated.tres",
+    "skies/under_wreck_murk__cool/cube_px.png",
+    "skies/under_wreck_murk__cool/cube_nx.png",
+    "skies/under_wreck_murk__cool/cube_py.png",
+    "skies/under_wreck_murk__cool/cube_ny.png",
+    "skies/under_wreck_murk__cool/cube_pz.png",
+    "skies/under_wreck_murk__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dream_eye_clouds__cool",
+   "base": "dream_eye_clouds",
+   "variant": "cool",
+   "category": "dream",
+   "subject": "pink cumulus corridor|giant star|checkered ground",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/dream_eye_clouds__cool/equirect.png",
+    "skies/dream_eye_clouds__cool/cubemap_3x2.png",
+    "skies/dream_eye_clouds__cool/dream_eye_clouds__cool.tres",
+    "skies/dream_eye_clouds__cool/dream_eye_clouds__cool_preset.tscn",
+    "skies/dream_eye_clouds__cool/dream_eye_clouds__cool_animated.tres",
+    "skies/dream_eye_clouds__cool/cube_px.png",
+    "skies/dream_eye_clouds__cool/cube_nx.png",
+    "skies/dream_eye_clouds__cool/cube_py.png",
+    "skies/dream_eye_clouds__cool/cube_ny.png",
+    "skies/dream_eye_clouds__cool/cube_pz.png",
+    "skies/dream_eye_clouds__cool/cube_nz.png"
+   ]
+  },
+  {
+   "id": "void_violet_ripples__warm",
+   "base": "void_violet_ripples",
+   "variant": "warm",
+   "category": "dream",
+   "subject": "violet concentric ripples|no stars|glass floor",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.002,
+   "files": [
+    "skies/void_violet_ripples__warm/equirect.png",
+    "skies/void_violet_ripples__warm/cubemap_3x2.png",
+    "skies/void_violet_ripples__warm/void_violet_ripples__warm.tres",
+    "skies/void_violet_ripples__warm/void_violet_ripples__warm_preset.tscn",
+    "skies/void_violet_ripples__warm/void_violet_ripples__warm_animated.tres",
+    "skies/void_violet_ripples__warm/cube_px.png",
+    "skies/void_violet_ripples__warm/cube_nx.png",
+    "skies/void_violet_ripples__warm/cube_py.png",
+    "skies/void_violet_ripples__warm/cube_ny.png",
+    "skies/void_violet_ripples__warm/cube_pz.png",
+    "skies/void_violet_ripples__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_afternoon_rows__warm",
+   "base": "day_afternoon_rows",
+   "variant": "warm",
+   "category": "day",
+   "subject": "rows of small clouds|bright sun|sea horizon",
+   "levels": 7,
+   "light": {
+    "az": 0,
+    "el": 45,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_afternoon_rows__warm/equirect.png",
+    "skies/day_afternoon_rows__warm/cubemap_3x2.png",
+    "skies/day_afternoon_rows__warm/day_afternoon_rows__warm.tres",
+    "skies/day_afternoon_rows__warm/day_afternoon_rows__warm_preset.tscn",
+    "skies/day_afternoon_rows__warm/day_afternoon_rows__warm_animated.tres",
+    "skies/day_afternoon_rows__warm/cube_px.png",
+    "skies/day_afternoon_rows__warm/cube_nx.png",
+    "skies/day_afternoon_rows__warm/cube_py.png",
+    "skies/day_afternoon_rows__warm/cube_ny.png",
+    "skies/day_afternoon_rows__warm/cube_pz.png",
+    "skies/day_afternoon_rows__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "day_windy_streaks__warm",
+   "base": "day_windy_streaks",
+   "variant": "warm",
+   "category": "day",
+   "subject": "wind-combed streak clouds|crisp horizon|wheat field",
+   "levels": 7,
+   "light": {
+    "az": -90,
+    "el": 40,
+    "energy": 1.4,
+    "kind": "sun"
+   },
+   "fog_density": 0.0015,
+   "files": [
+    "skies/day_windy_streaks__warm/equirect.png",
+    "skies/day_windy_streaks__warm/cubemap_3x2.png",
+    "skies/day_windy_streaks__warm/day_windy_streaks__warm.tres",
+    "skies/day_windy_streaks__warm/day_windy_streaks__warm_preset.tscn",
+    "skies/day_windy_streaks__warm/day_windy_streaks__warm_animated.tres",
+    "skies/day_windy_streaks__warm/cube_px.png",
+    "skies/day_windy_streaks__warm/cube_nx.png",
+    "skies/day_windy_streaks__warm/cube_py.png",
+    "skies/day_windy_streaks__warm/cube_ny.png",
+    "skies/day_windy_streaks__warm/cube_pz.png",
+    "skies/day_windy_streaks__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_radio_masts_red__night",
+   "base": "sil_radio_masts_red",
+   "variant": "night",
+   "category": "horizon",
+   "subject": "twilight green-to-black|radio masts with red lights|guy wires",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_radio_masts_red__night/equirect.png",
+    "skies/sil_radio_masts_red__night/cubemap_3x2.png",
+    "skies/sil_radio_masts_red__night/sil_radio_masts_red__night.tres",
+    "skies/sil_radio_masts_red__night/sil_radio_masts_red__night_preset.tscn",
+    "skies/sil_radio_masts_red__night/sil_radio_masts_red__night_animated.tres",
+    "skies/sil_radio_masts_red__night/cube_px.png",
+    "skies/sil_radio_masts_red__night/cube_nx.png",
+    "skies/sil_radio_masts_red__night/cube_py.png",
+    "skies/sil_radio_masts_red__night/cube_ny.png",
+    "skies/sil_radio_masts_red__night/cube_pz.png",
+    "skies/sil_radio_masts_red__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_cranes_port_night__warm",
+   "base": "sil_cranes_port_night",
+   "variant": "warm",
+   "category": "horizon",
+   "subject": "port cranes|sodium floodlight blobs|container stacks",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_cranes_port_night__warm/equirect.png",
+    "skies/sil_cranes_port_night__warm/cubemap_3x2.png",
+    "skies/sil_cranes_port_night__warm/sil_cranes_port_night__warm.tres",
+    "skies/sil_cranes_port_night__warm/sil_cranes_port_night__warm_preset.tscn",
+    "skies/sil_cranes_port_night__warm/sil_cranes_port_night__warm_animated.tres",
+    "skies/sil_cranes_port_night__warm/cube_px.png",
+    "skies/sil_cranes_port_night__warm/cube_nx.png",
+    "skies/sil_cranes_port_night__warm/cube_py.png",
+    "skies/sil_cranes_port_night__warm/cube_ny.png",
+    "skies/sil_cranes_port_night__warm/cube_pz.png",
+    "skies/sil_cranes_port_night__warm/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_church_hill_storm__night",
+   "base": "sil_church_hill_storm",
+   "variant": "night",
+   "category": "horizon",
+   "subject": "bruised purple sky|church on a hill|crows",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_church_hill_storm__night/equirect.png",
+    "skies/sil_church_hill_storm__night/cubemap_3x2.png",
+    "skies/sil_church_hill_storm__night/sil_church_hill_storm__night.tres",
+    "skies/sil_church_hill_storm__night/sil_church_hill_storm__night_preset.tscn",
+    "skies/sil_church_hill_storm__night/sil_church_hill_storm__night_animated.tres",
+    "skies/sil_church_hill_storm__night/cube_px.png",
+    "skies/sil_church_hill_storm__night/cube_nx.png",
+    "skies/sil_church_hill_storm__night/cube_py.png",
+    "skies/sil_church_hill_storm__night/cube_ny.png",
+    "skies/sil_church_hill_storm__night/cube_pz.png",
+    "skies/sil_church_hill_storm__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_needle_tower_city__night",
+   "base": "sil_needle_tower_city",
+   "variant": "night",
+   "category": "horizon",
+   "subject": "observation needle tower|deep blue hour|skyline lights",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_needle_tower_city__night/equirect.png",
+    "skies/sil_needle_tower_city__night/cubemap_3x2.png",
+    "skies/sil_needle_tower_city__night/sil_needle_tower_city__night.tres",
+    "skies/sil_needle_tower_city__night/sil_needle_tower_city__night_preset.tscn",
+    "skies/sil_needle_tower_city__night/sil_needle_tower_city__night_animated.tres",
+    "skies/sil_needle_tower_city__night/cube_px.png",
+    "skies/sil_needle_tower_city__night/cube_nx.png",
+    "skies/sil_needle_tower_city__night/cube_py.png",
+    "skies/sil_needle_tower_city__night/cube_ny.png",
+    "skies/sil_needle_tower_city__night/cube_pz.png",
+    "skies/sil_needle_tower_city__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_castle_cliff_gold__night",
+   "base": "sil_castle_cliff_gold",
+   "variant": "night",
+   "category": "horizon",
+   "subject": "late gold light|castle on a crag|clouds lit underneath",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 4,
+    "energy": 1.1,
+    "kind": "sun"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_castle_cliff_gold__night/equirect.png",
+    "skies/sil_castle_cliff_gold__night/cubemap_3x2.png",
+    "skies/sil_castle_cliff_gold__night/sil_castle_cliff_gold__night.tres",
+    "skies/sil_castle_cliff_gold__night/sil_castle_cliff_gold__night_preset.tscn",
+    "skies/sil_castle_cliff_gold__night/sil_castle_cliff_gold__night_animated.tres",
+    "skies/sil_castle_cliff_gold__night/cube_px.png",
+    "skies/sil_castle_cliff_gold__night/cube_nx.png",
+    "skies/sil_castle_cliff_gold__night/cube_py.png",
+    "skies/sil_castle_cliff_gold__night/cube_ny.png",
+    "skies/sil_castle_cliff_gold__night/cube_pz.png",
+    "skies/sil_castle_cliff_gold__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "sil_ship_graveyard__night",
+   "base": "sil_ship_graveyard",
+   "variant": "night",
+   "category": "horizon",
+   "subject": "bruise-green dusk|rusted hulls aground|salt flat",
+   "levels": 6,
+   "light": {
+    "az": 0,
+    "el": 60,
+    "energy": 0.3,
+    "kind": "moon"
+   },
+   "fog_density": 0.004,
+   "files": [
+    "skies/sil_ship_graveyard__night/equirect.png",
+    "skies/sil_ship_graveyard__night/cubemap_3x2.png",
+    "skies/sil_ship_graveyard__night/sil_ship_graveyard__night.tres",
+    "skies/sil_ship_graveyard__night/sil_ship_graveyard__night_preset.tscn",
+    "skies/sil_ship_graveyard__night/sil_ship_graveyard__night_animated.tres",
+    "skies/sil_ship_graveyard__night/cube_px.png",
+    "skies/sil_ship_graveyard__night/cube_nx.png",
+    "skies/sil_ship_graveyard__night/cube_py.png",
+    "skies/sil_ship_graveyard__night/cube_ny.png",
+    "skies/sil_ship_graveyard__night/cube_pz.png",
+    "skies/sil_ship_graveyard__night/cube_nz.png"
+   ]
+  },
+  {
+   "id": "dust_storm_wall__night",
+   "base": "dust_storm_wall",
+   "variant": "night",
+   "category": "storm",
+   "subject": "ochre dust wall|dim orange sun|flat desert",
+   "levels": 6,
+   "light": {
+    "az": 100,
+    "el": 40,
+    "energy": 0.6,
+    "kind": "sun"
+   },
+   "fog_density": 0.009,
+   "files": [
+    "skies/dust_storm_wall__night/equirect.png",
+    "skies/dust_storm_wall__night/cubemap_3x2.png",
+    "skies/dust_storm_wall__night/dust_storm_wall__night.tres",
+    "skies/dust_storm_wall__night/dust_storm_wall__night_preset.tscn",
+    "skies/dust_storm_wall__night/dust_storm_wall__night_animated.tres",
+    "skies/dust_storm_wall__night/cube_px.png",
+    "skies/dust_storm_wall__night/cube_nx.png",
+    "skies/dust_storm_wall__night/cube_py.png",
+    "skies/dust_storm_wall__night/cube_ny.png",
+    "skies/dust_storm_wall__night/cube_pz.png",
+    "skies/dust_storm_wall__night/cube_nz.png"
+   ]
+  }
+ ]
+}

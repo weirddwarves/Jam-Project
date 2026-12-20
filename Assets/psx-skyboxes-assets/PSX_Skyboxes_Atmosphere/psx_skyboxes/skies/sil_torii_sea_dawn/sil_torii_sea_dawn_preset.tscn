@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/sil_torii_sea_dawn/sil_torii_sea_dawn.tres" id="1"]
+
+[node name="Atmosphere_sil_torii_sea_dawn" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.93969, 0.01790, -0.34155, 0.00000, 0.99863, 0.05234, 0.34202, 0.04918, -0.93840, 0, 0, 0)
+light_color = Color(1.000, 0.847, 0.722, 1)
+light_energy = 1.00
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

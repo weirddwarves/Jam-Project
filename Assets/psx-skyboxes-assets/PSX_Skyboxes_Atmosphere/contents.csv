@@ -1,0 +1,191 @@
+id,category,kind,subject,light_kind,fog_density
+dusk_deco_skyline,dusk-dawn,strict-unique,cumulus|setting sun|deco skyline,sun,0.004
+dusk_pine_venus,dusk-dawn,strict-unique,thin streaks|evening star|pine treeline,sun,0.004
+dawn_mist_ridges,dusk-dawn,strict-unique,layered ridges|rising sun|valley mist,sun,0.004
+dusk_pylon_march,dusk-dawn,strict-unique,stratus bands|pylon row on wires,sun,0.004
+dawn_guyed_mast,dusk-dawn,strict-unique,cirrus|pink dawn|guyed radio mast,sun,0.004
+sunset_lighthouse_sea,dusk-dawn,strict-unique,sun glitter sea|lighthouse and beam,sun,0.004
+dusk_godrays_hills,dusk-dawn,strict-unique,crepuscular rays|hidden sun behind bank|hills,sun,0.004
+dawn_mackerel_sea,dusk-dawn,strict-unique,rows of altocumulus|flat pink sea,sun,0.004
+dusk_desert_buttes,dusk-dawn,strict-unique,lenticular clouds|huge red sun|mesa buttes,sun,0.004
+dusk_refinery_smog,dusk-dawn,strict-unique,smog layers|orange sun disc|smokestack plumes,sun,0.004
+bluehour_city_crescent,dusk-dawn,strict-unique,blue hour|thin crescent moon|lit window skyline,moon,0.004
+dawn_turbine_fields,dusk-dawn,strict-unique,low stratus|pale sunrise|wind turbines,sun,0.004
+dusk_ferris_fair,dusk-dawn,strict-unique,cotton-candy cirrus|ferris wheel lit gondolas,sun,0.004
+sunset_palm_cumulus,dusk-dawn,strict-unique,towering cumulus|tropical sea|palm silhouettes,sun,0.004
+dusk_suspension_bridge,dusk-dawn,strict-unique,violet high cloud|long bridge on water,sun,0.004
+overcast_flat_stratus,overcast,strict-unique,seamless stratus sheet|far treeline,sun,0.01
+overcast_rain_curtains,overcast,strict-unique,slate cloud ceiling|hanging rain curtains|wet hills,sun,0.01
+overcast_sunbeam_break,overcast,strict-unique,break in the cloud|pale blue window|snow peaks,sun,0.01
+overcast_mammatus_aftermath,overcast,strict-unique,mammatus pouches|yellow storm light|cornfield flatland,sun,0.01
+overcast_ashfall_volcano,overcast,strict-unique,ash cloud plume|glowing crater|volcano,moon,0.01
+overcast_winter_deadwood,overcast,strict-unique,milk-white sky|bare dead trees|faint sun,sun,0.01
+overcast_cooling_towers,overcast,strict-unique,yellow-grey ceiling|cooling towers and steam,sun,0.01
+overcast_harbour_cranes,overcast,strict-unique,cold blue-grey sky|container cranes|tanker on the sea,sun,0.01
+overcast_gothic_gloom,overcast,strict-unique,bruised cloud mass|gothic church and graves|low dim sun,moon,0.01
+overcast_suburb_poles,overcast,strict-unique,beige haze sky|telegraph pole row|flat suburb,sun,0.01
+overcast_whiteout_gasholder,overcast,strict-unique,overexposed milk sky|gasholder and chimney,sun,0.01
+storm_sea_forkbolt,storm,strict-unique,anvil wall|forked bolt|open sea,sun,0.009
+storm_supercell_anvil,storm,strict-unique,green supercell anvil|wall cloud and mammatus|wheat plain,sun,0.009
+storm_tornado_plain,storm,strict-unique,wall cloud|funnel tornado|dust skirt,sun,0.009
+storm_night_sheet_city,storm,strict-unique,sheet lightning inside cloud|lit city skyline at night,sun,0.009
+storm_pine_triple_bolt,storm,strict-unique,purple thunderhead|triple bolts|pine treeline,sun,0.009
+storm_haboob_wall,storm,strict-unique,advancing dust wall|brown sky|mesa,sun,0.009
+storm_hurricane_eye,storm,strict-unique,hurricane spiral overhead|eye at zenith|flooded sea,sun,0.009
+storm_rain_hills_far_bolt,storm,strict-unique,rain shafts under dark base|single far bolt|green hills,sun,0.009
+storm_pylon_strike,storm,strict-unique,teal storm ceiling|bolt hitting pylon line|wires,sun,0.009
+storm_lighthouse_night,storm,strict-unique,night squall|lighthouse beam through rain|black rolling swell,sun,0.009
+storm_dry_dusk_mesa,storm,strict-unique,orange sunset under thunderheads|distant dry bolts|buttes,sun,0.009
+storm_mast_strike,storm,strict-unique,charcoal sky|bolt on a radio mast|red beacons,sun,0.009
+fog_pine_valley,fog,strict-unique,white fog bank|five receding pine layers,sun,0.011
+fog_harbour_morning,fog,strict-unique,pale sea fog|sailing ship ghost|buoy-flat water,sun,0.011
+fog_graveyard_moon,fog,strict-unique,green-grey mist|moon smeared behind fog|dead trees and chapel,moon,0.011
+fog_gaslamp_smog,fog,strict-unique,brown pea-soup smog|haloed gas lamps|ruined skyline,moon,0.011
+fog_refinery_flare,fog,strict-unique,grey-orange smog|gas flare stack|flame haze,sun,0.011
+fog_swamp_fireflies,fog,strict-unique,low green mist|cypress knees line|fireflies,sun,0.011
+fog_alpine_layers,fog,strict-unique,cold blue fog layers|peaks above the inversion|tiny sun,sun,0.011
+fog_sodium_motorway,fog,strict-unique,orange sodium night fog|streetlight row|empty flyover,sun,0.011
+fog_whiteout_sun,fog,strict-unique,total white-out|pale sun disc|ghost tree smudge,sun,0.011
+night_milkyway_pines,night,strict-unique,milky way band|pine treeline|shooting-star free,moon,0.0025
+night_full_moon_clouds,night,strict-unique,full cratered moon|moonlit cumulus|big halo,moon,0.0025
+night_crescent_sea,night,strict-unique,fat crescent moon|glitter path|sparse stars,moon,0.0025
+night_meteor_shower,night,strict-unique,meteor shower streaks|dense starfield|jagged mountains,moon,0.0025
+night_observatory,night,strict-unique,star trails of detail|observatory dome slit|milky arch,moon,0.0025
+night_desert_dunes,night,strict-unique,razor starfield|moonless desert dunes|zodiacal glow,moon,0.0025
+night_lighthouse_cliff,night,strict-unique,starry sky|lighthouse sweeping beam|black sea,moon,0.0025
+night_harvest_moon,night,strict-unique,huge orange moon low|wheat haze|grain silos,moon,0.0025
+night_comet_peaks,night,strict-unique,long ion-tail comet|snow peaks lit by starlight,moon,0.0025
+night_dish_array,night,strict-unique,radio telescope dishes|dense stars with milky band,moon,0.0025
+night_castle_bats,night,strict-unique,moon behind castle|bat flock|crag,moon,0.0025
+night_cloud_rift_stars,night,strict-unique,thick cloud ceiling|rift showing stars|rim-lit edges,moon,0.0025
+night_snowfield_pines_blue,night,strict-unique,blue moonlit sky|snow-laden spruce|bright snowfield,moon,0.0025
+alien_ringed_giant,alien,strict-unique,huge ringed gas giant|teal haze|bone-white plain,sun,0.004
+alien_twin_suns,alien,strict-unique,two suns|orange-violet sky|spire forest,sun,0.004
+alien_green_nebula_sky,alien,strict-unique,green nebula filling sky|three tiny moons|bioluminescent hills,moon,0.004
+alien_floating_rocks,alien,strict-unique,floating islands|pink gas sky|waterfall tails,sun,0.004
+alien_ash_moons,alien,strict-unique,ash-grey sky|huge cracked moon|dead-white dust,sun,0.004
+alien_crystal_dawn,alien,strict-unique,prism sky bands|crystal shards on horizon|pale dual sunrise,sun,0.004
+alien_eye_planet,alien,strict-unique,giant eyeball-banded planet|red dwarf horizon|salt flats,sun,0.004
+alien_tentacle_horizon,alien,strict-unique,purple fog sea|tall tendrils|sickly green moon,moon,0.004
+hell_ember_clouds,hell,strict-unique,burning red cloud ceiling|ember specks|obsidian ground,sun,0.012
+hell_black_sun,hell,strict-unique,black sun with red corona|blood sky|bone spires,sun,0.012
+hell_lava_sea,hell,strict-unique,lava ocean glitter|ash-smoke ceiling|rock stacks,moon,0.012
+hell_gate_tower,hell,strict-unique,burnt orange horizon|towering gate silhouette|rain of sparks,sun,0.012
+hell_crimson_eclipse,hell,strict-unique,crimson eclipse ring|blood-grey haze|dead forest,sun,0.012
+hell_smoke_pillars,hell,strict-unique,columns of black smoke|orange underlight|scorched plain,sun,0.012
+liminal_pool_peach,liminal,strict-unique,flat peach sky|chipped cloud cartoons|blank tile horizon,moon,0.003
+liminal_mint_void,liminal,strict-unique,endless mint gradient|single pale cloud strip|empty grid floor,moon,0.003
+liminal_lilac_dusk,liminal,strict-unique,lilac haze|faint pink sun|empty parking lot lights,sun,0.003
+liminal_pool_rooms_blue,liminal,strict-unique,flat sky blue|tiled pool skyline|bright overexposed noon,moon,0.003
+liminal_green_overpass,liminal,strict-unique,dull grey-green sky|empty overpass line|no sun,moon,0.003
+liminal_afternoon_yellow,liminal,strict-unique,yellow afternoon wash|identical suburban rooftops|stillness,sun,0.003
+liminal_mall_stripes,liminal,strict-unique,pastel stripe sky|stacked stripes fading|checker floor,moon,0.003
+liminal_cloud_wallpaper,liminal,strict-unique,wallpaper clouds on flat blue|repeating cartoon puffs|plain horizon,moon,0.003
+aurora_green_lake,aurora,strict-unique,green curtains|mirror lake|spruce line,moon,0.002
+aurora_violet_ridge,aurora,strict-unique,violet-pink curtains|snow ridge|bright stars,moon,0.002
+aurora_ring_overhead,aurora,strict-unique,corona ring overhead|stars|flat tundra,moon,0.002
+aurora_cabin_smoke,aurora,strict-unique,green sheet aurora|cabin with chimney glow|wire pole row,moon,0.002
+aurora_red_arc,aurora,strict-unique,rare red aurora arc|violet base|cold sea,moon,0.002
+aurora_fjord_green,aurora,strict-unique,aurora over fjord|steep cliffs|reflection streaks,moon,0.002
+aurora_daylight_ice,aurora,strict-unique,faint pale aurora in dusk blue|glacier shelf|low sun,sun,0.002
+eclipse_total_corona,eclipse,strict-unique,total solar eclipse|white corona streamers|twilight horizon ring,sun,0.003
+eclipse_diamond_ring,eclipse,strict-unique,diamond ring flash|pale dim noon|crowd-free beach,moon,0.003
+eclipse_lunar_blood,eclipse,strict-unique,blood-red lunar eclipse|stars returning|silhouette pines,moon,0.003
+eclipse_partial_noon,eclipse,strict-unique,bitten sun at noon|eerie yellow light|crescent shadows feel,sun,0.003
+eclipse_dual_alien,eclipse,strict-unique,moon crossing a ringed planet|violet dusk|dim twin glow,sun,0.003
+city_neon_rain_glow,city,strict-unique,magenta-cyan light dome|rain streaks|dense towers,moon,0.008
+city_sodium_dome,city,strict-unique,orange light-pollution dome|few stars|suburban rows,moon,0.008
+city_harbour_bridge,city,strict-unique,night bridge lights|city glow dome|water reflections,moon,0.008
+city_airport_haze,city,strict-unique,white-green runway haze|aircraft lights|tower mast,moon,0.008
+city_rooftop_water_towers,city,strict-unique,smoggy dusk-brown dome|rooftop water tanks|steam vents,moon,0.008
+city_stadium_floodlights,city,strict-unique,floodlight cone glow|night haze|empty terraces,moon,0.008
+city_cooling_towers_steam,city,strict-unique,rust power-station glow|steam plumes|pylon line,moon,0.008
+under_kelp_shafts,underwater,strict-unique,green water|light shafts from surface|kelp silhouettes,moon,0.04
+under_deep_trench,underwater,strict-unique,near-black blue abyss|marine snow|distant glow lure,moon,0.04
+under_reef_noon,underwater,strict-unique,bright turquoise water|surface ripples overhead|coral stacks,moon,0.04
+under_wreck_murk,underwater,strict-unique,brown murky silt|sunken ship hull|dim lantern glow,moon,0.04
+under_ice_cavern,underwater,strict-unique,blue-white ice ceiling|diver bubbles|cold dark below,moon,0.04
+dream_gradient_stairs,dream,strict-unique,pink-to-blue gradient bands|floating pale cubes|empty grid,moon,0.002
+dream_moon_ocean_void,dream,strict-unique,giant moon over starless void|mirror sea|no horizon line,moon,0.002
+dream_eye_clouds,dream,strict-unique,pink cumulus corridor|giant star|checkered ground,moon,0.002
+dream_stairs_clouds_up,dream,strict-unique,cloud floor below|stair-stepped clouds|bright gold zenith,moon,0.002
+dream_inverted_horizon,dream,strict-unique,horizon mirrored overhead|two moons|pale sand,moon,0.002
+void_single_star,dream,strict-unique,pure black void|one bright star|faint grid floor,moon,0.002
+void_violet_ripples,dream,strict-unique,violet concentric ripples|no stars|glass floor,moon,0.002
+dream_candy_sunrise,dream,strict-unique,banded candy sunrise|round sun|bubble clouds,sun,0.002
+day_cumulus_blue,day,strict-unique,classic blue sky|painted cumulus|green hills,sun,0.0015
+day_cirrus_high,day,strict-unique,wispy high cirrus|deep blue zenith|dry plain,sun,0.0015
+day_afternoon_rows,day,strict-unique,rows of small clouds|bright sun|sea horizon,sun,0.0015
+day_desert_noon,day,strict-unique,cloudless bleached sky|white sun|dune ridges,sun,0.0015
+day_alpine_meadow,day,strict-unique,high-contrast peaks|crisp blue|pine fringe,sun,0.0015
+day_tropical_island,day,strict-unique,turquoise gradient|palm fringe|trade-wind puffs,sun,0.0015
+day_windy_streaks,day,strict-unique,wind-combed streak clouds|crisp horizon|wheat field,sun,0.0015
+day_cloud_sea_summit,day,strict-unique,solid cloud sea below peaks|blinding sun|clear above,sun,0.0015
+day_hot_haze_pylons,day,strict-unique,hot white haze|pylon line|shimmer,sun,0.0015
+sil_pylon_march_dusk,horizon,strict-unique,orange dusk|marching pylon line|wire sag,sun,0.004
+sil_radio_masts_red,horizon,strict-unique,twilight green-to-black|radio masts with red lights|guy wires,moon,0.004
+sil_lighthouse_dawn,horizon,strict-unique,pink dawn|lighthouse on a skerry|calm sea,sun,0.004
+sil_wind_turbines_fog,horizon,strict-unique,misty dawn|wind turbine ranks|blades turning stills,sun,0.004
+sil_oilrig_sunset,horizon,strict-unique,red sea sunset|oil rig with flare|tanker,sun,0.004
+sil_cranes_port_night,horizon,strict-unique,port cranes|sodium floodlight blobs|container stacks,moon,0.004
+sil_smokestacks_dusk,horizon,strict-unique,sepia dusk|tall smokestacks|ribbon of smoke,sun,0.004
+sil_water_tower_sunset,horizon,strict-unique,wide gold sunset|water tower|grain elevators,sun,0.004
+sil_cooling_towers_sunrise,horizon,strict-unique,pale sunrise|twin cooling towers|steam columns,sun,0.004
+sil_church_hill_storm,horizon,strict-unique,bruised purple sky|church on a hill|crows,moon,0.004
+sil_pagoda_mist,horizon,strict-unique,celadon mist|layered peaks|pagoda roofs,moon,0.004
+sil_torii_sea_dawn,horizon,strict-unique,peach dawn|torii gate in water|sea glitter,sun,0.004
+sil_ferris_dusk,horizon,strict-unique,carnival dusk|ferris wheel lights|empty fairground,moon,0.004
+sil_needle_tower_city,horizon,strict-unique,observation needle tower|deep blue hour|skyline lights,moon,0.004
+sil_suspension_bridge_fog,horizon,strict-unique,rose fog morning|bridge deck and towers|red towers,moon,0.004
+sil_stonehenge_sunrise,horizon,strict-unique,gold sunrise haze|standing stones|dew grass,sun,0.004
+sil_ruins_overcast,horizon,strict-unique,low grey sky|broken columns|pale ground,moon,0.004
+sil_castle_cliff_gold,horizon,strict-unique,late gold light|castle on a crag|clouds lit underneath,sun,0.004
+sil_dish_valley_noon,horizon,strict-unique,hard white noon|radio dishes in valley|dry hills,sun,0.004
+sil_gasholder_smog,horizon,strict-unique,yellow industrial smog|gasholder ring|row houses,moon,0.004
+sil_monolith_plain_dusk,horizon,strict-unique,violet dusk|lone black monolith|empty salt plain,sun,0.004
+sil_ship_graveyard,horizon,strict-unique,bruise-green dusk|rusted hulls aground|salt flat,moon,0.004
+sil_dead_trees_winter,horizon,strict-unique,white winter sky|bare tree line|snow plain,moon,0.004
+rain_grey_window_day,overcast,strict-unique,steady rain veil|dim grey day|wet fields,moon,0.01
+snow_blizzard_dusk,overcast,strict-unique,snow-filled blue-grey air|dim sun smudge|spruce shapes,sun,0.01
+dust_storm_wall,storm,strict-unique,ochre dust wall|dim orange sun|flat desert,sun,0.009
+hail_green_cores,storm,strict-unique,sick green sky|hail core streaks|barn silhouette,moon,0.009
+rainbow_after_storm,storm,strict-unique,double rainbow|breaking cloud|wet gold light,sun,0.009
+sunset_bands_sea_red,dusk-dawn,strict-unique,banded red sunset|sun touching sea|flat sea,sun,0.004
+dusk_deco_skyline__night,dusk-dawn,variant of dusk_deco_skyline,cumulus|setting sun|deco skyline,sun,0.004
+dawn_guyed_mast__night,dusk-dawn,variant of dawn_guyed_mast,cirrus|pink dawn|guyed radio mast,sun,0.004
+dusk_desert_buttes__cool,dusk-dawn,variant of dusk_desert_buttes,lenticular clouds|huge red sun|mesa buttes,sun,0.004
+dusk_ferris_fair__cool,dusk-dawn,variant of dusk_ferris_fair,cotton-candy cirrus|ferris wheel lit gondolas,sun,0.004
+overcast_rain_curtains__night,overcast,variant of overcast_rain_curtains,slate cloud ceiling|hanging rain curtains|wet hills,sun,0.01
+overcast_winter_deadwood__cool,overcast,variant of overcast_winter_deadwood,milk-white sky|bare dead trees|faint sun,sun,0.01
+overcast_suburb_poles__cool,overcast,variant of overcast_suburb_poles,beige haze sky|telegraph pole row|flat suburb,sun,0.01
+storm_tornado_plain__warm,storm,variant of storm_tornado_plain,wall cloud|funnel tornado|dust skirt,sun,0.009
+storm_hurricane_eye__cool,storm,variant of storm_hurricane_eye,hurricane spiral overhead|eye at zenith|flooded sea,sun,0.009
+storm_dry_dusk_mesa__cool,storm,variant of storm_dry_dusk_mesa,orange sunset under thunderheads|distant dry bolts|buttes,sun,0.009
+fog_graveyard_moon__cool,fog,variant of fog_graveyard_moon,green-grey mist|moon smeared behind fog|dead trees and chapel,moon,0.011
+fog_alpine_layers__warm,fog,variant of fog_alpine_layers,cold blue fog layers|peaks above the inversion|tiny sun,sun,0.011
+night_full_moon_clouds__warm,night,variant of night_full_moon_clouds,full cratered moon|moonlit cumulus|big halo,moon,0.0025
+night_desert_dunes__warm,night,variant of night_desert_dunes,razor starfield|moonless desert dunes|zodiacal glow,moon,0.0025
+night_dish_array__cool,night,variant of night_dish_array,radio telescope dishes|dense stars with milky band,moon,0.0025
+alien_ringed_giant__warm,alien,variant of alien_ringed_giant,huge ringed gas giant|teal haze|bone-white plain,sun,0.004
+alien_ash_moons__warm,alien,variant of alien_ash_moons,ash-grey sky|huge cracked moon|dead-white dust,sun,0.004
+hell_ember_clouds__cool,hell,variant of hell_ember_clouds,burning red cloud ceiling|ember specks|obsidian ground,sun,0.012
+hell_crimson_eclipse__cool,hell,variant of hell_crimson_eclipse,crimson eclipse ring|blood-grey haze|dead forest,sun,0.012
+liminal_lilac_dusk__warm,liminal,variant of liminal_lilac_dusk,lilac haze|faint pink sun|empty parking lot lights,sun,0.003
+liminal_mall_stripes__rg,liminal,variant of liminal_mall_stripes,pastel stripe sky|stacked stripes fading|checker floor,moon,0.003
+aurora_ring_overhead__warm,aurora,variant of aurora_ring_overhead,corona ring overhead|stars|flat tundra,moon,0.002
+aurora_daylight_ice__warm,aurora,variant of aurora_daylight_ice,faint pale aurora in dusk blue|glacier shelf|low sun,sun,0.002
+eclipse_partial_noon__warm,eclipse,variant of eclipse_partial_noon,bitten sun at noon|eerie yellow light|crescent shadows feel,sun,0.003
+city_harbour_bridge__warm,city,variant of city_harbour_bridge,night bridge lights|city glow dome|water reflections,moon,0.008
+city_cooling_towers_steam__cool,city,variant of city_cooling_towers_steam,rust power-station glow|steam plumes|pylon line,moon,0.008
+under_wreck_murk__cool,underwater,variant of under_wreck_murk,brown murky silt|sunken ship hull|dim lantern glow,moon,0.04
+dream_eye_clouds__cool,dream,variant of dream_eye_clouds,pink cumulus corridor|giant star|checkered ground,moon,0.002
+void_violet_ripples__warm,dream,variant of void_violet_ripples,violet concentric ripples|no stars|glass floor,moon,0.002
+day_afternoon_rows__warm,day,variant of day_afternoon_rows,rows of small clouds|bright sun|sea horizon,sun,0.0015
+day_windy_streaks__warm,day,variant of day_windy_streaks,wind-combed streak clouds|crisp horizon|wheat field,sun,0.0015
+sil_radio_masts_red__night,horizon,variant of sil_radio_masts_red,twilight green-to-black|radio masts with red lights|guy wires,moon,0.004
+sil_cranes_port_night__warm,horizon,variant of sil_cranes_port_night,port cranes|sodium floodlight blobs|container stacks,moon,0.004
+sil_church_hill_storm__night,horizon,variant of sil_church_hill_storm,bruised purple sky|church on a hill|crows,moon,0.004
+sil_needle_tower_city__night,horizon,variant of sil_needle_tower_city,observation needle tower|deep blue hour|skyline lights,moon,0.004
+sil_castle_cliff_gold__night,horizon,variant of sil_castle_cliff_gold,late gold light|castle on a crag|clouds lit underneath,sun,0.004
+sil_ship_graveyard__night,horizon,variant of sil_ship_graveyard,bruise-green dusk|rusted hulls aground|salt flat,moon,0.004
+dust_storm_wall__night,storm,variant of dust_storm_wall,ochre dust wall|dim orange sun|flat desert,sun,0.009

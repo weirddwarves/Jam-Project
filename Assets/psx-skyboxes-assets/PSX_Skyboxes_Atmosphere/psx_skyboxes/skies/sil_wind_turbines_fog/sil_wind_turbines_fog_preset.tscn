@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/sil_wind_turbines_fog/sil_wind_turbines_fog.tres" id="1"]
+
+[node name="Atmosphere_sil_wind_turbines_fog" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.50000, 0.12053, -0.85760, 0.00000, 0.99027, 0.13917, 0.86603, 0.06959, -0.49513, 0, 0, 0)
+light_color = Color(1.000, 0.910, 0.784, 1)
+light_energy = 0.80
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

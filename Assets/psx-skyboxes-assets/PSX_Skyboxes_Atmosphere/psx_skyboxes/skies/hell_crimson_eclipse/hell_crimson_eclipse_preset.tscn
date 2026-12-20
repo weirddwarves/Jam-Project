@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/hell_crimson_eclipse/hell_crimson_eclipse.tres" id="1"]
+
+[node name="Atmosphere_hell_crimson_eclipse" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.98481, 0.11619, -0.12905, 0.00000, 0.74314, 0.66913, 0.17365, 0.65897, -0.73185, 0, 0, 0)
+light_color = Color(1.000, 0.314, 0.220, 1)
+light_energy = 0.60
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

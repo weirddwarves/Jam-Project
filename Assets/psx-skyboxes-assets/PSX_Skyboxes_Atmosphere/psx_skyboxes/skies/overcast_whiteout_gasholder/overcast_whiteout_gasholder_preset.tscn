@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/overcast_whiteout_gasholder/overcast_whiteout_gasholder.tres" id="1"]
+
+[node name="Atmosphere_overcast_whiteout_gasholder" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.76604, -0.32139, 0.55667, 0.00000, 0.86603, 0.50000, -0.64279, 0.38302, -0.66341, 0, 0, 0)
+light_color = Color(1.000, 1.000, 0.941, 1)
+light_energy = 0.90
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

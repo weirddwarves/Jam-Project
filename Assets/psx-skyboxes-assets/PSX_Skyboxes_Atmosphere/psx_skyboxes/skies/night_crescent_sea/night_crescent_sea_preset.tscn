@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/night_crescent_sea/night_crescent_sea.tres" id="1"]
+
+[node name="Atmosphere_night_crescent_sea" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="MoonLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.57358, 0.33318, -0.74833, 0.00000, 0.91355, 0.40674, 0.81915, 0.23329, -0.52399, 0, 0, 0)
+light_color = Color(0.659, 0.722, 1.000, 1)
+light_energy = 0.50
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

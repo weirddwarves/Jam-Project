@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/sunset_bands_sea_red/sunset_bands_sea_red.tres" id="1"]
+
+[node name="Atmosphere_sunset_bands_sea_red" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.98481, -0.00303, 0.17362, 0.00000, 0.99985, 0.01745, -0.17365, 0.01719, -0.98466, 0, 0, 0)
+light_color = Color(1.000, 0.439, 0.251, 1)
+light_energy = 1.20
+shadow_enabled = true
+directional_shadow_max_distance = 120.0

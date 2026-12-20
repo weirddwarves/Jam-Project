@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Environment" path="res://psx_skyboxes/skies/rain_grey_window_day/rain_grey_window_day.tres" id="1"]
+
+[node name="Atmosphere_rain_grey_window_day" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1")
+
+[node name="MoonLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-1.00000, 0.00000, 0.00000, 0.00000, 0.50000, 0.86603, 0.00000, 0.86603, -0.50000, 0, 0, 0)
+light_color = Color(0.700, 0.750, 1.000, 1)
+light_energy = 0.30
+shadow_enabled = true
+directional_shadow_max_distance = 120.0
