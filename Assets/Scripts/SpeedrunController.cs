@@ -82,9 +82,18 @@ public class SpeedrunController : MonoBehaviour
     public float landDip = 0.15f;
     public float slideShake = 0.015f;
     public AudioSource wind;           // opsiyonel rüzgar loop'u
+    public AudioClip windClip;         // wind AudioSource'da clip boşsa buradan atanır
     public AudioSource sfx;            // opsiyonel: zıplama/iniş/slide sesleri buradan çalar
     public AudioClip jumpClip, landClip, slideClip;
     public float jumpKick = 0.5f;      // zıplarken kameranın yukarı sıçraması
+
+    [Header("Sesler (Adım & Rüzgar)")]
+    public AudioClip[] stepClips;      // 4 ayrı adım sesi
+    public float stepVolume = 0.85f;
+    public float stepDistance = 2.4f;  // her kaç metrede bir adım sesi çalsın
+    public float windStartSpeed = 10f; // rüzgarın duyulmaya başladığı hız (m/s)
+    public float windMaxSpeed = 26f;   // rüzgarın tepeye çıktığı hız (m/s)
+    public float windMaxVolume = 0.85f;
 
     CharacterController cc;
     Camera camComp;
@@ -114,6 +123,10 @@ public class SpeedrunController : MonoBehaviour
     float wallPush, groundTime, camClipDist = -1f;
     float bobTimer, bobWeight, landOffset, landVel, fovKick;
 
+    int lastStepIndex = -1;
+    float stepDistAccum;
+    bool warnedMissingSfx, warnedMissingWindClip;
+
     float HorizontalSpeed => new Vector3(vel.x, 0, vel.z).magnitude;
 
     void Awake()
@@ -134,6 +147,46 @@ public class SpeedrunController : MonoBehaviour
         if (!cam.IsChildOf(transform)) cam.SetParent(transform, false);
         camComp = cam.GetComponent<Camera>();
         if (camComp) { camComp.fieldOfView = baseFov; camComp.nearClipPlane = 0.05f; }
+
+        SetupAudio();
+    }
+
+    void SetupAudio()
+    {
+        if (!sfx)
+        {
+            sfx = gameObject.AddComponent<AudioSource>();
+            sfx.playOnAwake = false;
+            sfx.loop = false;
+            sfx.spatialBlend = 0f;
+            sfx.volume = 1f;
+        }
+        else
+        {
+            sfx.mute = false;
+            sfx.spatialBlend = 0f;
+        }
+
+        if (wind)
+        {
+            if (!wind.clip && windClip) wind.clip = windClip;
+            wind.loop = true;
+            wind.playOnAwake = false;
+            wind.mute = false;
+            wind.spatialBlend = 0f;
+            wind.volume = 0f;
+            if (wind.clip && !wind.isPlaying) wind.Play();
+        }
+        else if (windClip)
+        {
+            wind = gameObject.AddComponent<AudioSource>();
+            wind.clip = windClip;
+            wind.loop = true;
+            wind.playOnAwake = false;
+            wind.spatialBlend = 0f;
+            wind.volume = 0f;
+            wind.Play();
+        }
     }
 
     void Update()
@@ -173,6 +226,7 @@ public class SpeedrunController : MonoBehaviour
             Vector3 h = new Vector3(vel.x, 0, vel.z);
             if (crouchHeld && h.sqrMagnitude > 1f) vel += h.normalized * (fall * slideLandBoost);
             if (fall > 0) Play(landClip, Mathf.Clamp01(fall / 10f));
+            stepDistAccum = stepDistance * 0.7f; // inişten sonra ilk adım daha doğal gelsin
         }
         coyoteTimer = grounded ? coyoteTime : coyoteTimer - dt;
         groundTime = grounded ? groundTime + dt : 0;
@@ -235,8 +289,22 @@ public class SpeedrunController : MonoBehaviour
 
         ApplyBoostAndSlow(dt);
         cc.Move(vel * dt);
+        UpdateFootsteps(dt);
         UpdateCrouch(crouchHeld || sliding, dt);
         UpdateCamera(strafe, dt);
+    }
+
+    void UpdateFootsteps(float dt)
+    {
+        bool canStep = ((grounded && !sliding) || wallRunning) && HorizontalSpeed > 1.2f;
+        if (!canStep) return;
+
+        stepDistAccum += HorizontalSpeed * dt;
+        if (stepDistAccum >= stepDistance)
+        {
+            stepDistAccum = 0f;
+            PlayFootstep();
+        }
     }
 
     void Accelerate(Vector3 dir, float targetSpeed, float scaleSpeed, float accel, float dt)
@@ -299,7 +367,34 @@ public class SpeedrunController : MonoBehaviour
         }
     }
 
-    void Play(AudioClip c, float vol = 1f) { if (sfx && c) sfx.PlayOneShot(c, vol); }
+    void Play(AudioClip c, float vol = 1f)
+    {
+        if (!c) return;
+        if (!sfx)
+        {
+            if (!warnedMissingSfx) { warnedMissingSfx = true; Debug.LogWarning("SpeedrunController: sfx AudioSource yok.", this); }
+            return;
+        }
+        sfx.PlayOneShot(c, vol);
+    }
+
+    void PlayFootstep()
+    {
+        if (stepClips == null || stepClips.Length == 0 || !sfx) return;
+
+        int index = Random.Range(0, stepClips.Length);
+        if (stepClips.Length > 1 && index == lastStepIndex)
+            index = (index + 1) % stepClips.Length;
+
+        lastStepIndex = index;
+        AudioClip clip = stepClips[index];
+        if (!clip) return;
+
+        float prevPitch = sfx.pitch;
+        sfx.pitch = Random.Range(0.95f, 1.05f);
+        sfx.PlayOneShot(clip, stepVolume);
+        sfx.pitch = prevPitch;
+    }
 
     void OnControllerColliderHit(ControllerColliderHit hit)
     {
@@ -472,6 +567,7 @@ public class SpeedrunController : MonoBehaviour
                 {
                     finished = true;
                     running = false; // süre durur
+                    if (wind) wind.volume = 0f;
                     endPanel.Show(runTime, next);
                 }
                 else if (next != null) next();
@@ -635,12 +731,30 @@ public class SpeedrunController : MonoBehaviour
         float s = Mathf.InverseLerp(maxSpeed, maxSpeed * 3f, speed);
         if (camComp) camComp.fieldOfView = Mathf.Lerp(camComp.fieldOfView, baseFov + maxFovAdd * s * (2f - s) + fovKick, dt * 6f);
 
-        if (wind)
+        UpdateWind(speed, dt);
+    }
+
+    void UpdateWind(float speed, float dt)
+    {
+        if (!wind) return;
+        if (!wind.clip)
         {
-            float w = Mathf.InverseLerp(maxSpeed * 0.8f, maxSpeed * 3f, speed);
-            wind.volume = Mathf.Lerp(wind.volume, w, dt * 4f);
-            wind.pitch = 0.8f + w * 0.6f;
+            if (windClip) wind.clip = windClip;
+            else
+            {
+                if (!warnedMissingWindClip) { warnedMissingWindClip = true; Debug.LogWarning("SpeedrunController: wind clip boş.", this); }
+                return;
+            }
         }
+
+        float denom = Mathf.Max(0.01f, windMaxSpeed - windStartSpeed);
+        float t = Mathf.Clamp01((speed - windStartSpeed) / denom);
+        float targetVol = t * windMaxVolume;
+
+        wind.volume = Mathf.Lerp(wind.volume, targetVol, dt * 5f);
+        wind.pitch = Mathf.Lerp(0.85f, 1.45f, t);
+
+        if (!wind.isPlaying) wind.Play();
     }
 
     static string Fmt(float t) { return $"{(int)(t / 60)}:{t % 60:00.00}"; }
