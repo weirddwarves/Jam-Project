@@ -724,6 +724,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 4054889079330123642, guid: 3ef27c64f7cd272418bc08f7465f89d3, type: 3}
+      propertyPath: nextButton
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6246115561975415830, guid: 3ef27c64f7cd272418bc08f7465f89d3, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -864,8 +868,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: PausePanel
       objectReference: {fileID: 0}
+    - target: {fileID: 8266991408765293378, guid: 3ef27c64f7cd272418bc08f7465f89d3, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -1.6553
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266991408765293378, guid: 3ef27c64f7cd272418bc08f7465f89d3, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -146.6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3730239658517056546, guid: 3ef27c64f7cd272418bc08f7465f89d3, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ef27c64f7cd272418bc08f7465f89d3, type: 3}
