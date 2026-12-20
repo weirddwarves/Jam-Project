@@ -15,9 +15,10 @@ public class SpeedrunController : MonoBehaviour
     public float groundAccel = 14f;    // sv_accelerate
     public float airAccel = 14f;       // sv_airaccelerate: air strafe (mouse + A/D) ile hız kazanma gücü
     public float airSpeedCap = 1.1f;   // 30u: air strafe ile hız kazanmanın sırrı
-    public float airControl = 20f;     // havada yön değiştirme/geri hızlanma (m/s²). Hızlıyken hız korunarak döner
+    public float airControl = 20f;     // yavaşken havada geri hızlanma (m/s²) + sadece W basılıyken mouse ile hızı koruyarak dönme (CPM)
+    public float airBrake = 0.25f;     // havada S'e basınca Source frenin bu kadarı (1 = sert fren, havada asılı kalırsın)
     public float friction = 6f;
-    public float overspeedFriction = 0.8f; // maxSpeed'in üstündeyken tuşa basıyorsan sürtünme bu kadar: slide/bhop sonrası hız ani kesilmez
+    public float overspeedFriction = 2f; // maxSpeed'in üstündeyken tuşa basıyorsan sürtünme: hız ani kesilmez ama yerde buz gibi kaymazsın
     public float landGrace = 0.1f;     // inişten sonra bu süre sürtünme yok: bhop zamanlaması affedici olur (Apex/Source)
     public float stopSpeed = 3.5f;
     public float gravity = 28f;
@@ -204,7 +205,7 @@ public class SpeedrunController : MonoBehaviour
             vel = Vector3.ProjectOnPlane(vel, groundNormal); // rampada yüzeye yapış
         }
         else if (wallRunning) WallRunMove(dt);
-        else AirMove(wishDir, wishSpeed, dt);
+        else AirMove(wishDir, wishSpeed, strafe == 0 && forward > 0, dt);
 
         ApplyBoostAndSlow(dt);
         cc.Move(vel * dt); // çarpışmalar OnControllerColliderHit'te hızı keser
@@ -220,25 +221,29 @@ public class SpeedrunController : MonoBehaviour
         if (add > 0) vel += Mathf.Min(accel * scaleSpeed * dt, add) * dir;
     }
 
-    void AirMove(Vector3 wishDir, float wishSpeed, float dt)
+    // Eski + yeni harman (CPM mantığı): A/D basılıyken saf Source air strafe (bhop hissi aynen eskisi gibi),
+    // sadece W basılıyken mouse ile hızı koruyarak dönüş, yürüme hızının altındaysan her yöne geri hızlanma.
+    void AirMove(Vector3 wishDir, float wishSpeed, bool forwardOnly, float dt)
     {
         vel.y -= gravity * dt;
         lastFallSpeed = -vel.y;
         if (wishSpeed < 0.1f) return; // tuşa basmıyorsan hız olduğu gibi korunur
 
         Vector3 hv = new Vector3(vel.x, 0, vel.z);
-
-        // 1) Source air strafe (beceri): mouse + A/D ile hız kazanılır. Ters yöne basarken çalışmaz, yoksa havada sert fren olur.
-        float dot = Vector3.Dot(hv, wishDir);
-        float add = Mathf.Min(wishSpeed, airSpeedCap) - dot;
-        if (dot >= 0 && add > 0) hv += wishDir * Mathf.Min(airAccel * wishSpeed * dt, add);
-
-        // 2) Hava kontrolü (Titanfall/CPM): yavaşsan wishSpeed'e kadar her yöne hızlan (hız sıfırlanırsa geri kazanırsın),
-        //    ters basarsan yumuşak fren, hızlıysan hızı koruyarak dön. Hız arttıkça dönüş yavaşlar, his doğal kalır.
         float speed = hv.magnitude;
-        bool braking = speed > 0.01f && Vector3.Dot(hv / speed, wishDir) < -0.5f;
-        if (speed < wishSpeed || braking) hv = Vector3.MoveTowards(hv, wishDir * wishSpeed, airControl * dt);
-        else hv = Vector3.RotateTowards(hv, wishDir, airControl / speed * dt, 0f);
+
+        if (speed < wishSpeed) // hız kaybettiysen havada geri kazan
+            hv = Vector3.MoveTowards(hv, wishDir * wishSpeed, airControl * dt);
+        else if (forwardOnly)  // W + mouse: hız korunur, yön bakışa döner
+            hv = Vector3.RotateTowards(hv, wishDir, airControl / speed * dt, 0f);
+        else
+        {
+            // Source PM_AirAccelerate. Tek fark: S'e (harekete ters) basınca fren yumuşar, havada asılı kalmazsın.
+            float dot = Vector3.Dot(hv, wishDir);
+            float brake = Mathf.Lerp(1f, airBrake, Mathf.InverseLerp(0.5f, 1f, -dot / speed));
+            float add = Mathf.Min(wishSpeed, airSpeedCap) - dot;
+            if (add > 0) hv += wishDir * Mathf.Min(airAccel * wishSpeed * brake * dt, add);
+        }
 
         vel.x = hv.x;
         vel.z = hv.z;
