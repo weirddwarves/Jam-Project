@@ -695,7 +695,7 @@ MonoBehaviour:
   value: 0
   boostMultiplier: 1
   spawnPoint: {fileID: 0}
-  nextSceneName: 7
+  nextSceneName: mainMenu
 --- !u!1 &183105437
 GameObject:
   m_ObjectHideFlags: 0

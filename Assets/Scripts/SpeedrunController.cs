@@ -71,6 +71,7 @@ public class SpeedrunController : MonoBehaviour
     public float slowDecel = 30f;      // sınırın üstündeki hız ne hızlı erir (m/s²)
     public float zoneReach = 0.15f;    // zone'a bu kadar yakınken de değmiş sayılır
     public LevelEndPanel endPanel;     // NextLevel'a değince açılan panel; boşsa direkt sonraki bölüme geçer
+    public GameObject pausePanel;      // PAUSE: ESC'de açılan panel (inspector'dan ata)
 
     [Header("Kamera hissi")]
     public float baseFov = 75f;        // Unity FOV dikeydir: 75 ≈ 106 yatay (16:9)
@@ -113,6 +114,7 @@ public class SpeedrunController : MonoBehaviour
     Vector3 spawnPos;
     float spawnYaw;
     bool onBoost, loadingNextLevel, finished;
+    bool paused; // PAUSE
     Vector3 boostDir;
     float boostGoalSpeed;
     float speedLimit; // slow zone sınırı, yoksa float.MaxValue
@@ -151,6 +153,25 @@ public class SpeedrunController : MonoBehaviour
         if (camComp) { camComp.fieldOfView = baseFov; camComp.nearClipPlane = 0.05f; }
 
         SetupAudio();
+        if (pausePanel) pausePanel.SetActive(false); // PAUSE
+    }
+
+    // PAUSE: panelindeki "Devam" butonunun OnClick'ine bunu bağla (bool kutusu boş = false)
+    public void SetPaused(bool value)
+    {
+        paused = value;
+        Time.timeScale = value ? 0f : 1f;
+        AudioListener.pause = value;
+        Cursor.lockState = value ? CursorLockMode.None : CursorLockMode.Locked;
+        Cursor.visible = value;
+        if (pausePanel) pausePanel.SetActive(value);
+    }
+
+    // PAUSE: paused halde sahne değişirse oyun donuk kalmasın
+    void OnDestroy()
+    {
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
     }
 
     void SetupAudio()
@@ -215,6 +236,11 @@ public class SpeedrunController : MonoBehaviour
             StopSlideSound();
             return;
         }
+
+        // PAUSE
+        if (Input.GetKeyDown(KeyCode.Escape)) SetPaused(!paused);
+        if (paused) return;
+
         float dt = Mathf.Min(Time.deltaTime, 0.033f);
         if (Input.GetKeyDown(KeyCode.R))
         {
