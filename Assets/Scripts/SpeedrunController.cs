@@ -83,7 +83,8 @@ public class SpeedrunController : MonoBehaviour
     public float slideShake = 0.015f;
     public AudioSource wind;           // opsiyonel rüzgar loop'u
     public AudioClip windClip;         // wind AudioSource'da clip boşsa buradan atanır
-    public AudioSource sfx;            // opsiyonel: zıplama/iniş/slide sesleri buradan çalar
+    public AudioSource sfx;            // opsiyonel: zıplama/iniş sesleri buradan çalar
+    public AudioSource slideSource;    // opsiyonel: sadece slide boyunca çalan loop kaynağı (boşsa otomatik açılır)
     public AudioClip jumpClip, landClip, slideClip;
     public float jumpKick = 0.5f;      // zıplarken kameranın yukarı sıçraması
 
@@ -91,6 +92,7 @@ public class SpeedrunController : MonoBehaviour
     public AudioClip[] stepClips;      // 4 ayrı adım sesi
     public float stepVolume = 0.85f;
     public float stepDistance = 2.4f;  // her kaç metrede bir adım sesi çalsın
+    public float slideVolume = 0.8f;
     public float windStartSpeed = 10f; // rüzgarın duyulmaya başladığı hız (m/s)
     public float windMaxSpeed = 26f;   // rüzgarın tepeye çıktığı hız (m/s)
     public float windMaxVolume = 0.85f;
@@ -167,6 +169,23 @@ public class SpeedrunController : MonoBehaviour
             sfx.spatialBlend = 0f;
         }
 
+        if (!slideSource)
+        {
+            slideSource = gameObject.AddComponent<AudioSource>();
+            slideSource.playOnAwake = false;
+            slideSource.loop = true;
+            slideSource.spatialBlend = 0f;
+            slideSource.volume = slideVolume;
+        }
+        else
+        {
+            slideSource.playOnAwake = false;
+            slideSource.loop = true;
+            slideSource.mute = false;
+            slideSource.spatialBlend = 0f;
+            slideSource.volume = slideVolume;
+        }
+
         if (wind)
         {
             if (!wind.clip && windClip) wind.clip = windClip;
@@ -191,7 +210,11 @@ public class SpeedrunController : MonoBehaviour
 
     void Update()
     {
-        if (finished) return; // bölüm bitti: panel açık, isim yazarken R/Space vb. oyunu etkilemesin
+        if (finished)
+        {
+            StopSlideSound();
+            return;
+        }
         float dt = Mathf.Min(Time.deltaTime, 0.033f);
         if (Input.GetKeyDown(KeyCode.R))
         {
@@ -218,7 +241,11 @@ public class SpeedrunController : MonoBehaviour
 
         bool wasGrounded = grounded;
         CheckGround();
-        if (ApplyZones()) return;
+        if (ApplyZones())
+        {
+            StopSlideSound();
+            return;
+        }
         if (grounded && !wasGrounded)
         {
             float fall = Mathf.Max(lastFallSpeed - 4f, 0);
@@ -226,7 +253,7 @@ public class SpeedrunController : MonoBehaviour
             Vector3 h = new Vector3(vel.x, 0, vel.z);
             if (crouchHeld && h.sqrMagnitude > 1f) vel += h.normalized * (fall * slideLandBoost);
             if (fall > 0) Play(landClip, Mathf.Clamp01(fall / 10f));
-            stepDistAccum = stepDistance * 0.7f; // inişten sonra ilk adım daha doğal gelsin
+            stepDistAccum = stepDistance * 0.7f;
         }
         coyoteTimer = grounded ? coyoteTime : coyoteTimer - dt;
         groundTime = grounded ? groundTime + dt : 0;
@@ -289,9 +316,34 @@ public class SpeedrunController : MonoBehaviour
 
         ApplyBoostAndSlow(dt);
         cc.Move(vel * dt);
+        UpdateSlideSound();
         UpdateFootsteps(dt);
         UpdateCrouch(crouchHeld || sliding, dt);
         UpdateCamera(strafe, dt);
+    }
+
+    void UpdateSlideSound()
+    {
+        if (!slideSource || !slideClip) return;
+
+        bool activeSlide = sliding && grounded && HorizontalSpeed > slideEndSpeed * 0.6f;
+        if (activeSlide)
+        {
+            if (slideSource.clip != slideClip) slideSource.clip = slideClip;
+            slideSource.volume = Mathf.Clamp01(slideVolume * Mathf.Clamp01(HorizontalSpeed / maxSpeed));
+            slideSource.pitch = Mathf.Clamp(0.85f + HorizontalSpeed / (maxSpeed * 3f), 0.85f, 1.25f);
+            if (!slideSource.isPlaying) slideSource.Play();
+        }
+        else
+        {
+            StopSlideSound();
+        }
+    }
+
+    void StopSlideSound()
+    {
+        if (slideSource && slideSource.isPlaying)
+            slideSource.Stop();
     }
 
     void UpdateFootsteps(float dt)
@@ -406,12 +458,12 @@ public class SpeedrunController : MonoBehaviour
     {
         sliding = true;
         slideAirTimer = slideAirGrace;
-        Play(slideClip);
         float ready = 1f - Mathf.Clamp01(slideBoostTimer / slideBoostCooldown);
         vel += new Vector3(vel.x, 0, vel.z).normalized * (slideBoost * ready);
         slideBoostTimer = slideBoostCooldown;
         fovKick = Mathf.Max(fovKick, 6f * ready);
         landVel = Mathf.Max(landVel - 0.4f, -8f);
+        UpdateSlideSound();
     }
 
     void SlideMove(Vector3 wishDir, float dt)
@@ -568,6 +620,7 @@ public class SpeedrunController : MonoBehaviour
                     finished = true;
                     running = false; // süre durur
                     if (wind) wind.volume = 0f;
+                    StopSlideSound();
                     endPanel.Show(runTime, next);
                 }
                 else if (next != null) next();
@@ -668,6 +721,7 @@ public class SpeedrunController : MonoBehaviour
         sliding = wallRunning = false;
         lastWallNormal = coyoteWallNormal = Vector3.zero;
         activeJumpPad = activeBoostZone = null;
+        StopSlideSound();
     }
 
     public void TeleportToEye(Vector3 eye, float yaw, float pitchDeg)
