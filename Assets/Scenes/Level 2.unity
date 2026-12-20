@@ -2162,8 +2162,9 @@ MonoBehaviour:
   airAccel: 12
   airSpeedCap: 0.8
   airControl: 20
+  airBrake: 0.25
   friction: 5
-  overspeedFriction: 0.8
+  overspeedFriction: 2
   landGrace: 0.1
   stopSpeed: 2.5
   gravity: 20
@@ -2179,6 +2180,7 @@ MonoBehaviour:
   slideEndSpeed: 3
   slideTurn: 60
   slideLandBoost: 0.3
+  slideAirGrace: 0.08
   crouchHeight: 1
   crouchSpeed: 3.5
   wallRunMinSpeed: 5
