@@ -22,17 +22,20 @@ public class LevelEndPanel : MonoBehaviour
     void Awake()
     {
         panel.SetActive(false);
-        retryButton.onClick.AddListener(() => Leave(() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex)));
-        nextButton.onClick.AddListener(() => Leave(loadNext));
-        menuButton.onClick.AddListener(() => Leave(() => SceneManager.LoadScene(mainMenuScene)));
-        nameInput.characterLimit = Leaderboard.MaxName;
-        nameInput.onSubmit.AddListener(_ => Save()); // Enter
+        if (retryButton) retryButton.onClick.AddListener(Retry);
+        if (nextButton) nextButton.onClick.AddListener(NextLevel);
+        if (menuButton) menuButton.onClick.AddListener(MainMenu);
+        if (nameInput)
+        {
+            nameInput.characterLimit = Leaderboard.MaxName;
+            nameInput.onSubmit.AddListener(_ => Save()); // Enter
+        }
     }
 
     // İsmi kaydet, kutuyu kapat, listeyi yenile: oyuncu kendi sırasını hemen görür. Bir kez kaydeder.
-    void Save()
+    public void Save()
     {
-        if (saved || nameInput.text.Trim().Length == 0) return;
+        if (saved || !nameInput || nameInput.text.Trim().Length == 0) return;
         saved = true;
         Leaderboard.Add(SceneManager.GetActiveScene().name, nameInput.text, time);
         nameInput.interactable = false;
@@ -43,13 +46,15 @@ public class LevelEndPanel : MonoBehaviour
     {
         time = runTime;
         loadNext = next;
+        saved = false;
+        if (nameInput) nameInput.interactable = true;
         timeText.text = $"{(int)(runTime / 60)}:{runTime % 60:00.00}";
-        nextButton.gameObject.SetActive(next != null); // son bölümde "Sonraki Bölüm" gizlenir
+        if (nextButton) nextButton.gameObject.SetActive(next != null); // son bölümde "Sonraki Bölüm" gizlenir
         if (leaderboardText) leaderboardText.text = Leaderboard.Text(SceneManager.GetActiveScene().name);
         panel.SetActive(true);
         Cursor.lockState = CursorLockMode.None; // fareyle butonlara tıklanabilsin
         Cursor.visible = true;
-        nameInput.Select();
+        if (nameInput) nameInput.Select();
     }
 
     // Enter'a basmadan butona basıldıysa da yazılan isim kaydedilir
@@ -57,5 +62,20 @@ public class LevelEndPanel : MonoBehaviour
     {
         Save();
         load?.Invoke();
+    }
+
+    public void Retry()
+    {
+        Leave(() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex));
+    }
+
+    public void NextLevel()
+    {
+        Leave(loadNext);
+    }
+
+    public void MainMenu()
+    {
+        Leave(() => SceneManager.LoadScene(mainMenuScene));
     }
 }
