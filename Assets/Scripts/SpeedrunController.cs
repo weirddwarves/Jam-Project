@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 // Hibrit FPS hareketi: Source zemini (sürtünme + bhop, surf) + Titanfall/CPM tarzı hava kontrolü + slide, wall run.
 // Kural: oyuncu hızını asla beklenmedik şekilde kaybetmez; havada her zaman yön verebilir ve yürüme hızına geri dönebilir.
@@ -57,9 +58,12 @@ public class SpeedrunController : MonoBehaviour
     public LayerMask slowLayers;
     public LayerMask killLayers;
     public LayerMask checkpointLayers;
+    public LayerMask nextLevelLayers;
     public float defaultJump = 18f;    // fırlatma hızı (m/s)
-    public float defaultBoost = 28f;   // boost hedef hızı (m/s)
-    public float boostAccel = 70f;     // boost hedefe ne hızlı çeker (m/s²)
+    public float defaultBoost = 28f;   // otomatik bakış yönü boost hızı (m/s) - ZoneSettings.value ile aynı mantık
+    public float boostAccel = 70f;     // boost hedefine ne hızlı çeker (m/s²)
+    public float boostCarryFactor = 0.5f; // zone hızının üstünde girenlerin ekstra hızının ne kadarı korunup eklensin
+    public bool boostWorksInAir = true; // açıksa havadayken de bakış yönüne otomatik hız verir
     public float defaultSlow = 3f;     // slow hız sınırı (m/s)
     public float slowDecel = 30f;      // sınırın üstündeki hız ne hızlı erir (m/s²)
     public float zoneReach = 0.15f;    // zone'a bu kadar yakınken de değmiş sayılır
@@ -89,12 +93,12 @@ public class SpeedrunController : MonoBehaviour
     float wallSide;
 
     readonly Collider[] zoneHits = new Collider[16];
-    Collider activeJumpPad, activeCheckpoint;
+    Collider activeJumpPad, activeCheckpoint, activeBoostZone;
     Vector3 spawnPos;
     float spawnYaw;
-    bool onBoost;
+    bool onBoost, loadingNextLevel;
     Vector3 boostDir;
-    float boostTarget, boostStartSpeed;
+    float boostGoalSpeed;
     float speedLimit; // slow zone sınırı, yoksa float.MaxValue
 
     float runTime, splitTime;
@@ -112,56 +116,53 @@ public class SpeedrunController : MonoBehaviour
         cc = GetComponent<CharacterController>();
         cc.slopeLimit = maxGroundAngle;
         if (wallRunLayers == 0) wallRunLayers = LayerMask.GetMask("WallRun");
+        if (nextLevelLayers == 0) nextLevelLayers = LayerMask.GetMask("NextLevel");
         standHeight = cc.height;
-        // Kapsül 2*radius'tan kısa olamaz; daha küçük crouchHeight'ta center yanlış hesaplanır ve kapsül zemine gömülür
         crouchHeight = Mathf.Clamp(crouchHeight, cc.radius * 2f + 0.01f, standHeight);
-        feetY = cc.center.y - cc.height * 0.5f; // çömelirken ayaklar yerinde kalsın
-        spawnPos = startPos = transform.position; // ilk checkpoint = başlangıç
+        feetY = cc.center.y - cc.height * 0.5f;
+        spawnPos = startPos = transform.position;
         spawnYaw = startYaw = transform.eulerAngles.y;
         Cursor.lockState = CursorLockMode.Locked;
 
         if (!cam) cam = GetComponentInChildren<Camera>()?.transform ?? Camera.main?.transform;
         if (!cam) { Debug.LogError("SpeedrunController: kamera yok, 'cam' alanına sürükle.", this); enabled = false; return; }
-        if (!cam.IsChildOf(transform)) cam.SetParent(transform, false); // ayrı kamera karakteri takip etmez
+        if (!cam.IsChildOf(transform)) cam.SetParent(transform, false);
         camComp = cam.GetComponent<Camera>();
-        if (camComp) { camComp.fieldOfView = baseFov; camComp.nearClipPlane = 0.05f; } // duvara yapışınca near clip kesmesin
+        if (camComp) { camComp.fieldOfView = baseFov; camComp.nearClipPlane = 0.05f; }
     }
 
     void Update()
     {
-        // shortcut: fizik değişken dt ile Update'te, sonuç FPS'e göre çok az değişir. Leaderboard olacaksa sabit tick'e geç.
-        float dt = Mathf.Min(Time.deltaTime, 0.033f); // takılma karesinde dev adım atıp duvardan/zeminden geçme
-        if (Input.GetKeyDown(KeyCode.R)) // R = baştan başla: süre sıfırlanır, checkpoint silinir
+        float dt = Mathf.Min(Time.deltaTime, 0.033f);
+        if (Input.GetKeyDown(KeyCode.R))
         {
-            spawnPos = startPos; spawnYaw = startYaw; activeCheckpoint = null;
+            spawnPos = startPos; spawnYaw = startYaw; activeCheckpoint = null; activeBoostZone = null;
             runTime = splitTime = 0; running = false;
             Respawn();
             return;
         }
 
-        // Girdi
         transform.Rotate(0, Input.GetAxisRaw("Mouse X") * sensitivity, 0);
         pitch = Mathf.Clamp(pitch - Input.GetAxisRaw("Mouse Y") * sensitivity, -89f, 89f);
         float strafe = Input.GetAxisRaw("Horizontal");
         float forward = Input.GetAxisRaw("Vertical");
-        if (!running && (strafe != 0 || forward != 0 || Input.GetButtonDown("Jump"))) running = true; // ilk harekette başlar
+        if (!running && (strafe != 0 || forward != 0 || Input.GetButtonDown("Jump") || onBoost)) running = true;
         if (running) runTime += dt;
         bool crouchHeld = Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.C);
         jumpBufferTimer = Input.GetButtonDown("Jump") ? jumpBuffer : jumpBufferTimer - dt;
         bool jump = jumpBufferTimer > 0 || (autoBhop && Input.GetButton("Jump"));
 
-        // Durum
         launchTimer -= dt;
         slideBoostTimer -= dt;
         bool wasGrounded = grounded;
         CheckGround();
-        if (ApplyZones()) return; // öldü, checkpoint'e ışınlandı
-        if (grounded && !wasGrounded) // küçük hoplarda çökme/ses yok
+        if (ApplyZones()) return;
+        if (grounded && !wasGrounded)
         {
             float fall = Mathf.Max(lastFallSpeed - 4f, 0);
             landVel -= fall * landDip;
             Vector3 h = new Vector3(vel.x, 0, vel.z);
-            if (crouchHeld && h.sqrMagnitude > 1f) vel += h.normalized * (fall * slideLandBoost); // yüksekten slide'a iniş = hız
+            if (crouchHeld && h.sqrMagnitude > 1f) vel += h.normalized * (fall * slideLandBoost);
             if (fall > 0) Play(landClip, Mathf.Clamp01(fall / 10f));
         }
         coyoteTimer = grounded ? coyoteTime : coyoteTimer - dt;
@@ -172,14 +173,13 @@ public class SpeedrunController : MonoBehaviour
         if (grounded && crouchHeld && !sliding && HorizontalSpeed > slideStartSpeed) StartSlide();
         if (sliding && (!crouchHeld || slideAirTimer <= 0f || HorizontalSpeed < slideEndSpeed)) sliding = false;
 
-        // Klasik wall run: Space basılı = duvarda koş, bırak = duvardan zıpla
         if (grounded) { wallRunning = false; lastWallNormal = Vector3.zero; }
         else if (wallRunning && Input.GetButtonUp("Jump")) WallJump();
         else UpdateWallRun(strafe, forward, Input.GetButton("Jump"));
 
         if (!wallRunning && jump && coyoteTimer > 0)
         {
-            vel.y = jumpSpeed; // zıplanan karede sürtünme yok: bhop'ta hız bu yüzden korunur
+            vel.y = jumpSpeed;
             landVel += jumpKick;
             fovKick = Mathf.Max(fovKick, 2f);
             Play(jumpClip, 0.6f);
@@ -188,11 +188,9 @@ public class SpeedrunController : MonoBehaviour
             coyoteTimer = jumpBufferTimer = 0;
         }
 
-        // Hareket
         Vector3 wishDir = transform.right * strafe + transform.forward * forward;
         bool crouched = cc.height < standHeight - 0.05f;
         float wishSpeed = Mathf.Min(wishDir.magnitude, 1f) * (crouched && !sliding ? crouchSpeed : maxSpeed);
-        wishSpeed = Mathf.Min(wishSpeed, speedLimit); // slow zone: kendi ivmenle sınırı geçemezsin
         wishDir.Normalize();
 
         if (grounded)
@@ -200,48 +198,43 @@ public class SpeedrunController : MonoBehaviour
             if (sliding) SlideMove(wishDir, dt);
             else
             {
-                if (groundTime > landGrace) ApplyFriction(friction, wishSpeed > 0.1f, dt);
+                if (groundTime > landGrace && !onBoost) ApplyFriction(friction, wishSpeed > 0.1f, dt);
                 Accelerate(wishDir, wishSpeed, wishSpeed, groundAccel, dt);
             }
-            vel = Vector3.ProjectOnPlane(vel, groundNormal); // rampada yüzeye yapış
+            vel = Vector3.ProjectOnPlane(vel, groundNormal);
         }
         else if (wallRunning) WallRunMove(dt);
         else AirMove(wishDir, wishSpeed, strafe == 0 && forward > 0, dt);
 
         ApplyBoostAndSlow(dt);
-        cc.Move(vel * dt); // çarpışmalar OnControllerColliderHit'te hızı keser
+        cc.Move(vel * dt);
         UpdateCrouch(crouchHeld || sliding, dt);
         UpdateCamera(strafe, dt);
     }
 
-    // --- Temel hareket ---
-
     void Accelerate(Vector3 dir, float targetSpeed, float scaleSpeed, float accel, float dt)
     {
-        float add = targetSpeed - Vector3.Dot(vel, dir); // sadece o yöndeki hıza bakar
+        float add = targetSpeed - Vector3.Dot(vel, dir);
         if (add > 0) vel += Mathf.Min(accel * scaleSpeed * dt, add) * dir;
     }
 
-    // Eski + yeni harman (CPM mantığı): A/D basılıyken saf Source air strafe (bhop hissi aynen eskisi gibi),
-    // sadece W basılıyken mouse ile hızı koruyarak dönüş, yürüme hızının altındaysan her yöne geri hızlanma.
     void AirMove(Vector3 wishDir, float wishSpeed, bool forwardOnly, float dt)
     {
         vel.y -= gravity * dt;
         lastFallSpeed = -vel.y;
-        if (wishSpeed < 0.1f) return; // tuşa basmıyorsan hız olduğu gibi korunur
+        if (wishSpeed < 0.1f) return;
 
         Vector3 hv = new Vector3(vel.x, 0, vel.z);
         float speed = hv.magnitude;
 
-        if (speed < wishSpeed) // hız kaybettiysen havada geri kazan
+        if (speed < wishSpeed)
             hv = Vector3.MoveTowards(hv, wishDir * wishSpeed, airControl * dt);
-        else if (forwardOnly)  // W + mouse: hız korunur, yön bakışa döner
-            hv = Vector3.RotateTowards(hv, wishDir, airControl / speed * dt, 0f);
+        else if (forwardOnly)
+            hv = Vector3.RotateTowards(hv, wishDir, airControl / Mathf.Max(speed, 0.001f) * dt, 0f);
         else
         {
-            // Source PM_AirAccelerate. Tek fark: S'e (harekete ters) basınca fren yumuşar, havada asılı kalmazsın.
             float dot = Vector3.Dot(hv, wishDir);
-            float brake = Mathf.Lerp(1f, airBrake, Mathf.InverseLerp(0.5f, 1f, -dot / speed));
+            float brake = speed > 0.001f ? Mathf.Lerp(1f, airBrake, Mathf.InverseLerp(0.5f, 1f, -dot / speed)) : 1f;
             float add = Mathf.Min(wishSpeed, airSpeedCap) - dot;
             if (add > 0) hv += wishDir * Mathf.Min(airAccel * wishSpeed * brake * dt, add);
         }
@@ -262,7 +255,7 @@ public class SpeedrunController : MonoBehaviour
     {
         grounded = false;
         groundNormal = Vector3.up;
-        if (launchTimer > 0 || vel.y > jumpSpeed * 0.5f) return; // fırlatılırken/yükselirken zemine yapışma
+        if (launchTimer > 0 || vel.y > jumpSpeed * 0.5f) return;
 
         float castDist = cc.height * 0.5f - cc.radius + cc.skinWidth + 0.05f;
         RaycastHit hit;
@@ -274,28 +267,24 @@ public class SpeedrunController : MonoBehaviour
             if (Vector3.Angle(n, Vector3.up) <= maxGroundAngle)
             {
                 grounded = true;
-                groundNormal = onSurface ? n : Vector3.up; // kenarda ray kaçtıysa düz say
+                groundNormal = onSurface ? n : Vector3.up;
             }
         }
     }
 
     void Play(AudioClip c, float vol = 1f) { if (sfx && c) sfx.PlayOneShot(c, vol); }
 
-    // Surf'ün kalbi: yüzeye doğru olan hızı sil (Source ClipVelocity). Hız rampa boyunca kayarak korunur.
     void OnControllerColliderHit(ControllerColliderHit hit)
     {
         float into = Vector3.Dot(vel, hit.normal);
         if (into < 0) vel -= hit.normal * into;
     }
 
-    // --- Slide / çömelme ---
-
     void StartSlide()
     {
         sliding = true;
         slideAirTimer = slideAirGrace;
         Play(slideClip);
-        // Cooldown dolmadıysa boost kısmi gelir: spam işe yaramaz ama slide asla "boş" hissettirmez
         float ready = 1f - Mathf.Clamp01(slideBoostTimer / slideBoostCooldown);
         vel += new Vector3(vel.x, 0, vel.z).normalized * (slideBoost * ready);
         slideBoostTimer = slideBoostCooldown;
@@ -305,7 +294,7 @@ public class SpeedrunController : MonoBehaviour
 
     void SlideMove(Vector3 wishDir, float dt)
     {
-        if (grounded) vel += Vector3.ProjectOnPlane(Vector3.down, groundNormal) * (gravity * dt); // yokuş aşağı hızlan, yukarı yavaşla
+        if (grounded) vel += Vector3.ProjectOnPlane(Vector3.down, groundNormal) * (gravity * dt);
         else vel.y -= gravity * dt;
 
         Vector3 hv = new Vector3(vel.x, 0, vel.z);
@@ -321,8 +310,6 @@ public class SpeedrunController : MonoBehaviour
 
     void UpdateCrouch(bool crouch, float dt)
     {
-        // Havada boy değişmez: havada yeniden boyutlanan kapsül titriyor ve inişte zemine gömülüyordu.
-        // Ctrl havada basılıysa inince slide başlar ve kapsül yerde küçülür (yer slide'ı sorunsuz çalışıyor).
         if (!grounded) return;
         float target = crouch ? crouchHeight : standHeight;
         if (!crouch && cc.height < standHeight - 0.01f)
@@ -331,9 +318,9 @@ public class SpeedrunController : MonoBehaviour
             RaycastHit hit;
             if (Physics.SphereCast(top, cc.radius * 0.95f, Vector3.up, out hit, standHeight - cc.height + 0.05f,
                                    ~0, QueryTriggerInteraction.Ignore))
-                target = cc.height; // kafanın üstü dolu, kalkma
+                target = cc.height;
         }
-        SetHeight(Mathf.MoveTowards(cc.height, target, dt * 12f)); // hızlı çömelme: slide anında hissedilir
+        SetHeight(Mathf.MoveTowards(cc.height, target, dt * 12f));
     }
 
     void SetHeight(float h)
@@ -342,20 +329,18 @@ public class SpeedrunController : MonoBehaviour
         cc.center = new Vector3(cc.center.x, feetY + h * 0.5f, cc.center.z);
     }
 
-    // --- Wall run ---
-
     void UpdateWallRun(float strafe, float forward, bool jumpHeld)
     {
         Vector3 c = transform.position + cc.center;
         float dist = cc.radius + wallCheckDist;
         RaycastHit hit;
         bool found = wallRunning
-            ? WallRay(c, -wallNormal, dist, out hit) // koşarken duvarı normalinden takip et: bakış serbest, kavisli duvar çalışır
+            ? WallRay(c, -wallNormal, dist, out hit)
             : (WallRay(c, transform.right, dist, out hit) || WallRay(c, -transform.right, dist, out hit))
-              && Vector3.Dot(hit.normal, lastWallNormal) < 0.7f; // aynı duvara geri yapışma, karşı duvara olur
+              && Vector3.Dot(hit.normal, lastWallNormal) < 0.7f;
 
-        float side = Mathf.Sign(Vector3.Dot(-hit.normal, transform.right)); // +1: duvar sağda
-        bool canRun = found && jumpHeld && HorizontalSpeed > wallRunMinSpeed && forward > 0 && strafe * side >= 0; // duvardan uzağa strafe = bırak
+        float side = Mathf.Sign(Vector3.Dot(-hit.normal, transform.right));
+        bool canRun = found && jumpHeld && HorizontalSpeed > wallRunMinSpeed && forward > 0 && strafe * side >= 0;
 
         if (wallRunning && !canRun)
         {
@@ -367,7 +352,7 @@ public class SpeedrunController : MonoBehaviour
             if (!wallRunning)
             {
                 wallRunning = true;
-                vel.y = Mathf.Clamp(vel.y, 1f, 4f); // düşüşü kes, hafif yukarı kavisle başla
+                vel.y = Mathf.Clamp(vel.y, 1f, 4f);
                 fovKick = 4f;
             }
             wallNormal = hit.normal;
@@ -387,13 +372,12 @@ public class SpeedrunController : MonoBehaviour
         if (Vector3.Dot(along, h) < 0) along = -along;
         float speed = h.magnitude;
         if (speed < wallRunSpeed) speed = Mathf.Min(speed + wallRunAccel * dt, wallRunSpeed);
-        float vy = vel.y - gravity * 0.1f * dt; // hafif yerçekimi: süre sınırı yok, duvarda istediğin kadar kal
-        vel = along * speed - wallNormal + Vector3.up * vy; // -wallNormal: dış kavisli duvarda temas kopmasın
+        float vy = vel.y - gravity * 0.1f * dt;
+        vel = along * speed - wallNormal + Vector3.up * vy;
     }
 
     void WallJump()
     {
-        // Titanfall tarzı: duvara giden hızı at, koşu yönünü koru + biraz hızlan + duvardan uzağa it
         Vector3 along = Vector3.ProjectOnPlane(new Vector3(vel.x, 0, vel.z), wallNormal);
         vel = along + along.normalized * wallJumpForward + wallNormal * wallJumpOut;
         vel.y = jumpSpeed;
@@ -403,19 +387,15 @@ public class SpeedrunController : MonoBehaviour
         fovKick = 3f;
     }
 
-    // --- Zone'lar ---
-
     static bool In(LayerMask m, Collider c) { return ((m.value >> c.gameObject.layer) & 1) != 0; }
 
     static float Value(ZoneSettings z, float fallback) { return z && z.value != 0 ? z.value : fallback; }
 
-    // Kapsülü hafif şişirip zone collider'larıyla çakıştırır: üstünde durma, yandan değme ve trigger'lar tek yoldan.
-    // true = oyuncu öldü.
     bool ApplyZones()
     {
         onBoost = false;
         speedLimit = float.MaxValue;
-        int mask = jumpLayers | boostLayers | slowLayers | killLayers | checkpointLayers;
+        int mask = jumpLayers | boostLayers | slowLayers | killLayers | checkpointLayers | nextLevelLayers;
         if (mask == 0) return false;
 
         Vector3 c = transform.position + cc.center;
@@ -423,12 +403,31 @@ public class SpeedrunController : MonoBehaviour
         int n = Physics.OverlapCapsuleNonAlloc(c + up, c - up, cc.radius + zoneReach, zoneHits, mask,
                                                QueryTriggerInteraction.Collide);
         bool onJumpPad = false;
+        Collider touchedBoost = null;
+
         for (int i = 0; i < n; i++)
         {
             Collider h = zoneHits[i];
             ZoneSettings z = h.GetComponentInParent<ZoneSettings>();
 
             if (In(killLayers, h)) { Respawn(); return true; }
+
+            if (In(nextLevelLayers, h) && !loadingNextLevel)
+            {
+                loadingNextLevel = true;
+                string sceneName = z ? z.nextSceneName : null;
+                if (!string.IsNullOrWhiteSpace(sceneName))
+                    SceneManager.LoadScene(sceneName);
+                else
+                {
+                    int nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
+                    if (nextIndex < SceneManager.sceneCountInBuildSettings)
+                        SceneManager.LoadScene(nextIndex);
+                    else
+                        Debug.LogWarning("SpeedrunController: NextLevel sahnesi bulunamadı (nextSceneName boş ve build index sonda).");
+                }
+                return true;
+            }
 
             if (In(checkpointLayers, h) && h != activeCheckpoint)
             {
@@ -439,62 +438,80 @@ public class SpeedrunController : MonoBehaviour
                 spawnYaw = sp ? sp.eulerAngles.y : transform.eulerAngles.y;
             }
 
-            if (In(slowLayers, h)) speedLimit = Mathf.Min(speedLimit, Value(z, defaultSlow)); // çakışırsa en düşük sınır
-
-            if (In(boostLayers, h))
-            {
-                Vector3 d = z && !z.usePadDirection ? vel : (z ? z.transform : h.transform).forward;
-                d.y = 0;
-                if (d.sqrMagnitude < 0.25f) d = transform.forward; // duruyorsan bakış yönü
-                onBoost = true;
-                boostDir = d.normalized;
-                boostTarget = Value(z, defaultBoost);
-                boostStartSpeed = Vector3.Dot(vel, boostDir); // sürtünmeden önceki hız, bkz. ApplyBoostAndSlow
-            }
+            // Slow zone sadece zemindeyken ve pad fırlatması aktif değilken hız sınırlar;
+            // zıplama pad'lerinin yoğun olduğu kısımda havada hızı kesmez.
+            if (In(slowLayers, h) && grounded && launchTimer <= 0f)
+                speedLimit = Mathf.Min(speedLimit, Value(z, defaultSlow));
 
             if (In(jumpLayers, h))
             {
                 onJumpPad = true;
-                if (h == activeJumpPad) continue; // üstünde dururken tekrar tetikleme, çıkıp girince tetiklenir
+                if (h == activeJumpPad) continue;
                 activeJumpPad = h;
                 vel.y = Value(z, defaultJump);
-                launchTimer = 0.15f; // zemine yapışma, yoksa kısa fırlatmalar yutulur
+                launchTimer = 0.15f;
                 grounded = sliding = wallRunning = false;
                 slideAirTimer = 0f;
                 coyoteTimer = jumpBufferTimer = 0;
                 fovKick = 8f;
             }
+
+            if (In(boostLayers, h) && launchTimer <= 0f)
+            {
+                touchedBoost = h;
+                Vector3 lookDir = transform.forward;
+                lookDir.y = 0;
+                if (lookDir.sqrMagnitude < 0.0001f) lookDir = Vector3.forward;
+                boostDir = lookDir.normalized;
+
+                if (activeBoostZone != h)
+                {
+                    activeBoostZone = h;
+                    float zoneSpeed = Value(z, defaultBoost);
+                    float entrySpeed = HorizontalSpeed;
+                    float extraAboveZone = Mathf.Max(0f, entrySpeed - zoneSpeed) * boostCarryFactor;
+                    boostGoalSpeed = Mathf.Max(zoneSpeed, entrySpeed) + extraAboveZone;
+                }
+                onBoost = true;
+            }
         }
+
+        if (touchedBoost == null) activeBoostZone = null;
         if (!onJumpPad) activeJumpPad = null;
         return false;
     }
 
     void ApplyBoostAndSlow(float dt)
     {
-        // Boost: pad yönündeki hızı hedefe çeker. Bu karenin sürtünmesinden önceki hızdan başlar ki sürtünme
-        // hedefe ulaşmayı engellemesin; hedefin üstündeysen dokunmaz.
-        // Sadece yerde: havada sürtünme yok, pad yönü strafe'le karışıp oyuncuyu yana savurur.
-        if (onBoost && grounded && boostStartSpeed < boostTarget)
+        if (onBoost && launchTimer <= 0f && (grounded || boostWorksInAir))
         {
-            float want = Mathf.MoveTowards(boostStartSpeed, boostTarget, boostAccel * dt);
-            float cur = Vector3.Dot(vel, boostDir);
-            if (want > cur) vel += boostDir * (want - cur);
+            Vector3 h = new Vector3(vel.x, 0, vel.z);
+            float currentSpeed = h.magnitude;
+            if (currentSpeed < boostGoalSpeed)
+            {
+                float nextSpeed = Mathf.MoveTowards(currentSpeed, boostGoalSpeed, boostAccel * dt);
+                Vector3 newHoriz = boostDir * nextSpeed;
+                vel.x = newHoriz.x;
+                vel.z = newHoriz.z;
+            }
         }
 
-        // Slow: sınırın üstündeki hızı (bhop/boost'tan gelen) yumuşakça erit. Kendi ivmen zaten wishSpeed'de sınırlı.
-        Vector3 h = new Vector3(vel.x, 0, vel.z);
-        float speed = h.magnitude;
+        // Slow: yalnızca yerde ve fırlatma penceresi dışındayken sınırın üstündeki hızı erit
+        if (!grounded || launchTimer > 0f || speedLimit == float.MaxValue) return;
+
+        Vector3 hSlow = new Vector3(vel.x, 0, vel.z);
+        float speed = hSlow.magnitude;
         if (speed > speedLimit)
         {
-            h *= Mathf.MoveTowards(speed, speedLimit, slowDecel * dt) / speed;
-            vel.x = h.x;
-            vel.z = h.z;
+            hSlow *= Mathf.MoveTowards(speed, speedLimit, slowDecel * dt) / speed;
+            vel.x = hSlow.x;
+            vel.z = hSlow.z;
         }
     }
 
     public void Respawn()
     {
-        cc.enabled = false; // CharacterController açıkken ışınlama yoksayılır
+        cc.enabled = false;
         transform.SetPositionAndRotation(spawnPos, Quaternion.Euler(0, spawnYaw, 0));
         SetHeight(standHeight);
         cc.enabled = true;
@@ -503,35 +520,29 @@ public class SpeedrunController : MonoBehaviour
         camClipDist = -1f;
         sliding = wallRunning = false;
         lastWallNormal = Vector3.zero;
-        activeJumpPad = null;
+        activeJumpPad = activeBoostZone = null;
     }
 
-    // Editör "Play From Scene Camera" için: göz bu noktaya, bakış bu yöne gelecek şekilde başlat. R de buraya döner.
     public void TeleportToEye(Vector3 eye, float yaw, float pitchDeg)
     {
-        spawnPos = startPos = eye - Vector3.up * (feetY + standHeight - 0.1f); // UpdateCamera'daki göz yüksekliği
+        spawnPos = startPos = eye - Vector3.up * (feetY + standHeight - 0.1f);
         spawnYaw = startYaw = yaw;
         Respawn();
         pitch = Mathf.Clamp(pitchDeg, -89f, 89f);
     }
 
-    // --- Kamera ---
-
     void UpdateCamera(float strafe, float dt)
     {
         float hSpeed = HorizontalSpeed;
 
-        // Head bob: yerde koşarken ve wall run'da, adım hızına bağlı.
         bool stepping = ((grounded && !sliding) || wallRunning) && hSpeed > 1f;
         bobWeight = Mathf.Lerp(bobWeight, stepping ? Mathf.Clamp01(hSpeed / maxSpeed) : 0f, dt * 10f);
         bobTimer += dt * Mathf.Min(hSpeed, maxSpeed * 1.5f) * bobStepsPerMeter * Mathf.PI;
         Vector3 bob = new Vector3(Mathf.Cos(bobTimer) * 0.5f, -Mathf.Abs(Mathf.Sin(bobTimer)), 0) * (bobAmount * bobWeight);
 
-        // İniş yayı
         landVel += (-landOffset * 150f - landVel * 15f) * dt;
-        landOffset = Mathf.Clamp(landOffset + landVel * dt, -0.3f, 0.25f); // sert iniş + slide'da kamera yere kadar çökmesin
+        landOffset = Mathf.Clamp(landOffset + landVel * dt, -0.3f, 0.25f);
 
-        // Slide titremesi (merkezlenmiş PerlinNoise + ölçek çarpımı)
         Vector3 shake = Vector3.zero;
         if (sliding)
         {
@@ -545,10 +556,9 @@ public class SpeedrunController : MonoBehaviour
         wallPush = Mathf.MoveTowards(wallPush, wallRunning ? 1f : 0f, dt * 6f);
         Vector3 away = transform.InverseTransformDirection(wallNormal) * (wallCamOffset * wallPush);
         Vector3 lp = eye + bob + shake + Vector3.up * landOffset + away;
-        lp.y = Mathf.Max(lp.y, feetY + crouchHeight * 0.6f); // göz, ne olursa olsun ayakların bu kadar üstünde kalır
+        lp.y = Mathf.Max(lp.y, feetY + crouchHeight * 0.6f);
         cam.localPosition = lp;
 
-        // Kamera hiçbir zaman geometrinin içine girmesin: gövde merkezinden kameraya küre at, çarparsa yumuşak dur.
         Vector3 o = transform.position + cc.center;
         Vector3 delta = cam.position - o;
         float desiredDist = delta.magnitude;
@@ -565,12 +575,10 @@ public class SpeedrunController : MonoBehaviour
             cam.position = o + (delta / desiredDist) * camClipDist;
         }
 
-        // Yatış: strafe'e hafif, slide'da fazla, wall run'da duvardan uzağa.
         float rollTarget = -strafe * strafeTilt + (sliding ? slideTilt : 0f) + (wallRunning ? wallSide * wallRunTilt : 0f);
         roll = Mathf.Lerp(roll, rollTarget, dt * 8f);
         cam.localRotation = Quaternion.Euler(pitch, 0, roll);
 
-        // FOV: hızla açılır (ease-out) + kısa tekmeler. Toplam hız: düşerken de hızlı hissettirsin.
         float speed = vel.magnitude;
         fovKick = Mathf.Lerp(fovKick, 0, dt * 4f);
         float s = Mathf.InverseLerp(maxSpeed, maxSpeed * 3f, speed);
@@ -593,6 +601,6 @@ public class SpeedrunController : MonoBehaviour
         GUI.Label(new Rect(Screen.width / 2 - 150, 20, 300, 34), Fmt(runTime));
         if (splitTime > 0) GUI.Label(new Rect(Screen.width / 2 - 150, 52, 300, 34), "CP " + Fmt(splitTime));
         GUI.Label(new Rect(Screen.width / 2 - 150, Screen.height - 60, 300, 34),
-                  $"{HorizontalSpeed / 0.0254f:0} u/s  ({HorizontalSpeed:0.0} m/s)"); // 1 Source birimi ≈ 2.54 cm
+                  $"{HorizontalSpeed / 0.0254f:0} u/s  ({HorizontalSpeed:0.0} m/s)");
     }
 }

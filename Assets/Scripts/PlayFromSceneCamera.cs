@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEngine;
 
 // Unreal'daki "Play From Here" gibi: Scene görünümünün kamerası neredeyse oyun orada başlar.
-// Kullanım: Tools > Play From Scene Camera (Ctrl/Cmd+Alt+P). Bu dosya Assets/Editor altında olmalı.
+// Kullanım: Tools > Play From Scene Camera (1). Bu dosya Assets/Editor altında olmalı.
 [InitializeOnLoad]
 static class PlayFromSceneCamera
 {
@@ -11,7 +11,7 @@ static class PlayFromSceneCamera
 
     static PlayFromSceneCamera() { EditorApplication.playModeStateChanged += OnState; }
 
-    [MenuItem("Tools/Play From Scene Camera %&p")]
+    [MenuItem("Tools/Play From Scene Camera _1")]
     static void Play()
     {
         SceneView sv = SceneView.lastActiveSceneView;
