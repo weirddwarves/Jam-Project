@@ -21,6 +21,7 @@ public class MainMenu : MonoBehaviour
 
     [Header("UI")]
     public TMP_Text titleText;
+    public TMP_Text leaderboardText;   // seçili bölümün sıralaması
     public Image background;       // arka plan Image'ı (panel)
     public Button leftButton, rightButton, playButton, quitButton;
 
@@ -107,13 +108,16 @@ public class MainMenu : MonoBehaviour
     void Refresh()
     {
         titleText.text = levels[index].title;
+        if (leaderboardText) leaderboardText.text = Leaderboard.Text((index + 1).ToString()); // sahne adları "1".."5"
         leftButton.interactable = index > 0;
         rightButton.interactable = index < levels.Length - 1;
     }
 
     void Play()
     {
-        SceneManager.LoadScene((index + 1).ToString()); // sahne adları "1", "2", ... "5"
+        string scene = (index + 1).ToString(); // sahne adları "1", "2", ...
+        if (Application.CanStreamedLevelBeLoaded(scene)) SceneManager.LoadScene(scene);
+        else Debug.LogError($"MainMenu: \"{scene}\" adlı sahne yok. Sahnenin adı tam olarak {scene} olmalı ve File > Build Settings'e eklenmeli.", this);
     }
 
     void Quit()

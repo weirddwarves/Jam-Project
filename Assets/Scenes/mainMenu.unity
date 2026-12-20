@@ -203,8 +203,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 120
-  m_fontSizeBase: 120
+  m_fontSize: 64
+  m_fontSizeBase: 64
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -863,17 +863,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
   levels:
-  - title: Level 1
+  - title: 1
     background: {fileID: 9178056763432968413, guid: a7fba31ad0905f14ba1efefb8178b2d0, type: 3}
-  - title: Level 2
+  - title: 2
     background: {fileID: 8066415912786634215, guid: 2abdfe3ebe12487478ce275c702de5a2, type: 3}
-  - title: Level 3
+  - title: 3
     background: {fileID: -2557215407212245141, guid: a4f9709d0350ff141aa2645171e18186, type: 3}
-  - title: Level 4
+  - title: 4
     background: {fileID: -4036274441209530319, guid: 9593fc7a862f5e6479500819627b42ed, type: 3}
-  - title: Level 5
+  - title: 5
     background: {fileID: 4130640169021434097, guid: 4a2dab53f5004644b9fcc30e0412a701, type: 3}
+  - title: 6
+    background: {fileID: 3465286685962602723, guid: 7e4309b1a3028fc4e9925e14d6947e13, type: 3}
   titleText: {fileID: 170706822}
+  leaderboardText: {fileID: 1178725683}
   background: {fileID: 779220746}
   leftButton: {fileID: 1630833852}
   rightButton: {fileID: 1133615732}
@@ -1174,8 +1177,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 108}
-  m_SizeDelta: {x: 244.7159, y: 50}
+  m_AnchoredPosition: {x: -574, y: 301}
+  m_SizeDelta: {x: 640.7892, y: 382.7837}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1178725683
 MonoBehaviour:
@@ -1232,7 +1235,7 @@ MonoBehaviour:
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
