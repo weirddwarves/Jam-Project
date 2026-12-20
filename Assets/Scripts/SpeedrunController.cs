@@ -171,11 +171,12 @@ public class SpeedrunController : MonoBehaviour
         if (grounded && crouchHeld && !sliding && HorizontalSpeed > slideStartSpeed) StartSlide();
         if (sliding && (!crouchHeld || slideAirTimer <= 0f || HorizontalSpeed < slideEndSpeed)) sliding = false;
 
+        // Klasik wall run: Space basılı = duvarda koş, bırak = duvardan zıpla
         if (grounded) { wallRunning = false; lastWallNormal = Vector3.zero; }
-        else UpdateWallRun(strafe, forward);
+        else if (wallRunning && Input.GetButtonUp("Jump")) WallJump();
+        else UpdateWallRun(strafe, forward, Input.GetButton("Jump"));
 
-        if (wallRunning && jumpBufferTimer > 0) WallJump(); // duvarda basılı tutmak değil, basmak gerekir
-        else if (jump && coyoteTimer > 0)
+        if (!wallRunning && jump && coyoteTimer > 0)
         {
             vel.y = jumpSpeed; // zıplanan karede sürtünme yok: bhop'ta hız bu yüzden korunur
             landVel += jumpKick;
@@ -338,7 +339,7 @@ public class SpeedrunController : MonoBehaviour
 
     // --- Wall run ---
 
-    void UpdateWallRun(float strafe, float forward)
+    void UpdateWallRun(float strafe, float forward, bool jumpHeld)
     {
         Vector3 c = transform.position + cc.center;
         float dist = cc.radius + wallCheckDist;
@@ -349,7 +350,7 @@ public class SpeedrunController : MonoBehaviour
               && Vector3.Dot(hit.normal, lastWallNormal) < 0.7f; // aynı duvara geri yapışma, karşı duvara olur
 
         float side = Mathf.Sign(Vector3.Dot(-hit.normal, transform.right)); // +1: duvar sağda
-        bool canRun = found && HorizontalSpeed > wallRunMinSpeed && forward > 0 && strafe * side >= 0; // duvardan uzağa strafe = bırak
+        bool canRun = found && jumpHeld && HorizontalSpeed > wallRunMinSpeed && forward > 0 && strafe * side >= 0; // duvardan uzağa strafe = bırak
 
         if (wallRunning && !canRun)
         {
@@ -586,9 +587,6 @@ public class SpeedrunController : MonoBehaviour
         GUI.skin.label.alignment = TextAnchor.UpperCenter;
         GUI.Label(new Rect(Screen.width / 2 - 150, 20, 300, 34), Fmt(runTime));
         if (splitTime > 0) GUI.Label(new Rect(Screen.width / 2 - 150, 52, 300, 34), "CP " + Fmt(splitTime));
-        if (wallRunning) // wall jump basmakla olur, basılı tutmakla olmaz: oyuncuya göster
-            GUI.Label(new Rect(Screen.width / 2 - 200, Screen.height / 2 + 80, 400, 34),
-                      Input.GetButton("Jump") ? "Space'i bırak, sonra tekrar bas: duvardan zıpla" : "SPACE: duvardan zıpla");
         GUI.Label(new Rect(Screen.width / 2 - 150, Screen.height - 60, 300, 34),
                   $"{HorizontalSpeed / 0.0254f:0} u/s  ({HorizontalSpeed:0.0} m/s)"); // 1 Source birimi ≈ 2.54 cm
     }
