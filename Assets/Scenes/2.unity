@@ -2547,7 +2547,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 0
-  boostMultiplier: 1
+  boostMultiplier: 2
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!1 &2002388402
