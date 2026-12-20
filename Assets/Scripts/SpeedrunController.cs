@@ -67,6 +67,7 @@ public class SpeedrunController : MonoBehaviour
     public float defaultSlow = 3f;     // slow hız sınırı (m/s)
     public float slowDecel = 30f;      // sınırın üstündeki hız ne hızlı erir (m/s²)
     public float zoneReach = 0.15f;    // zone'a bu kadar yakınken de değmiş sayılır
+    public LevelEndPanel endPanel;     // NextLevel'a değince açılan panel; boşsa direkt sonraki bölüme geçer
 
     [Header("Kamera hissi")]
     public float baseFov = 75f;        // Unity FOV dikeydir: 75 ≈ 106 yatay (16:9)
@@ -96,7 +97,7 @@ public class SpeedrunController : MonoBehaviour
     Collider activeJumpPad, activeCheckpoint, activeBoostZone;
     Vector3 spawnPos;
     float spawnYaw;
-    bool onBoost, loadingNextLevel;
+    bool onBoost, loadingNextLevel, finished;
     Vector3 boostDir;
     float boostGoalSpeed;
     float speedLimit; // slow zone sınırı, yoksa float.MaxValue
@@ -133,6 +134,7 @@ public class SpeedrunController : MonoBehaviour
 
     void Update()
     {
+        if (finished) return; // bölüm bitti: panel açık, isim yazarken R/Space vb. oyunu etkilemesin
         float dt = Mathf.Min(Time.deltaTime, 0.033f);
         if (Input.GetKeyDown(KeyCode.R))
         {
@@ -415,17 +417,20 @@ public class SpeedrunController : MonoBehaviour
             if (In(nextLevelLayers, h) && !loadingNextLevel)
             {
                 loadingNextLevel = true;
+                System.Action next = null; // sonraki bölümü yükler; son bölümse null
                 string sceneName = z ? z.nextSceneName : null;
-                if (!string.IsNullOrWhiteSpace(sceneName))
-                    SceneManager.LoadScene(sceneName);
-                else
+                int nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
+                if (!string.IsNullOrWhiteSpace(sceneName)) next = () => SceneManager.LoadScene(sceneName);
+                else if (nextIndex < SceneManager.sceneCountInBuildSettings) next = () => SceneManager.LoadScene(nextIndex);
+
+                if (endPanel)
                 {
-                    int nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
-                    if (nextIndex < SceneManager.sceneCountInBuildSettings)
-                        SceneManager.LoadScene(nextIndex);
-                    else
-                        Debug.LogWarning("SpeedrunController: NextLevel sahnesi bulunamadı (nextSceneName boş ve build index sonda).");
+                    finished = true;
+                    running = false; // süre durur
+                    endPanel.Show(runTime, next);
                 }
+                else if (next != null) next();
+                else Debug.LogWarning("SpeedrunController: NextLevel sahnesi bulunamadı (nextSceneName boş ve build index sonda).");
                 return true;
             }
 
