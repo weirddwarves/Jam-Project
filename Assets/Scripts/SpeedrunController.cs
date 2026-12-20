@@ -469,8 +469,9 @@ public class SpeedrunController : MonoBehaviour
                     activeBoostZone = h;
                     float zoneSpeed = Value(z, defaultBoost);
                     float entrySpeed = HorizontalSpeed;
+                    float mult = (z && z.boostMultiplier > 0f) ? z.boostMultiplier : 1f;
                     float extraAboveZone = Mathf.Max(0f, entrySpeed - zoneSpeed) * boostCarryFactor;
-                    boostGoalSpeed = Mathf.Max(zoneSpeed, entrySpeed) + extraAboveZone;
+                    boostGoalSpeed = (Mathf.Max(zoneSpeed, entrySpeed) + extraAboveZone) * mult;
                 }
                 onBoost = true;
             }

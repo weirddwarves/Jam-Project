@@ -17,8 +17,8 @@ public class ZoneSettings : MonoBehaviour
     public float value;
 
     [Header("Boost (Layer: Boost)")]
-    [Tooltip("Zone hızının üstünde girenlerin ekstra hızına eklenecek düz katkı (m/s). Genelde 0 kalabilir.")]
-    public float boostBonusSpeed = 0f;
+    [Tooltip("Boost hedef hızına uygulanacak çarpan/katlaç (1 = değişmez, 1.25 = %25 daha fazla).")]
+    public float boostMultiplier = 1f;
 
     [Header("Checkpoint (Layer: Checkpoint)")]
     [Tooltip("Doğma noktası. Boşsa değdiğin yerde doğarsın.")]

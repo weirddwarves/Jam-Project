@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 164407502}
   - component: {fileID: 164407501}
   - component: {fileID: 164407505}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Cube (48)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -226,7 +226,7 @@ Transform:
   m_GameObject: {fileID: 164407500}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -55.4, y: 5.11, z: -437.2}
+  m_LocalPosition: {x: -55.4, y: 5.11, z: -433.9}
   m_LocalScale: {x: 33.39935, y: 0.97866404, z: 30.513992}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -245,7 +245,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 0
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 5
 --- !u!1 &165867196
@@ -354,7 +354,7 @@ Transform:
   m_GameObject: {fileID: 165867196}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -53.54, y: 5.11, z: -301.2}
+  m_LocalPosition: {x: -53.54, y: 5.11, z: -297.9}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -929,7 +929,7 @@ Transform:
   m_GameObject: {fileID: 461699204}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -53.54, y: 5.11, z: -315.7}
+  m_LocalPosition: {x: -53.54, y: 5.11, z: -312.4}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1153,7 +1153,7 @@ Transform:
   m_GameObject: {fileID: 476635495}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -64.3, y: 5.11, z: -386.1}
+  m_LocalPosition: {x: -64.3, y: 5.11, z: -382.8}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1377,7 +1377,7 @@ Transform:
   m_GameObject: {fileID: 554046742}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -64.3, y: 5.11, z: -357.7}
+  m_LocalPosition: {x: -64.3, y: 5.11, z: -354.4}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1601,7 +1601,7 @@ Transform:
   m_GameObject: {fileID: 582150003}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -64.3, y: 5.11, z: -372.6}
+  m_LocalPosition: {x: -64.3, y: 5.11, z: -369.3}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2265,7 +2265,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &835850089
@@ -2394,7 +2394,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &863677430
@@ -2596,7 +2596,7 @@ Transform:
   m_GameObject: {fileID: 973894037}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -53.54, y: 5.11, z: -330.6}
+  m_LocalPosition: {x: -53.54, y: 5.11, z: -327.3}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3195,7 +3195,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &1530476987
@@ -3397,7 +3397,7 @@ Transform:
   m_GameObject: {fileID: 1557091571}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -53.54, y: 5.11, z: -344.1}
+  m_LocalPosition: {x: -53.54, y: 5.11, z: -340.8}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3683,7 +3683,7 @@ Transform:
   m_GameObject: {fileID: 1698484594}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -55.4, y: 5.11, z: -412.8}
+  m_LocalPosition: {x: -55.4, y: 5.11, z: -409.49997}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3907,7 +3907,7 @@ Transform:
   m_GameObject: {fileID: 1873109238}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -55.4, y: 5.11, z: -399.3}
+  m_LocalPosition: {x: -55.4, y: 5.11, z: -395.99997}
   m_LocalScale: {x: 10.247521, y: 0.30027175, z: 9.362242}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3946,7 +3946,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &1878411159

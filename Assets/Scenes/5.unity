@@ -824,7 +824,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 30
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &366847568
@@ -1192,7 +1192,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &477381136
@@ -2335,7 +2335,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &1196662318
@@ -2912,7 +2912,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &1478226504
@@ -3041,7 +3041,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &1500036599
@@ -3549,9 +3549,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 0
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
-  nextSceneName: 
+  nextSceneName: 6
 --- !u!1 &1718027668
 GameObject:
   m_ObjectHideFlags: 0
@@ -3921,7 +3921,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &1966903988
@@ -4050,7 +4050,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 20
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &2050186689
@@ -4291,7 +4291,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneSettings
   value: 25
-  boostBonusSpeed: 0
+  boostMultiplier: 1
   spawnPoint: {fileID: 0}
   nextSceneName: 
 --- !u!65 &2134947965
