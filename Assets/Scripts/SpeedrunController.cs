@@ -47,6 +47,9 @@ public class SpeedrunController : MonoBehaviour
     public float wallRunAccel = 10f;
     public float wallJumpOut = 6f;      // duvardan uzağa itiş
     public float wallJumpForward = 4f;  // koşu yönünde ek hız: duvarın ötesine uçarsın
+    public float wallCoyoteTime = 0.16f; // duvar koşusu bittikten sonra wall jump toleransı
+    public float wallJumpCooldown = 0.14f; // zıplama sonrası aynı duvara geri yapışmayı önleme
+    [Range(0f, 1f)] public float wallJumpLookAssist = 0.35f; // 0: sadece duvar normali, 1: bakış yönüne güçlü çekim
     public float wallCamOffset = 0.5f;  // wall run'da kamera duvardan bu kadar uzaklaşır (içine girmesin)
     public float wallCheckDist = 0.4f;
     public float wallRunTilt = 12f;
@@ -89,9 +92,10 @@ public class SpeedrunController : MonoBehaviour
     bool grounded, sliding, wallRunning;
     float pitch, roll, standHeight, feetY;
     float jumpBufferTimer, coyoteTimer, slideAirTimer, slideBoostTimer, launchTimer, lastFallSpeed;
+    float wallCoyoteTimer, wallJumpCdTimer;
 
-    Vector3 wallNormal, lastWallNormal;
-    float wallSide;
+    Vector3 wallNormal, lastWallNormal, coyoteWallNormal;
+    float wallSide, coyoteWallSide;
 
     readonly Collider[] zoneHits = new Collider[16];
     Collider activeJumpPad, activeCheckpoint, activeBoostZone;
@@ -156,6 +160,9 @@ public class SpeedrunController : MonoBehaviour
 
         launchTimer -= dt;
         slideBoostTimer -= dt;
+        wallCoyoteTimer -= dt;
+        wallJumpCdTimer -= dt;
+
         bool wasGrounded = grounded;
         CheckGround();
         if (ApplyZones()) return;
@@ -175,11 +182,29 @@ public class SpeedrunController : MonoBehaviour
         if (grounded && crouchHeld && !sliding && HorizontalSpeed > slideStartSpeed) StartSlide();
         if (sliding && (!crouchHeld || slideAirTimer <= 0f || HorizontalSpeed < slideEndSpeed)) sliding = false;
 
-        if (grounded) { wallRunning = false; lastWallNormal = Vector3.zero; }
-        else if (wallRunning && Input.GetButtonUp("Jump")) WallJump();
-        else UpdateWallRun(strafe, forward, Input.GetButton("Jump"));
+        bool didWallJump = false;
+        if (grounded)
+        {
+            wallRunning = false;
+            wallCoyoteTimer = 0f;
+            lastWallNormal = Vector3.zero;
+        }
+        else
+        {
+            if (wallJumpCdTimer <= 0f)
+                UpdateWallRun(strafe, forward, Input.GetButton("Jump"));
 
-        if (!wallRunning && jump && coyoteTimer > 0)
+            bool jumpTrigger = Input.GetButtonDown("Jump") || Input.GetButtonUp("Jump") || jumpBufferTimer > 0f;
+            if (wallJumpCdTimer <= 0f && jumpTrigger && (wallRunning || wallCoyoteTimer > 0f))
+            {
+                Vector3 n = wallRunning ? wallNormal : coyoteWallNormal;
+                float side = wallRunning ? wallSide : coyoteWallSide;
+                WallJump(n, side);
+                didWallJump = true;
+            }
+        }
+
+        if (!wallRunning && !didWallJump && jump && coyoteTimer > 0)
         {
             vel.y = jumpSpeed;
             landVel += jumpKick;
@@ -341,7 +366,7 @@ public class SpeedrunController : MonoBehaviour
             : (WallRay(c, transform.right, dist, out hit) || WallRay(c, -transform.right, dist, out hit))
               && Vector3.Dot(hit.normal, lastWallNormal) < 0.7f;
 
-        float side = Mathf.Sign(Vector3.Dot(-hit.normal, transform.right));
+        float side = found ? Mathf.Sign(Vector3.Dot(-hit.normal, transform.right)) : 0f;
         bool canRun = found && jumpHeld && HorizontalSpeed > wallRunMinSpeed && forward > 0 && strafe * side >= 0;
 
         if (wallRunning && !canRun)
@@ -359,6 +384,9 @@ public class SpeedrunController : MonoBehaviour
             }
             wallNormal = hit.normal;
             wallSide = side;
+            coyoteWallNormal = wallNormal;
+            coyoteWallSide = wallSide;
+            wallCoyoteTimer = wallCoyoteTime;
         }
     }
 
@@ -378,15 +406,32 @@ public class SpeedrunController : MonoBehaviour
         vel = along * speed - wallNormal + Vector3.up * vy;
     }
 
-    void WallJump()
+    void WallJump(Vector3 n, float side)
     {
-        Vector3 along = Vector3.ProjectOnPlane(new Vector3(vel.x, 0, vel.z), wallNormal);
-        vel = along + along.normalized * wallJumpForward + wallNormal * wallJumpOut;
-        vel.y = jumpSpeed;
-        lastWallNormal = wallNormal;
+        if (n.sqrMagnitude < 0.001f) n = -transform.right;
+
+        Vector3 horizVel = new Vector3(vel.x, 0, vel.z);
+        Vector3 along = Vector3.ProjectOnPlane(horizVel, n);
+        if (along.sqrMagnitude < 0.01f)
+            along = Vector3.ProjectOnPlane(transform.forward, n).normalized * wallRunMinSpeed;
+
+        Vector3 lookHoriz = new Vector3(transform.forward.x, 0, transform.forward.z);
+        if (lookHoriz.sqrMagnitude < 0.0001f) lookHoriz = along;
+        lookHoriz.Normalize();
+
+        Vector3 pushDir = Vector3.Lerp(n, lookHoriz, wallJumpLookAssist).normalized;
+        vel = along + along.normalized * wallJumpForward + pushDir * wallJumpOut;
+        vel.y = Mathf.Max(vel.y * 0.35f, jumpSpeed);
+
+        lastWallNormal = n;
+        wallSide = side;
         wallRunning = false;
-        jumpBufferTimer = coyoteTimer = 0;
-        fovKick = 3f;
+        wallCoyoteTimer = 0f;
+        wallJumpCdTimer = wallJumpCooldown;
+        jumpBufferTimer = coyoteTimer = 0f;
+        landVel += jumpKick * 0.7f;
+        fovKick = 4.5f;
+        Play(jumpClip, 0.8f);
     }
 
     static bool In(LayerMask m, Collider c) { return ((m.value >> c.gameObject.layer) & 1) != 0; }
@@ -522,10 +567,10 @@ public class SpeedrunController : MonoBehaviour
         SetHeight(standHeight);
         cc.enabled = true;
         vel = Vector3.zero;
-        pitch = landOffset = landVel = fovKick = lastFallSpeed = launchTimer = slideAirTimer = 0;
+        pitch = landOffset = landVel = fovKick = lastFallSpeed = launchTimer = slideAirTimer = wallCoyoteTimer = wallJumpCdTimer = 0;
         camClipDist = -1f;
         sliding = wallRunning = false;
-        lastWallNormal = Vector3.zero;
+        lastWallNormal = coyoteWallNormal = Vector3.zero;
         activeJumpPad = activeBoostZone = null;
     }
 
