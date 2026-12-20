@@ -444,6 +444,15 @@ public class SpeedrunController : MonoBehaviour
         activeJumpPad = null;
     }
 
+    // Editör "Play From Scene Camera" için: göz bu noktaya, bakış bu yöne gelecek şekilde başlat. R de buraya döner.
+    public void TeleportToEye(Vector3 eye, float yaw, float pitchDeg)
+    {
+        spawnPos = startPos = eye - Vector3.up * (feetY + standHeight - 0.1f); // UpdateCamera'daki göz yüksekliği
+        spawnYaw = startYaw = yaw;
+        Respawn();
+        pitch = Mathf.Clamp(pitchDeg, -89f, 89f);
+    }
+
     // --- Kamera ---
 
     void UpdateCamera(float strafe, float dt)
