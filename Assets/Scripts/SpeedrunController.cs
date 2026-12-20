@@ -10,35 +10,36 @@ public class SpeedrunController : MonoBehaviour
     public float sensitivity = 2f;
 
     [Header("Hareket (m/s) - parantezde CS:S karşılığı")]
-    public float maxSpeed = 7f;        // 250u
-    public float groundAccel = 10f;    // sv_accelerate
-    public float airAccel = 12f;       // sv_airaccelerate: bhop 12, surf 100-150
-    public float airSpeedCap = 0.8f;   // 30u: air strafe ile hız kazanmanın sırrı
-    public float friction = 5f;
-    public float stopSpeed = 2.5f;
-    public float gravity = 20f;
-    public float jumpSpeed = 7.5f;
+    public float maxSpeed = 10f;        // 250u
+    public float groundAccel = 14f;    // sv_accelerate
+    public float airAccel = 14f;       // sv_airaccelerate: bhop 12, surf 100-150
+    public float airSpeedCap = 1.1f;   // 30u: air strafe ile hız kazanmanın sırrı
+    public float friction = 6f;
+    public float stopSpeed = 3.5f;
+    public float gravity = 28f;
+    public float jumpSpeed = 9f;
     public bool autoBhop = true;       // tuşu basılı tut = her inişte zıpla
     public float maxGroundAngle = 45f; // daha dik yüzey = surf rampası
     public float jumpBuffer = 0.12f;   // yere değmeden az önce basılan zıplamayı hatırla
     public float coyoteTime = 0.1f;    // kenardan çıktıktan kısa süre sonra da zıplayabil
 
     [Header("Slide (Ctrl / C)")]
-    public float slideStartSpeed = 5f;
-    public float slideBoost = 4f;
+    public float slideStartSpeed = 7f;
+    public float slideBoost = 6f;
     public float slideBoostCooldown = 1f;
     public float slideFriction = 0.6f;
-    public float slideEndSpeed = 3f;
+    public float slideEndSpeed = 4f;
     public float slideSteer = 2f;
     public float crouchHeight = 1f;
-    public float crouchSpeed = 3.5f;
+    public float crouchSpeed = 5f;
 
     [Header("Wall run")]
-    public float wallRunMinSpeed = 5f;
-    public float wallRunSpeed = 9f;     // W ile bu hıza kadar hızlanır, üstündeysen hız korunur
-    public float wallRunAccel = 6f;
-    public float maxWallRunTime = 1.6f; // yerçekimi bu sürede tam güce çıkar: kavisli koşu
-    public float wallJumpOut = 6f;
+    public float wallRunMinSpeed = 7f;
+    public float wallRunSpeed = 13f;     // W ile bu hıza kadar hızlanır, üstündeysen hız korunur
+    public float wallRunAccel = 10f;
+    public float wallJumpOut = 6f;      // duvardan uzağa itiş
+    public float wallJumpForward = 4f;  // koşu yönünde ek hız: duvarın ötesine uçarsın
+    public float wallCamOffset = 0.5f;  // wall run'da kamera duvardan bu kadar uzaklaşır (içine girmesin)
     public float wallCheckDist = 0.4f;
     public float wallRunTilt = 12f;
     public LayerMask wallRunLayers;    // sadece bu layer'larda wall run olur; boşsa "WallRun" layer'ı aranır
@@ -49,9 +50,9 @@ public class SpeedrunController : MonoBehaviour
     public LayerMask slowLayers;
     public LayerMask killLayers;
     public LayerMask checkpointLayers;
-    public float defaultJump = 14f;    // fırlatma hızı (m/s)
-    public float defaultBoost = 20f;   // boost hedef hızı (m/s)
-    public float boostAccel = 50f;     // boost hedefe ne hızlı çeker (m/s²)
+    public float defaultJump = 18f;    // fırlatma hızı (m/s)
+    public float defaultBoost = 28f;   // boost hedef hızı (m/s)
+    public float boostAccel = 70f;     // boost hedefe ne hızlı çeker (m/s²)
     public float defaultSlow = 3f;     // slow hız sınırı (m/s)
     public float slowDecel = 30f;      // sınırın üstündeki hız ne hızlı erir (m/s²)
     public float zoneReach = 0.15f;    // zone'a bu kadar yakınken de değmiş sayılır
@@ -78,7 +79,7 @@ public class SpeedrunController : MonoBehaviour
     float jumpBufferTimer, coyoteTimer, slideBoostTimer, launchTimer, lastFallSpeed;
 
     Vector3 wallNormal, lastWallNormal;
-    float wallSide, wallRunTimer;
+    float wallSide;
 
     readonly Collider[] zoneHits = new Collider[16];
     Collider activeJumpPad, activeCheckpoint;
@@ -94,6 +95,7 @@ public class SpeedrunController : MonoBehaviour
     Vector3 startPos;
     float startYaw;
 
+    float wallPush;
     float bobTimer, bobWeight, landOffset, landVel, fovKick;
 
     float HorizontalSpeed => new Vector3(vel.x, 0, vel.z).magnitude;
@@ -113,7 +115,7 @@ public class SpeedrunController : MonoBehaviour
         if (!cam) { Debug.LogError("SpeedrunController: kamera yok, 'cam' alanına sürükle.", this); enabled = false; return; }
         if (!cam.IsChildOf(transform)) cam.SetParent(transform, false); // ayrı kamera karakteri takip etmez
         camComp = cam.GetComponent<Camera>();
-        if (camComp) camComp.fieldOfView = baseFov;
+        if (camComp) { camComp.fieldOfView = baseFov; camComp.nearClipPlane = 0.05f; } // duvara yapışınca near clip kesmesin
     }
 
     void Update()
@@ -295,7 +297,7 @@ public class SpeedrunController : MonoBehaviour
         float side = Mathf.Sign(Vector3.Dot(-hit.normal, transform.right)); // +1: duvar sağda
         bool canRun = found && HorizontalSpeed > wallRunMinSpeed && forward > 0 && strafe * side >= 0; // duvardan uzağa strafe = bırak
 
-        if (wallRunning && (!canRun || wallRunTimer > maxWallRunTime))
+        if (wallRunning && !canRun)
         {
             wallRunning = false;
             lastWallNormal = wallNormal;
@@ -305,7 +307,6 @@ public class SpeedrunController : MonoBehaviour
             if (!wallRunning)
             {
                 wallRunning = true;
-                wallRunTimer = 0;
                 vel.y = Mathf.Clamp(vel.y, 1f, 4f); // düşüşü kes, hafif yukarı kavisle başla
                 fovKick = 4f;
             }
@@ -321,20 +322,20 @@ public class SpeedrunController : MonoBehaviour
 
     void WallRunMove(float dt)
     {
-        wallRunTimer += dt;
         Vector3 along = Vector3.Cross(wallNormal, Vector3.up).normalized;
         Vector3 h = new Vector3(vel.x, 0, vel.z);
         if (Vector3.Dot(along, h) < 0) along = -along;
         float speed = h.magnitude;
         if (speed < wallRunSpeed) speed = Mathf.Min(speed + wallRunAccel * dt, wallRunSpeed);
-        float t = wallRunTimer / maxWallRunTime;
-        float vy = vel.y - gravity * Mathf.Lerp(0.1f, 1f, t * t) * dt;
+        float vy = vel.y - gravity * 0.1f * dt; // hafif yerçekimi: süre sınırı yok, duvarda istediğin kadar kal
         vel = along * speed - wallNormal + Vector3.up * vy; // -wallNormal: dış kavisli duvarda temas kopmasın
     }
 
     void WallJump()
     {
-        vel += wallNormal * wallJumpOut;
+        // Titanfall tarzı: duvara giden hızı at, koşu yönünü koru + biraz hızlan + duvardan uzağa it
+        Vector3 along = Vector3.ProjectOnPlane(new Vector3(vel.x, 0, vel.z), wallNormal);
+        vel = along + along.normalized * wallJumpForward + wallNormal * wallJumpOut;
         vel.y = jumpSpeed;
         lastWallNormal = wallNormal;
         wallRunning = false;
@@ -469,7 +470,15 @@ public class SpeedrunController : MonoBehaviour
         }
 
         Vector3 eye = new Vector3(cc.center.x, feetY + cc.height - 0.1f, cc.center.z);
-        cam.localPosition = eye + bob + shake + Vector3.up * landOffset;
+        wallPush = Mathf.MoveTowards(wallPush, wallRunning ? 1f : 0f, dt * 6f);
+        Vector3 away = transform.InverseTransformDirection(wallNormal) * (wallCamOffset * wallPush);
+        cam.localPosition = eye + bob + shake + Vector3.up * landOffset + away;
+
+        // Kamera hiçbir zaman geometrinin içine girmesin: gövde merkezinden kameraya küre at, çarparsa önünde dur.
+        Vector3 o = transform.position + cc.center, d = cam.position - o;
+        RaycastHit ch;
+        if (Physics.SphereCast(o, 0.12f, d.normalized, out ch, d.magnitude, ~0, QueryTriggerInteraction.Ignore))
+            cam.position = o + d.normalized * ch.distance;
 
         // Yatış: strafe'e hafif, slide'da fazla, wall run'da duvardan uzağa.
         float rollTarget = -strafe * strafeTilt + (sliding ? slideTilt : 0f) + (wallRunning ? wallSide * wallRunTilt : 0f);
